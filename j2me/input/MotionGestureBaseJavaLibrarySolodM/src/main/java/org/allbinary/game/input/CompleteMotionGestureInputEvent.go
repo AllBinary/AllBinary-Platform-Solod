@@ -1,0 +1,122 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass CompleteMotionGestureInputEvent extends AllBinaryEventObject implements CompleteMotionGestureInputInterface
+// jfield CompleteMotionGestureInputEvent logUtil name motionGestureInput
+var CompleteMotionGestureInputEvent__sinit int64 = 0
+func CompleteMotionGestureInputEvent__clinit() int64 {
+	if (CompleteMotionGestureInputEvent__sinit != 0) {
+		return 0
+	}
+	CompleteMotionGestureInputEvent__sinit = 1
+	AllBinaryEventObject__clinit()
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__initFields(this int64) int64 {
+	CompleteMotionGestureInputEvent__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	CompleteMotionGestureInputEvent__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	CompleteMotionGestureInputEvent__uset_motionGestureInput(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__init_2(this int64, p_name int64, p_motionGestureInput int64) int64 {
+	var l_name int64 = p_name
+	_ = l_name
+	var l_motionGestureInput int64 = p_motionGestureInput
+	_ = l_motionGestureInput
+	AllBinaryEventObject__init_1(this, l_motionGestureInput)
+	if (jexc != 0) {
+		return 0
+	}
+	CompleteMotionGestureInputEvent__initFields(this)
+	jm_setName_1__hS(this, l_name)
+	if (jexc != 0) {
+		return 0
+	}
+	for {
+		jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+		if (jexc != 0) {
+			break
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		var l_commonStrings int64 = CommonStrings__s_getInstance_0()
+		_ = l_commonStrings
+		if (jexc != 0) {
+			return 0
+		}
+		jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_7d161cb43539, "InputToGameKeyEventAction"), l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__new_2(p_name int64, p_motionGestureInput int64) int64 {
+	CompleteMotionGestureInputEvent__clinit()
+	var this int64 = jnew(jcid_CompleteMotionGestureInputEvent, jsize_CompleteMotionGestureInputEvent)
+	_ = this
+	CompleteMotionGestureInputEvent__init_2(this, p_name, p_motionGestureInput)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func CompleteMotionGestureInputEvent__m_setName_1__pS(this int64, p_name int64) int64 {
+	var l_name int64 = p_name
+	_ = l_name
+	CompleteMotionGestureInputEvent__uset_name(this, l_name)
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__m_getName_0(this int64) int64 {
+	return CompleteMotionGestureInputEvent__uget_name(this)
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this int64, p_motionGestureInput int64) int64 {
+	var l_motionGestureInput int64 = p_motionGestureInput
+	_ = l_motionGestureInput
+	CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)
+	return 0
+	return 0
+}
+func CompleteMotionGestureInputEvent__m_getMotionGestureInput_0(this int64) int64 {
+	return CompleteMotionGestureInputEvent__uget_motionGestureInput(this)
+	return 0
+	return 0
+}
+var jls_7d161cb43539 int64 = 0
+

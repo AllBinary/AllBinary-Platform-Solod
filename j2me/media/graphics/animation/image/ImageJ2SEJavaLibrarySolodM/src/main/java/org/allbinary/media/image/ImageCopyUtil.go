@@ -1,0 +1,163 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageCopyUtil extends Object
+// jfield ImageCopyUtil logUtil imageUtil imageCreationUtil anchor
+var ImageCopyUtil__sinit int64 = 0
+var ImageCopyUtil__sv_instance int64 = 0
+func ImageCopyUtil__sget_instance() int64 {
+	ImageCopyUtil__clinit()
+	return ImageCopyUtil__sv_instance
+	return 0
+}
+func ImageCopyUtil__sset_instance(v int64) int64 {
+	ImageCopyUtil__clinit()
+	ImageCopyUtil__sv_instance = v
+	return v
+	return 0
+}
+func ImageCopyUtil__clinit() int64 {
+	if (ImageCopyUtil__sinit != 0) {
+		return 0
+	}
+	ImageCopyUtil__sinit = 1
+	Object__clinit()
+	ImageCopyUtil__sv_instance = ImageCopyUtil__new_0()
+	return 0
+	return 0
+}
+func ImageCopyUtil__initFields(this int64) int64 {
+	ImageCopyUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	ImageCopyUtil__uset_imageUtil(this, ImageUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	ImageCopyUtil__uset_imageCreationUtil(this, ImageCreationUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	ImageCopyUtil__uset_anchor(this, Anchor__sget_TOP_LEFT())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func ImageCopyUtil__s_getInstance_0() int64 {
+	ImageCopyUtil__clinit()
+	return ImageCopyUtil__sget_instance()
+	return 0
+	return 0
+}
+func ImageCopyUtil__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	ImageCopyUtil__initFields(this)
+	return 0
+	return 0
+}
+func ImageCopyUtil__new_0() int64 {
+	ImageCopyUtil__clinit()
+	var this int64 = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil)
+	_ = this
+	ImageCopyUtil__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func ImageCopyUtil__m_createImageForRotation_1__pO(this int64, p_originalImage int64) int64 {
+	var l_originalImage int64 = p_originalImage
+	_ = l_originalImage
+	return jm_createImage_1__hO(this, l_originalImage)
+	return 0
+	return 0
+}
+func ImageCopyUtil__m_createImage_1__pO(this int64, p_originalImage int64) int64 {
+	var l_originalImage int64 = p_originalImage
+	_ = l_originalImage
+	var l_image int64 = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
+	_ = l_image
+	if (jexc != 0) {
+		return 0
+	}
+	if jt(jm_isMutable_0(l_image)) {
+		jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+		if (jexc != 0) {
+			return 0
+		}
+		return l_image
+	} else {
+		jthrow(Exception__new_1(jr_literal(&jls_29d57fce40d7, "Not Mutable")))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	return 0
+	return 0
+}
+func ImageCopyUtil__m_createImageScale_3__pODZ(this int64, p_originalImage int64, p_canvasScale int64, p_resize int64) int64 {
+	var l_originalImage int64 = p_originalImage
+	_ = l_originalImage
+	var l_canvasScale int64 = p_canvasScale
+	_ = l_canvasScale
+	var l_resize int64 = p_resize
+	_ = l_resize
+	var l_newWidth int64 = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale))))))
+	_ = l_newWidth
+	if (jexc != 0) {
+		return 0
+	}
+	var l_newHeight int64 = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale))))))
+	_ = l_newHeight
+	if (jexc != 0) {
+		return 0
+	}
+	if jt(l_resize) {
+		if jt(jb((l_newWidth < l_newHeight))) {
+			l_newWidth = l_newHeight
+		}
+		if jt(jb((l_newHeight < l_newWidth))) {
+			l_newHeight = l_newWidth
+		}
+	}
+	var l_originalBufferedImage int64 = jm_getBufferedImage_1__hO(ImageCopyUtil__uget_imageUtil(this), l_originalImage)
+	_ = l_originalBufferedImage
+	if (jexc != 0) {
+		return 0
+	}
+	var l_bufferedImage int64 = jm_createBufferedImageWithLargerCanvas_3__hOII(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight)
+	_ = l_bufferedImage
+	if (jexc != 0) {
+		return 0
+	}
+	var l_image int64 = J2SEImmutableImage__new_1(l_bufferedImage)
+	_ = l_image
+	if (jexc != 0) {
+		return 0
+	}
+	return l_image
+	return 0
+	return 0
+}
+var jls_29d57fce40d7 int64 = 0
+

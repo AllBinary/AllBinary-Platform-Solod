@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsSolod</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsSolod</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibrarySolodM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibrarySolodM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibrarySolodM</module>
+
+        <module>../../graphics/ColorJavaLibrarySolodM</module>
+        <module>../../graphics/ImageJavaLibrarySolodM</module>
+        <module>../../graphics/ImageComparisonJavaLibrarySolodM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibrarySolodM</module>
+        
+        <module>../InputAutomationModuleJavaLibrarySolodM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibrarySolodM</module>
+        <module>../InputAutomationGenericModuleJavaLibrarySolodM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibrarySolodM</module>
+
+        <module>../../allbinary_src/HelpJavaLibrarySolodM</module>
+        <module>../InputAutomationJavaLibrarySolodM</module>
+
+        <module>../InputAutomationJavaApplicationSolodM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibrarySolodM</module>
+        
+        <module>../AllBinaryCoreJavaLibrarySolodM</module>
+    </modules>
+
+</project>
+

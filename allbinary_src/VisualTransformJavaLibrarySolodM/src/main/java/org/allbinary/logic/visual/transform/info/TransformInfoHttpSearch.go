@@ -1,0 +1,115 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass TransformInfoHttpSearch extends TransformInfoHttp
+var TransformInfoHttpSearch__sinit int64 = 0
+func TransformInfoHttpSearch__clinit() int64 {
+	if (TransformInfoHttpSearch__sinit != 0) {
+		return 0
+	}
+	TransformInfoHttpSearch__sinit = 1
+	TransformInfoHttp__clinit()
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__initFields(this int64) int64 {
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__init_1(this int64, p_searchRequest int64) int64 {
+	var l_searchRequest int64 = p_searchRequest
+	_ = l_searchRequest
+	TransformInfoHttp__init_2(this, jm_getPropertiesHashMap_0(l_searchRequest), jm_getPageContext_0(l_searchRequest))
+	if (jexc != 0) {
+		return 0
+	}
+	TransformInfoHttpSearch__initFields(this)
+	if jt(jb((jm_getName_0(jm_getStoreFront_0(l_searchRequest)) != 0))) {
+		jm_setStoreName_1__hS(this, jm_getName_0(jm_getStoreFront_0(l_searchRequest)))
+		if (jexc != 0) {
+			return 0
+		}
+	} else {
+		jm_setStoreName_1__hS(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	var l_dataFileName int64 = jm_getXslFile_0(l_searchRequest)
+	_ = l_dataFileName
+	if (jexc != 0) {
+		return 0
+	}
+	jm_setTemplateFile_1__hS(this, l_dataFileName)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__new_1(p_searchRequest int64) int64 {
+	TransformInfoHttpSearch__clinit()
+	var this int64 = jnew(jcid_TransformInfoHttpSearch, jsize_TransformInfoHttpSearch)
+	_ = this
+	TransformInfoHttpSearch__init_1(this, p_searchRequest)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func TransformInfoHttpSearch__m_getPath_0(this int64) int64 {
+	var l_stringBuffer int64 = StringMaker__new_0()
+	_ = l_stringBuffer
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0())
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hU(l_stringBuffer, jm_getStoreName_0(this))
+	if (jexc != 0) {
+		return 0
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
+	if (jexc != 0) {
+		return 0
+	}
+	return jm_toString_0(l_stringBuffer)
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__m_getTemplateFilePath_0(this int64) int64 {
+	return AbPath__new_2(jm_getPath_0(this), jm_getTemplateFile_0(this))
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__m_getObjectConfigFilePath_0(this int64) int64 {
+	return AbPath__new_2(jm_getPath_0(this), jm_getObjectConfigFile_0(this))
+	return 0
+	return 0
+}
+func TransformInfoHttpSearch__m_getDataFilePath_0(this int64) int64 {
+	return AbPath__new_2(jm_getPath_0(this), jm_getDataFile_0(this))
+	return 0
+	return 0
+}
+

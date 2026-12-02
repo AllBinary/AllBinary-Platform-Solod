@@ -1,0 +1,83 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags.admin.customizers
+// jclass ViewCustomizersTag extends StoreValidationTransformTag
+var ViewCustomizersTag__sinit int64 = 0
+func ViewCustomizersTag__clinit() int64 {
+	if (ViewCustomizersTag__sinit != 0) {
+		return 0
+	}
+	ViewCustomizersTag__sinit = 1
+	StoreValidationTransformTag__clinit()
+	return 0
+	return 0
+}
+func ViewCustomizersTag__initFields(this int64) int64 {
+	return 0
+	return 0
+}
+func ViewCustomizersTag__init_0(this int64) int64 {
+	StoreValidationTransformTag__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	ViewCustomizersTag__initFields(this)
+	return 0
+	return 0
+}
+func ViewCustomizersTag__new_0() int64 {
+	ViewCustomizersTag__clinit()
+	var this int64 = jnew(jcid_ViewCustomizersTag, jsize_ViewCustomizersTag)
+	_ = this
+	ViewCustomizersTag__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func ViewCustomizersTag__m_doStartTag_0(this int64) int64 {
+	for {
+		jm_setName_1__hS(this, jr_literal(&jls_9086f2a990a6, "Add Validation Customizers View"))
+		if (jexc != 0) {
+			break
+		}
+		jm_setObjectFile_1__hS(this, jr_literal(&jls_2eee54285e02, "views.admin.customizers.CustomizersValidationView"))
+		if (jexc != 0) {
+			break
+		}
+		return StoreValidationTransformTag__m_doStartTag_0(this)
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		AbResponseHandler__s_sendJspTagRedirect_2__hUU(ViewCustomizersTag__uget_pageContext(this), l_e)
+		if (jexc != 0) {
+			return 0
+		}
+		return ViewCustomizersTag__uget_SKIP_BODY(this)
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+var jls_9086f2a990a6 int64 = 0
+var jls_2eee54285e02 int64 = 0
+

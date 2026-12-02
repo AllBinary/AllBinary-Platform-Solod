@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPSolod</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPSolod</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibrarySolodP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibrarySolodM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibrarySolodM</module>        
+
+        <module>../data/DataTableInterfacesSolodM</module>
+        
+        <module>../QueueJavaLibrarySolodM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibrarySolodM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibrarySolodM</module>
+
+        <module>../JavaUtilLibrarySolodM</module>
+        <module>../NullInitInfoJavaLibrarySolodM</module>        
+        <module>../InitInfoJavaLibrarySolodM</module>
+        <module>../PreLoaderHttpJavaLibrarySolodM</module>
+        
+        <module>../TagsBaseJavaLibrarySolodM</module>
+        <module>../CustomLoaderJavaLibrarySolodM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibrarySolodM</module>
+        <module>../logic/data/file/FileJavaLibrarySolodM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibrarySolodM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibrarySolodM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibrarySolodM</module>
+
+        <module>../VisualStyleJavaLibrarySolodM</module>
+
+        <module>../ConfigurationJavaLibrarySolodM</module>
+
+        <module>../VisualTransformBaseJavaLibrarySolodM</module>
+
+        <module>../CategoryBaseJavaLibrarySolodM</module>
+        <module>../CategoryJavaLibrarySolodM</module>
+
+        <module>../UserJavaLibrarySolodM</module>
+
+        <module>../PaymentGatewayBaseJavaLibrarySolodM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibrarySolodM</module>
+        <module>../PaymentGatewayJavaLibrarySolodM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibrarySolodM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibrarySolodM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibrarySolodM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibrarySolodM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibrarySolodM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibrarySolodM</module>
+        <module>../data/EntityOrderHistoryJavaLibrarySolodM</module>
+        <module>../data/EntityPaymentGatewayJavaLibrarySolodM</module>
+        <module>../data/EntityVisualTransformJavaLibrarySolodM</module>
+        <module>../data/EntityUserJavaLibrarySolodM</module>
+        <module>../data/EntityWorkflowJavaLibrarySolodM</module>
+
+        <module>../SMTPConfigurationJavaLibrarySolodM</module>
+        <module>../SMTPBaseJavaLibrarySolodM</module>
+
+        <module>../VisualTransformJavaLibrarySolodM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibrarySolodM</module>
+        <module>../GatewayJavaLibrarySolodM</module>
+        
+        <module>../WorkflowBaseJavaLibrarySolodM</module>
+        <module>../WorkflowJavaLibrarySolodM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibrarySolodM</module>
+        <module>../BlisketPreVOJavaLibrarySolodM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibrarySolodM</module>
+
+        <module>../UserCommerceJavaLibrarySolodM</module>
+
+        <module>../CustomizerValidatorsJavaLibrarySolodM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibrarySolodM</module>
+        <module>../BlisketBaseJavaLibrarySolodM</module>
+
+        <module>../logging/LoggingGAEAllSolodM</module>
+        <module>../BlisketJavaLibrarySolodM</module>
+        
+    </modules>
+
+</project>
+

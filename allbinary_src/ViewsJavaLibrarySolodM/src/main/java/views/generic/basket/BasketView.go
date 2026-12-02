@@ -1,0 +1,297 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.basket
+// jclass BasketView extends HttpStoreComponentView implements DomNodeInterface
+// jfield BasketView logUtil request
+var BasketView__sinit int64 = 0
+func BasketView__clinit() int64 {
+	if (BasketView__sinit != 0) {
+		return 0
+	}
+	BasketView__sinit = 1
+	HttpStoreComponentView__clinit()
+	return 0
+	return 0
+}
+func BasketView__initFields(this int64) int64 {
+	BasketView__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func BasketView__init_1(this int64, p_transformInfoInterface int64) int64 {
+	var l_transformInfoInterface int64 = p_transformInfoInterface
+	_ = l_transformInfoInterface
+	HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+	if (jexc != 0) {
+		return 0
+	}
+	BasketView__initFields(this)
+	BasketView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func BasketView__new_1(p_transformInfoInterface int64) int64 {
+	BasketView__clinit()
+	var this int64 = jnew(jcid_BasketView, jsize_BasketView)
+	_ = this
+	BasketView__init_1(this, p_transformInfoInterface)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func BasketView__m_toXmlNode_1__pO(this int64, p_document int64) int64 {
+	var l_document int64 = p_document
+	_ = l_document
+	for {
+		var l_inventoryEntity int64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
+		_ = l_inventoryEntity
+		if (jexc != 0) {
+			break
+		}
+		var l_basketInterface int64 = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)))
+		_ = l_basketInterface
+		if (jexc != 0) {
+			break
+		}
+		var l_basketNode int64 = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
+		_ = l_basketNode
+		if (jexc != 0) {
+			break
+		}
+		var l_itemsAndNumberInBasket int64 = jm_getItems_0(l_basketInterface)
+		_ = l_itemsAndNumberInBasket
+		if (jexc != 0) {
+			break
+		}
+		var l_numberOfResults int64 = 1
+		_ = l_numberOfResults
+		var l_items int64 = jm_keySet_0(l_itemsAndNumberInBasket)
+		_ = l_items
+		if (jexc != 0) {
+			break
+		}
+		var l_productArray int64 = jm_toArray_0(l_items)
+		_ = l_productArray
+		if (jexc != 0) {
+			break
+		}
+		var l_size int64 = jr_alen(l_productArray)
+		_ = l_size
+		{
+			var l_index int64 = 0
+			_ = l_index
+			var jfirst_N75319 bool = true
+			_ = jfirst_N75319
+			for {
+				if (!jfirst_N75319) {
+					l_index = ji((l_index + 1))
+				}
+				jfirst_N75319 = false
+				if (!jt(jb((l_index < l_size)))) {
+					break
+				}
+				var l_product int64 = jr_newString1(jr_aget(l_productArray, l_index))
+				_ = l_product
+				if (jexc != 0) {
+					break
+				}
+				var l_itemInterface int64 = jm_getItem_1__hS(l_inventoryEntity, l_product)
+				_ = l_itemInterface
+				if (jexc != 0) {
+					break
+				}
+				if jt(jb((l_itemInterface != 0))) {
+					var l_basicItemView int64 = BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0())
+					_ = l_basicItemView
+					if (jexc != 0) {
+						break
+					}
+					var l_node int64 = jm_toXmlNode_1__hO(l_basicItemView, l_document)
+					_ = l_node
+					if (jexc != 0) {
+						break
+					}
+					var l_numberInBasket int64 = jm_toString_0(jm_getNumberOf_1__hS(l_basketInterface, l_product))
+					_ = l_numberInBasket
+					if (jexc != 0) {
+						break
+					}
+					jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
+					if (jexc != 0) {
+						break
+					}
+					var l_itemPrice int64 = jm_getPrice_0(l_itemInterface)
+					_ = l_itemPrice
+					if (jexc != 0) {
+						break
+					}
+					var l_itemTotal int64 = Money__new_1(l_itemPrice)
+					_ = l_itemTotal
+					if (jexc != 0) {
+						break
+					}
+					jm_multiply_1__hI(l_itemTotal, jm_intValue_0(jm_getNumberOf_1__hS(l_basketInterface, l_product)))
+					if (jexc != 0) {
+						break
+					}
+					jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
+					if (jexc != 0) {
+						break
+					}
+					jm_appendChild_1__hO(l_basketNode, l_node)
+					if (jexc != 0) {
+						break
+					}
+				} else {
+					jm_putF_3__hSOS(BasketView__uget_logUtil(this), jr_concat(jr_literal(&jls_4f310dd0bc8d, "Product Failed: "), l_product), this, jr_literal(&jls_8cdc0846775d, "toXmlNode"))
+					if (jexc != 0) {
+						break
+					}
+				}
+				l_numberOfResults = ji((l_numberOfResults + 1))
+			}
+		}
+		if (jexc != 0) {
+			break
+		}
+		var l_totalNumberNode int64 = jm_createElement_1__hS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS())
+		_ = l_totalNumberNode
+		if (jexc != 0) {
+			break
+		}
+		var l_totalNumberTextNode int64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getNumberOfItems_0(l_basketInterface)))
+		_ = l_totalNumberTextNode
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode)
+		if (jexc != 0) {
+			break
+		}
+		var l_totalWeightNode int64 = jm_createElement_1__hS(l_document, BasketData__sget_TOTALWEIGHT())
+		_ = l_totalWeightNode
+		if (jexc != 0) {
+			break
+		}
+		var l_totalWeightTextNode int64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getTotalWeight_0(l_basketInterface)))
+		_ = l_totalWeightTextNode
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode)
+		if (jexc != 0) {
+			break
+		}
+		var l_subTotalNode int64 = jm_createElement_1__hS(l_document, BasketData__sget_SUBTOTAL())
+		_ = l_subTotalNode
+		if (jexc != 0) {
+			break
+		}
+		var l_subTotalTextNode int64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getSubTotal_0(l_basketInterface)))
+		_ = l_subTotalTextNode
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode)
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_basketNode, l_totalNumberNode)
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_basketNode, l_totalWeightNode)
+		if (jexc != 0) {
+			break
+		}
+		jm_appendChild_1__hO(l_basketNode, l_subTotalNode)
+		if (jexc != 0) {
+			break
+		}
+		return l_basketNode
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(BasketView__uget_logUtil(this), jgetf_FAILURE(BasketView__uget_commonStrings(this)), this, jr_literal(&jls_8cdc0846775d, "toXmlNode"), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func BasketView__m_addDomNodeInterfaces_0(this int64) int64 {
+	jm_addDomNodeInterface_1__hO(this, this)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func BasketView__m_view_0(this int64) int64 {
+	for {
+		jm_addDomNodeInterfaces_0(this)
+		if (jexc != 0) {
+			break
+		}
+		return HttpStoreComponentView__m_view_0(this)
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(BasketView__uget_logUtil(this), jgetf_EXCEPTION(BasketView__uget_commonStrings(this)), this, jr_literal(&jls_31561f353a43, "view()"), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+var jls_4f310dd0bc8d int64 = 0
+var jls_8cdc0846775d int64 = 0
+var jls_31561f353a43 int64 = 0
+

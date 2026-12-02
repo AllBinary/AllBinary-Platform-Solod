@@ -1,0 +1,109 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation
+// jclass NullIndexedAnimationFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+// jfield NullIndexedAnimationFactory NULL_ANIMATION
+var NullIndexedAnimationFactory__sinit int64 = 0
+var NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY int64 = 0
+func NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_ARRAY() int64 {
+	NullIndexedAnimationFactory__clinit()
+	return NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY
+	return 0
+}
+func NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_ARRAY(v int64) int64 {
+	NullIndexedAnimationFactory__clinit()
+	NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = v
+	return v
+	return 0
+}
+var NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY int64 = 0
+func NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY() int64 {
+	NullIndexedAnimationFactory__clinit()
+	return NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY
+	return 0
+}
+func NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY(v int64) int64 {
+	NullIndexedAnimationFactory__clinit()
+	NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = v
+	return v
+	return 0
+}
+func NullIndexedAnimationFactory__clinit() int64 {
+	if (NullIndexedAnimationFactory__sinit != 0) {
+		return 0
+	}
+	NullIndexedAnimationFactory__sinit = 1
+	Object__clinit()
+	NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jr_newArray(0)
+	NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = NullIndexedAnimationFactory__new_0()
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__initFields(this int64) int64 {
+	NullIndexedAnimationFactory__uset_NULL_ANIMATION(this, NullIndexedAnimationInner__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	NullIndexedAnimationFactory__initFields(this)
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__new_0() int64 {
+	NullIndexedAnimationFactory__clinit()
+	var this int64 = jnew(jcid_NullIndexedAnimationFactory, jsize_NullIndexedAnimationFactory)
+	_ = this
+	NullIndexedAnimationFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func NullIndexedAnimationFactory__s_getFactoryInstance_0() int64 {
+	NullIndexedAnimationFactory__clinit()
+	return NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY()
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__m_getInstance_1__pI(this int64, p_instanceId int64) int64 {
+	var l_instanceId int64 = p_instanceId
+	_ = l_instanceId
+	return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this int64, p_animationInterface int64) int64 {
+	var l_animationInterface int64 = p_animationInterface
+	_ = l_animationInterface
+	return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
+	return 0
+	return 0
+}
+func NullIndexedAnimationFactory__m_setInitialScale_1__pO(this int64, p_scaleProperties int64) int64 {
+	var l_scaleProperties int64 = p_scaleProperties
+	_ = l_scaleProperties
+	return 0
+	return 0
+}
+

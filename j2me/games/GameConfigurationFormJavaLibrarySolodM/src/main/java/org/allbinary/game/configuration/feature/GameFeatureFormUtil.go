@@ -1,0 +1,274 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.configuration.feature
+// jclass GameFeatureFormUtil extends Object
+// jfield GameFeatureFormUtil logUtil meUtil
+var GameFeatureFormUtil__sinit int64 = 0
+var GameFeatureFormUtil__sv_instance int64 = 0
+func GameFeatureFormUtil__sget_instance() int64 {
+	GameFeatureFormUtil__clinit()
+	return GameFeatureFormUtil__sv_instance
+	return 0
+}
+func GameFeatureFormUtil__sset_instance(v int64) int64 {
+	GameFeatureFormUtil__clinit()
+	GameFeatureFormUtil__sv_instance = v
+	return v
+	return 0
+}
+func GameFeatureFormUtil__clinit() int64 {
+	if (GameFeatureFormUtil__sinit != 0) {
+		return 0
+	}
+	GameFeatureFormUtil__sinit = 1
+	Object__clinit()
+	GameFeatureFormUtil__sv_instance = GameFeatureFormUtil__new_0()
+	return 0
+	return 0
+}
+func GameFeatureFormUtil__initFields(this int64) int64 {
+	GameFeatureFormUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	GameFeatureFormUtil__uset_meUtil(this, MIDPUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func GameFeatureFormUtil__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return GameFeatureFormUtil__initFields(this)
+	return 0
+}
+func GameFeatureFormUtil__new_0() int64 {
+	GameFeatureFormUtil__clinit()
+	var this int64 = jnew(jcid_GameFeatureFormUtil, jsize_GameFeatureFormUtil)
+	_ = this
+	GameFeatureFormUtil__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func GameFeatureFormUtil__s_getInstance_0() int64 {
+	GameFeatureFormUtil__clinit()
+	return GameFeatureFormUtil__sget_instance()
+	return 0
+	return 0
+}
+func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this int64, p_hashtable int64, p_name int64, p_option int64) int64 {
+	var l_hashtable int64 = p_hashtable
+	_ = l_hashtable
+	var l_name int64 = p_name
+	_ = l_name
+	var l_option int64 = p_option
+	_ = l_option
+	var l_stringMaker int64 = StringMaker__new_0()
+	_ = l_stringMaker
+	if (jexc != 0) {
+		return 0
+	}
+	var l_choiceGroup int64 = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY())
+	_ = l_choiceGroup
+	if (jexc != 0) {
+		return 0
+	}
+	var l_list int64 = jm_get_1__hO(l_hashtable, l_name)
+	_ = l_list
+	if (jexc != 0) {
+		return 0
+	}
+	var l_features int64 = Features__s_getInstance_0()
+	_ = l_features
+	if (jexc != 0) {
+		return 0
+	}
+	var l_ADD_CHOICE int64 = jr_literal(&jls_d058f8485d10, ": Adding Choice: ")
+	_ = l_ADD_CHOICE
+	var l_GET_CHOICE_GROUP int64 = jr_literal(&jls_1cb9e62df544, "getChoiceGroup")
+	_ = l_GET_CHOICE_GROUP
+	var l_size int64 = jm_size_0(l_list)
+	_ = l_size
+	if (jexc != 0) {
+		return 0
+	}
+	{
+		var l_index int64 = 0
+		_ = l_index
+		var jfirst_N80676 bool = true
+		_ = jfirst_N80676
+		for {
+			if (!jfirst_N80676) {
+				l_index = ji((l_index + 1))
+			}
+			jfirst_N80676 = false
+			if (!jt(jb((l_index < l_size)))) {
+				break
+			}
+			var l_gameFeature int64 = jr_aget(jgetf_objectArray(l_list), l_index)
+			_ = l_gameFeature
+			if (jexc != 0) {
+				break
+			}
+			jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+			if (jexc != 0) {
+				break
+			}
+			jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this, l_GET_CHOICE_GROUP)
+			if (jexc != 0) {
+				break
+			}
+			jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE())
+			if (jexc != 0) {
+				break
+			}
+			if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
+				jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1)
+				if (jexc != 0) {
+					break
+				}
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return l_choiceGroup
+	return 0
+	return 0
+}
+func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this int64, p_form int64, p_hashtable int64, p_option int64) int64 {
+	var l_form int64 = p_form
+	_ = l_form
+	var l_hashtable int64 = p_hashtable
+	_ = l_hashtable
+	var l_option int64 = p_option
+	_ = l_option
+	var l_stringMaker int64 = StringMaker__new_0()
+	_ = l_stringMaker
+	if (jexc != 0) {
+		return 0
+	}
+	var l_ADDING_CHOICE_GROUP int64 = jr_literal(&jls_53dcbeb4cb9e, "Adding Choice Group: ")
+	_ = l_ADDING_CHOICE_GROUP
+	var l_ADD_CHOICE_GROUP int64 = jr_literal(&jls_b8afb8272cb8, "addChoiceGroup")
+	_ = l_ADD_CHOICE_GROUP
+	var l_size int64 = jm_size_0(l_hashtable)
+	_ = l_size
+	if (jexc != 0) {
+		return 0
+	}
+	var l_objectArray int64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+	_ = l_objectArray
+	if (jexc != 0) {
+		return 0
+	}
+	var l_name int64 = 0
+	_ = l_name
+	{
+		var l_index int64 = 0
+		_ = l_index
+		var jfirst_N81493 bool = true
+		_ = jfirst_N81493
+		for {
+			if (!jfirst_N81493) {
+				l_index = ji((l_index + 1))
+			}
+			jfirst_N81493 = false
+			if (!jt(jb((l_index < l_size)))) {
+				break
+			}
+			l_name = jr_aget(l_objectArray, l_index)
+			if (jexc != 0) {
+				break
+			}
+			jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+			if (jexc != 0) {
+				break
+			}
+			jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP)
+			if (jexc != 0) {
+				break
+			}
+			jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option))
+			if (jexc != 0) {
+				break
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func GameFeatureFormUtil__m_setDefault_1__pO(this int64, p_form int64) int64 {
+	var l_form int64 = p_form
+	_ = l_form
+	var l_size int64 = jm_size_0(l_form)
+	_ = l_size
+	if (jexc != 0) {
+		return 0
+	}
+	{
+		var l_index int64 = 0
+		_ = l_index
+		var jfirst_N81983 bool = true
+		_ = jfirst_N81983
+		for {
+			if (!jfirst_N81983) {
+				l_index = ji((l_index + 1))
+			}
+			jfirst_N81983 = false
+			if (!jt(jb((l_index < l_size)))) {
+				break
+			}
+			var l_item int64 = jm_get_1__hI(l_form, l_index)
+			_ = l_item
+			if (jexc != 0) {
+				break
+			}
+			if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
+				jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+				if (jexc != 0) {
+					break
+				}
+			} else if jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) {
+				jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item)
+				if (jexc != 0) {
+					break
+				}
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+var jls_d058f8485d10 int64 = 0
+var jls_1cb9e62df544 int64 = 0
+var jls_53dcbeb4cb9e int64 = 0
+var jls_b8afb8272cb8 int64 = 0
+

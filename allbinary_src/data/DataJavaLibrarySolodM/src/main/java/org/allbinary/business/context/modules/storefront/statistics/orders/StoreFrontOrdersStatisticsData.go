@@ -1,0 +1,77 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.context.modules.storefront.statistics.orders
+// jclass StoreFrontOrdersStatisticsData extends Object
+// jfield StoreFrontOrdersStatisticsData NAME
+var StoreFrontOrdersStatisticsData__sinit int64 = 0
+var StoreFrontOrdersStatisticsData__sv_instance int64 = 0
+func StoreFrontOrdersStatisticsData__sget_instance() int64 {
+	StoreFrontOrdersStatisticsData__clinit()
+	return StoreFrontOrdersStatisticsData__sv_instance
+	return 0
+}
+func StoreFrontOrdersStatisticsData__sset_instance(v int64) int64 {
+	StoreFrontOrdersStatisticsData__clinit()
+	StoreFrontOrdersStatisticsData__sv_instance = v
+	return v
+	return 0
+}
+func StoreFrontOrdersStatisticsData__clinit() int64 {
+	if (StoreFrontOrdersStatisticsData__sinit != 0) {
+		return 0
+	}
+	StoreFrontOrdersStatisticsData__sinit = 1
+	Object__clinit()
+	StoreFrontOrdersStatisticsData__sv_instance = StoreFrontOrdersStatisticsData__new_0()
+	return 0
+	return 0
+}
+func StoreFrontOrdersStatisticsData__initFields(this int64) int64 {
+	StoreFrontOrdersStatisticsData__uset_NAME(this, jr_literal(&jls_81d2d3e2d454, "STOREFRONT_ORDERS_STATISTICS_NAME"))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func StoreFrontOrdersStatisticsData__s_getInstance_0() int64 {
+	StoreFrontOrdersStatisticsData__clinit()
+	return StoreFrontOrdersStatisticsData__sget_instance()
+	return 0
+	return 0
+}
+func StoreFrontOrdersStatisticsData__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	StoreFrontOrdersStatisticsData__initFields(this)
+	return 0
+	return 0
+}
+func StoreFrontOrdersStatisticsData__new_0() int64 {
+	StoreFrontOrdersStatisticsData__clinit()
+	var this int64 = jnew(jcid_StoreFrontOrdersStatisticsData, jsize_StoreFrontOrdersStatisticsData)
+	_ = this
+	StoreFrontOrdersStatisticsData__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+var jls_81d2d3e2d454 int64 = 0
+

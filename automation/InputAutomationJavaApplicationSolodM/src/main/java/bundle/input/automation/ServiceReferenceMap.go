@@ -1,0 +1,146 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage bundle.input.automation
+// jclass ServiceReferenceMap extends Object implements Map
+// jfield ServiceReferenceMap serviceReference
+var ServiceReferenceMap__sinit int64 = 0
+func ServiceReferenceMap__clinit() int64 {
+	if (ServiceReferenceMap__sinit != 0) {
+		return 0
+	}
+	ServiceReferenceMap__sinit = 1
+	Object__clinit()
+	return 0
+	return 0
+}
+func ServiceReferenceMap__initFields(this int64) int64 {
+	return 0
+	return 0
+}
+func ServiceReferenceMap__init_1(this int64, p_serviceReference int64) int64 {
+	var l_serviceReference int64 = p_serviceReference
+	_ = l_serviceReference
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	ServiceReferenceMap__initFields(this)
+	ServiceReferenceMap__uset_serviceReference(this, l_serviceReference)
+	return 0
+	return 0
+}
+func ServiceReferenceMap__new_1(p_serviceReference int64) int64 {
+	ServiceReferenceMap__clinit()
+	var this int64 = jnew(jcid_ServiceReferenceMap, jsize_ServiceReferenceMap)
+	_ = this
+	ServiceReferenceMap__init_1(this, p_serviceReference)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func ServiceReferenceMap__m_size_0(this int64) int64 {
+	return ((-1))
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_isEmpty_0(this int64) int64 {
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_containsKey_1__pO(this int64, p_key int64) int64 {
+	var l_key int64 = p_key
+	_ = l_key
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_containsValue_1__pO(this int64, p_value int64) int64 {
+	var l_value int64 = p_value
+	_ = l_value
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_get_1__pO(this int64, p_key int64) int64 {
+	var l_key int64 = p_key
+	_ = l_key
+	return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key)
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_put_2__pOO(this int64, p_key int64, p_value int64) int64 {
+	var l_key int64 = p_key
+	_ = l_key
+	var l_value int64 = p_value
+	_ = l_value
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_remove_1__pO(this int64, p_key int64) int64 {
+	var l_key int64 = p_key
+	_ = l_key
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_putAll_1__pO(this int64, p_m int64) int64 {
+	var l_m int64 = p_m
+	_ = l_m
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_clear_0(this int64) int64 {
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_keySet_0(this int64) int64 {
+	var l_keyStringArray int64 = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(this))
+	_ = l_keyStringArray
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_values_0(this int64) int64 {
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__m_entrySet_0(this int64) int64 {
+	return 0
+	return 0
+	return 0
+}
+func ServiceReferenceMap__s_toString_1__pO(p_map int64) int64 {
+	ServiceReferenceMap__clinit()
+	var l_map int64 = p_map
+	_ = l_map
+	var l_stringBuffer int64 = StringMaker__new_0()
+	_ = l_stringBuffer
+	if (jexc != 0) {
+		return 0
+	}
+	return jm_toString_0(l_stringBuffer)
+	return 0
+	return 0
+}
+

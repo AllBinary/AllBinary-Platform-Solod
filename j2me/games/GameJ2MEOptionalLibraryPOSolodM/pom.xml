@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMSolod</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMSolod</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibrarySolodM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibrarySolodM</module>
+                <module>../../games/GameScoresJ2MEJavaLibrarySolodM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySolodM</module>
+                <module>../../games/GameScoresLocalLibrarySolodM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibrarySolodM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibrarySolodM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibrarySolodM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibrarySolodM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibrarySolodM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibrarySolodM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibrarySolodM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibrarySolodM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibrarySolodM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../worksolod/j2me/media/graphics/FormJMEJavaLibrarySolodM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../worksolod/j2me/media/graphics/FormJSEJavaLibrarySolodM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySolodM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibrarySolodM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibrarySolodM</module>-->
+
+        <!--
+                <module>../../../../worksolod/j2me/ScreenCaptureAndroidJavaLibrarySolodM</module>
+        -->
+    </modules>
+
+</project>
+

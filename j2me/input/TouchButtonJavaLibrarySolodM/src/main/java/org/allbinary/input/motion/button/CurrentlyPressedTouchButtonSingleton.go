@@ -1,0 +1,119 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass CurrentlyPressedTouchButtonSingleton extends Object
+// jfield CurrentlyPressedTouchButtonSingleton list
+var CurrentlyPressedTouchButtonSingleton__sinit int64 = 0
+var CurrentlyPressedTouchButtonSingleton__sv_instance int64 = 0
+func CurrentlyPressedTouchButtonSingleton__sget_instance() int64 {
+	CurrentlyPressedTouchButtonSingleton__clinit()
+	return CurrentlyPressedTouchButtonSingleton__sv_instance
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__sset_instance(v int64) int64 {
+	CurrentlyPressedTouchButtonSingleton__clinit()
+	CurrentlyPressedTouchButtonSingleton__sv_instance = v
+	return v
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__clinit() int64 {
+	if (CurrentlyPressedTouchButtonSingleton__sinit != 0) {
+		return 0
+	}
+	CurrentlyPressedTouchButtonSingleton__sinit = 1
+	Object__clinit()
+	CurrentlyPressedTouchButtonSingleton__sv_instance = CurrentlyPressedTouchButtonSingleton__new_0()
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__initFields(this int64) int64 {
+	CurrentlyPressedTouchButtonSingleton__uset_list(this, BasicArrayListD__new_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__s_getInstance_0() int64 {
+	CurrentlyPressedTouchButtonSingleton__clinit()
+	return CurrentlyPressedTouchButtonSingleton__sget_instance()
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	CurrentlyPressedTouchButtonSingleton__initFields(this)
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__new_0() int64 {
+	CurrentlyPressedTouchButtonSingleton__clinit()
+	var this int64 = jnew(jcid_CurrentlyPressedTouchButtonSingleton, jsize_CurrentlyPressedTouchButtonSingleton)
+	_ = this
+	CurrentlyPressedTouchButtonSingleton__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_size_0(this int64) int64 {
+	return jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(this))
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this int64, p_index int64) int64 {
+	var l_index int64 = p_index
+	_ = l_index
+	return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index)
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this int64, p_touchButtonInput int64) int64 {
+	var l_touchButtonInput int64 = p_touchButtonInput
+	_ = l_touchButtonInput
+	return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this int64, p_index int64) int64 {
+	var l_index int64 = p_index
+	_ = l_index
+	return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index)
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this int64, p_touchButtonInput int64) int64 {
+	var l_touchButtonInput int64 = p_touchButtonInput
+	_ = l_touchButtonInput
+	return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+	return 0
+	return 0
+}
+func CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this int64, p_touchButtonInput int64) int64 {
+	var l_touchButtonInput int64 = p_touchButtonInput
+	_ = l_touchButtonInput
+	jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+

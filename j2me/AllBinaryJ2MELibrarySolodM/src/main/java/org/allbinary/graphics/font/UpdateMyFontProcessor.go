@@ -1,0 +1,66 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.font
+// jclass UpdateMyFontProcessor extends MyFontProcessor
+// jfield UpdateMyFontProcessor updateMeasurementProcessor
+var UpdateMyFontProcessor__sinit int64 = 0
+func UpdateMyFontProcessor__clinit() int64 {
+	if (UpdateMyFontProcessor__sinit != 0) {
+		return 0
+	}
+	UpdateMyFontProcessor__sinit = 1
+	MyFontProcessor__clinit()
+	return 0
+	return 0
+}
+func UpdateMyFontProcessor__initFields(this int64) int64 {
+	return 0
+	return 0
+}
+func UpdateMyFontProcessor__init_1(this int64, p_keyValueDrawCharArray int64) int64 {
+	var l_keyValueDrawCharArray int64 = p_keyValueDrawCharArray
+	_ = l_keyValueDrawCharArray
+	MyFontProcessor__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	UpdateMyFontProcessor__initFields(this)
+	UpdateMyFontProcessor__uset_updateMeasurementProcessor(this, l_keyValueDrawCharArray)
+	return 0
+	return 0
+}
+func UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray int64) int64 {
+	UpdateMyFontProcessor__clinit()
+	var this int64 = jnew(jcid_UpdateMyFontProcessor, jsize_UpdateMyFontProcessor)
+	_ = this
+	UpdateMyFontProcessor__init_1(this, p_keyValueDrawCharArray)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func UpdateMyFontProcessor__m_process_1__pO(this int64, p_graphics int64) int64 {
+	var l_graphics int64 = p_graphics
+	_ = l_graphics
+	jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+

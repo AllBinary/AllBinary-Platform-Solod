@@ -1,0 +1,132 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.button
+// jclass CancelTouchButtonInputFactory extends Object
+// jfield CancelTouchButtonInputFactory cancelInputArray
+var CancelTouchButtonInputFactory__sinit int64 = 0
+var CancelTouchButtonInputFactory__sv_instance int64 = 0
+func CancelTouchButtonInputFactory__sget_instance() int64 {
+	CancelTouchButtonInputFactory__clinit()
+	return CancelTouchButtonInputFactory__sv_instance
+	return 0
+}
+func CancelTouchButtonInputFactory__sset_instance(v int64) int64 {
+	CancelTouchButtonInputFactory__clinit()
+	CancelTouchButtonInputFactory__sv_instance = v
+	return v
+	return 0
+}
+func CancelTouchButtonInputFactory__clinit() int64 {
+	if (CancelTouchButtonInputFactory__sinit != 0) {
+		return 0
+	}
+	CancelTouchButtonInputFactory__sinit = 1
+	Object__clinit()
+	CancelTouchButtonInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+	return 0
+	return 0
+}
+func CancelTouchButtonInputFactory__initFields(this int64) int64 {
+	CancelTouchButtonInputFactory__uset_cancelInputArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func CancelTouchButtonInputFactory__s_getInstance_0() int64 {
+	CancelTouchButtonInputFactory__clinit()
+	if jt(jb((CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+		CancelTouchButtonInputFactory__sset_instance(CancelTouchButtonInputFactory__new_0())
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	return CancelTouchButtonInputFactory__sget_instance()
+	return 0
+	return 0
+}
+func CancelTouchButtonInputFactory__init_0(this int64) int64 {
+	Object__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	CancelTouchButtonInputFactory__initFields(this)
+	var l_basicTouchInputFactory int64 = BasicTouchInputFactory__s_getInstance_0()
+	_ = l_basicTouchInputFactory
+	if (jexc != 0) {
+		return 0
+	}
+	{
+		var l_index int64 = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1))
+		_ = l_index
+		var jfirst_N67580 bool = true
+		_ = jfirst_N67580
+		for {
+			if (!jfirst_N67580) {
+				l_index = ji((l_index - 1))
+			}
+			jfirst_N67580 = false
+			if (!jt(jb((l_index >= 0)))) {
+				break
+			}
+			jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory))
+			if (jexc != 0) {
+				break
+			}
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(jgetf_UP(l_basicTouchInputFactory)), jgetf_DOWN(l_basicTouchInputFactory))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(jgetf_DOWN(l_basicTouchInputFactory)), jgetf_UP(l_basicTouchInputFactory))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(jgetf_LEFT(l_basicTouchInputFactory)), jgetf_RIGHT(l_basicTouchInputFactory))
+	if (jexc != 0) {
+		return 0
+	}
+	jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(jgetf_RIGHT(l_basicTouchInputFactory)), jgetf_LEFT(l_basicTouchInputFactory))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func CancelTouchButtonInputFactory__new_0() int64 {
+	CancelTouchButtonInputFactory__clinit()
+	var this int64 = jnew(jcid_CancelTouchButtonInputFactory, jsize_CancelTouchButtonInputFactory)
+	_ = this
+	CancelTouchButtonInputFactory__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func CancelTouchButtonInputFactory__m_getCancel_1__pO(this int64, p_touchButtonInput int64) int64 {
+	var l_touchButtonInput int64 = p_touchButtonInput
+	_ = l_touchButtonInput
+	return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(l_touchButtonInput))
+	return 0
+	return 0
+}
+

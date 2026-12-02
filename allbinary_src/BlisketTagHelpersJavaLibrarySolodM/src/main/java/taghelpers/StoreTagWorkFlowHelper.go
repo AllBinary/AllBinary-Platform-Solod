@@ -1,0 +1,114 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage taghelpers
+// jclass StoreTagWorkFlowHelper extends TagHelper
+// jfield StoreTagWorkFlowHelper logUtil abeClientInformation storeWorkFlowInterface
+var StoreTagWorkFlowHelper__sinit int64 = 0
+func StoreTagWorkFlowHelper__clinit() int64 {
+	if (StoreTagWorkFlowHelper__sinit != 0) {
+		return 0
+	}
+	StoreTagWorkFlowHelper__sinit = 1
+	TagHelper__clinit()
+	return 0
+	return 0
+}
+func StoreTagWorkFlowHelper__initFields(this int64) int64 {
+	StoreTagWorkFlowHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	StoreTagWorkFlowHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func StoreTagWorkFlowHelper__init_2(this int64, p_hashMap int64, p_pageContext int64) int64 {
+	var l_hashMap int64 = p_hashMap
+	_ = l_hashMap
+	var l_pageContext int64 = p_pageContext
+	_ = l_pageContext
+	TagHelper__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	StoreTagWorkFlowHelper__initFields(this)
+	if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) {
+		jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_concat(jr_literal(&jls_c7716dac91c4, "Properties: "), jm_toString_0(l_hashMap)), this, jr_literal(&jls_aa0c0b173ff7, "StoreTagWorkFlowHelper()"))
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	StoreTagWorkFlowHelper__uset_storeWorkFlowInterface(this, jm_getInstance_3__hOOO(StoreTagWorkFlowFactory__s_getInstance_0(), StoreTagWorkFlowHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext))
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func StoreTagWorkFlowHelper__new_2(p_hashMap int64, p_pageContext int64) int64 {
+	StoreTagWorkFlowHelper__clinit()
+	var this int64 = jnew(jcid_StoreTagWorkFlowHelper, jsize_StoreTagWorkFlowHelper)
+	_ = this
+	StoreTagWorkFlowHelper__init_2(this, p_hashMap, p_pageContext)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func StoreTagWorkFlowHelper__m_process_0(this int64) int64 {
+	for {
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_literal(&jls_b7b667fea464, "Process"), this, jgetf_PROCESS(StoreTagWorkFlowHelper__uget_commonStrings(this)))
+			if (jexc != 0) {
+				break
+			}
+		}
+		return jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this))
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		var l_error int64 = jr_literal(&jls_857860fbf492, "Failed to process workflow: ")
+		_ = l_error
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(StoreTagWorkFlowHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreTagWorkFlowHelper__uget_commonStrings(this)), this, jr_literal(&jls_31561f353a43, "view()"), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+var jls_c7716dac91c4 int64 = 0
+var jls_aa0c0b173ff7 int64 = 0
+var jls_b7b667fea464 int64 = 0
+var jls_857860fbf492 int64 = 0
+var jls_31561f353a43 int64 = 0
+

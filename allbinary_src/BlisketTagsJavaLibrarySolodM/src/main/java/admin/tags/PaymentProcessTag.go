@@ -1,0 +1,156 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.tags
+// jclass PaymentProcessTag extends StoreValidationTransformTag
+// jfield PaymentProcessTag logUtil
+var PaymentProcessTag__sinit int64 = 0
+func PaymentProcessTag__clinit() int64 {
+	if (PaymentProcessTag__sinit != 0) {
+		return 0
+	}
+	PaymentProcessTag__sinit = 1
+	StoreValidationTransformTag__clinit()
+	return 0
+	return 0
+}
+func PaymentProcessTag__initFields(this int64) int64 {
+	PaymentProcessTag__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func PaymentProcessTag__init_0(this int64) int64 {
+	StoreValidationTransformTag__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	PaymentProcessTag__initFields(this)
+	return 0
+	return 0
+}
+func PaymentProcessTag__new_0() int64 {
+	PaymentProcessTag__clinit()
+	var this int64 = jnew(jcid_PaymentProcessTag, jsize_PaymentProcessTag)
+	_ = this
+	PaymentProcessTag__init_0(this)
+	if (jexc != 0) {
+		return 0
+	}
+	return this
+	return 0
+}
+func PaymentProcessTag__m_process_0(this int64) int64 {
+	for {
+		var l_anyType int64 = jm_getInstance_2__hUU(PaymentProcessHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), PaymentProcessTag__uget_pageContext(this))
+		_ = l_anyType
+		if (jexc != 0) {
+			break
+		}
+		var l_helperClass int64 = jr_classNameOf(l_anyType)
+		_ = l_helperClass
+		if (jexc != 0) {
+			break
+		}
+		var l_method int64 = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), 0)
+		_ = l_method
+		if (jexc != 0) {
+			break
+		}
+		var l_result int64 = jm_invoke_2__hON(l_method, l_anyType, 0)
+		_ = l_result
+		if (jexc != 0) {
+			break
+		}
+		return l_result
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_LicensingException))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(PaymentProcessTag__uget_logUtil(this), jr_literal(&jls_14ba18a887d8, "LicensingException"), this, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	} else if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+			jm_put_4__hSOSU(PaymentProcessTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentProcessTag__uget_commonStrings(this)), this, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), l_e)
+			if (jexc != 0) {
+				return 0
+			}
+		}
+		jthrow(l_e)
+		if (jexc != 0) {
+			return 0
+		}
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+func PaymentProcessTag__m_doStartTag_0(this int64) int64 {
+	for {
+		if jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))))) {
+			jm_print_1__hS(jm_getOut_0(PaymentProcessTag__uget_pageContext(this)), jr_concat(jr_strOf(jm_process_0(this)), jr_literal(&jls_2cb5532ce722, "<br />")))
+			if (jexc != 0) {
+				break
+			}
+			if jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0))) {
+				return PaymentProcessTag__uget_SKIP_BODY(this)
+			} else {
+				return PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this)
+			}
+		} else {
+			jthrow(Exception__new_1(jr_literal(&jls_6b65741c3861, "No Such Payment Processing Command")))
+			if (jexc != 0) {
+				break
+			}
+		}
+		break
+	}
+	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
+		var l_e int64 = jexc
+		_ = l_e
+		jexc = 0
+		AbResponseHandler__s_sendJspTagRedirect_2__hUU(PaymentProcessTag__uget_pageContext(this), l_e)
+		if (jexc != 0) {
+			return 0
+		}
+		return PaymentProcessTag__uget_SKIP_BODY(this)
+	}
+	if (jexc != 0) {
+		return 0
+	}
+	return 0
+	return 0
+}
+var jls_14ba18a887d8 int64 = 0
+var jls_2cb5532ce722 int64 = 0
+var jls_6b65741c3861 int64 = 0
+
