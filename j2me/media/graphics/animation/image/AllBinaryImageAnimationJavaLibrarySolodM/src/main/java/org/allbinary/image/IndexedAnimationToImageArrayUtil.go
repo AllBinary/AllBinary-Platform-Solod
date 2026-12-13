@@ -68,13 +68,13 @@ func IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width int64, p_he
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71234 bool = true
-_ = jfirst_N71234
+            var jfirst_N71261 bool = true
+_ = jfirst_N71261
             for {
-                if (!jfirst_N71234) {
+                if (!jfirst_N71261) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71234 = false
+                jfirst_N71261 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

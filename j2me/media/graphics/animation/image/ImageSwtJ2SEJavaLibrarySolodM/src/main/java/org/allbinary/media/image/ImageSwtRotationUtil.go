@@ -173,13 +173,13 @@ func ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this int64, p_bufferedImag
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N76621 bool = true
-_ = jfirst_N76621
+            var jfirst_N76648 bool = true
+_ = jfirst_N76648
             for {
-                if (!jfirst_N76621) {
+                if (!jfirst_N76648) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N76621 = false
+                jfirst_N76648 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -250,13 +250,13 @@ func ImageSwtRotationUtil__m_createSpriteImage_1__pA(this int64, p_bufferedImage
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N77611 bool = true
-_ = jfirst_N77611
+            var jfirst_N77638 bool = true
+_ = jfirst_N77638
             for {
-                if (!jfirst_N77611) {
+                if (!jfirst_N77638) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N77611 = false
+                jfirst_N77638 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

@@ -111,13 +111,13 @@ func MultiSelectPaintable__m_update_1__pO(this int64, p_list int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N77804 bool = true
-_ = jfirst_N77804
+            var jfirst_N77819 bool = true
+_ = jfirst_N77819
             for {
-                if (!jfirst_N77804) {
+                if (!jfirst_N77819) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N77804 = false
+                jfirst_N77819 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -150,13 +150,13 @@ _ = jfirst_N77804
         {
             var l_index int64 = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1)
         _ = l_index
-            var jfirst_N78161 bool = true
-_ = jfirst_N78161
+            var jfirst_N78176 bool = true
+_ = jfirst_N78176
             for {
-                if (!jfirst_N78161) {
+                if (!jfirst_N78176) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N78161 = false
+                jfirst_N78176 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

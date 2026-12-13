@@ -750,13 +750,13 @@ func AllBinaryGameCanvas__m_updateMenu2_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N112445 bool = true
-_ = jfirst_N112445
+            var jfirst_N112531 bool = true
+_ = jfirst_N112531
             for {
-                if (!jfirst_N112445) {
+                if (!jfirst_N112531) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N112445 = false
+                jfirst_N112531 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -1643,13 +1643,13 @@ func AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this int64) int64 
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N121286 bool = true
-_ = jfirst_N121286
+            var jfirst_N121372 bool = true
+_ = jfirst_N121372
             for {
-                if (!jfirst_N121286) {
+                if (!jfirst_N121372) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N121286 = false
+                jfirst_N121372 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -1919,13 +1919,13 @@ func AllBinaryGameCanvas__m_buildGame2_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N123882 bool = true
-_ = jfirst_N123882
+            var jfirst_N123968 bool = true
+_ = jfirst_N123968
             for {
-                if (!jfirst_N123882) {
+                if (!jfirst_N123968) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N123882 = false
+                jfirst_N123968 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -2813,13 +2813,13 @@ func AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N133281 bool = true
-_ = jfirst_N133281
+            var jfirst_N133367 bool = true
+_ = jfirst_N133367
             for {
-                if (!jfirst_N133281) {
+                if (!jfirst_N133367) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N133281 = false
+                jfirst_N133367 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

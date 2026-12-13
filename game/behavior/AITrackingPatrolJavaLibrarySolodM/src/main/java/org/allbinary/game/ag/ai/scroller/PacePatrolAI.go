@@ -148,13 +148,13 @@ func PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N79276 bool = true
-_ = jfirst_N79276
+            var jfirst_N79412 bool = true
+_ = jfirst_N79412
             for {
-                if (!jfirst_N79276) {
+                if (!jfirst_N79412) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N79276 = false
+                jfirst_N79412 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

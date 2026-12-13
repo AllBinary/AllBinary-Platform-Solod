@@ -62,26 +62,26 @@ func AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this int64, 
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N67621 bool = true
-_ = jfirst_N67621
+            var jfirst_N67648 bool = true
+_ = jfirst_N67648
             for {
-                if (!jfirst_N67621) {
+                if (!jfirst_N67648) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N67621 = false
+                jfirst_N67648 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N67629 bool = true
-_ = jfirst_N67629
+                var jfirst_N67656 bool = true
+_ = jfirst_N67656
                 for {
-                    if (!jfirst_N67629) {
+                    if (!jfirst_N67656) {
                         l_index2 = ji(l_index2 + 7)
                     }
-                    jfirst_N67629 = false
+                    jfirst_N67656 = false
                     if (!jt(jb(l_index2 < l_size2))) {
                         break
                     }

@@ -63,13 +63,13 @@ func DatabaseEncoder__s_encode_1__pA(p_value int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N67942 bool = true
-_ = jfirst_N67942
+                var jfirst_N69125 bool = true
+_ = jfirst_N69125
                 for {
-                    if (!jfirst_N67942) {
+                    if (!jfirst_N69125) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N67942 = false
+                    jfirst_N69125 = false
                     if (!jt(jb(l_index < jr_alen(l_array)))) {
                         break
                     }
@@ -142,13 +142,13 @@ func DatabaseEncoder__s_decode_1__pS(p_value int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N68725 bool = true
-_ = jfirst_N68725
+                var jfirst_N69908 bool = true
+_ = jfirst_N69908
                 for {
-                    if (!jfirst_N68725) {
+                    if (!jfirst_N69908) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N68725 = false
+                    jfirst_N69908 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

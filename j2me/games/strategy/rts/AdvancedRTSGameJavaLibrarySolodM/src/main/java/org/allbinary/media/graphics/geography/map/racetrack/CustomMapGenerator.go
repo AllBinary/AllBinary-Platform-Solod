@@ -94,26 +94,26 @@ func CustomMapGenerator__m_copyMapIntoCustomMap_0(this int64) int64 {
         {
             var l_index int64 = ji(jr_alen(l_mapArray) - 1)
         _ = l_index
-            var jfirst_N77438 bool = true
-_ = jfirst_N77438
+            var jfirst_N77453 bool = true
+_ = jfirst_N77453
             for {
-                if (!jfirst_N77438) {
+                if (!jfirst_N77453) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N77438 = false
+                jfirst_N77453 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
             {
                 var l_index2 int64 = l_startIndex2
             _ = l_index2
-                var jfirst_N77446 bool = true
-_ = jfirst_N77446
+                var jfirst_N77461 bool = true
+_ = jfirst_N77461
                 for {
-                    if (!jfirst_N77446) {
+                    if (!jfirst_N77461) {
                         l_index2 = ji(l_index2 - 1)
                     }
-                    jfirst_N77446 = false
+                    jfirst_N77461 = false
                     if (!jt(jb(l_index2 >= 0))) {
                         break
                     }

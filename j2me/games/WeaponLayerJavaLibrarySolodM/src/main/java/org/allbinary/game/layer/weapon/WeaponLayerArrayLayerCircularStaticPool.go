@@ -91,13 +91,13 @@ func WeaponLayerArrayLayerCircularStaticPool__m_init_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72117 bool = true
-_ = jfirst_N72117
+            var jfirst_N72132 bool = true
+_ = jfirst_N72132
             for {
-                if (!jfirst_N72117) {
+                if (!jfirst_N72132) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72117 = false
+                jfirst_N72132 = false
                 if (!jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)))) {
                     break
                 }

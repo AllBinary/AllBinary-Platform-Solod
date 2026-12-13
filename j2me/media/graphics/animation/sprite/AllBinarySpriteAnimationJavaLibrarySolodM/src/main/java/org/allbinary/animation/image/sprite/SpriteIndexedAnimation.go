@@ -77,13 +77,13 @@ func SpriteIndexedAnimation__m_setBasicColorP_1__pO(this int64, p_basicColor int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N73762 bool = true
-_ = jfirst_N73762
+            var jfirst_N73789 bool = true
+_ = jfirst_N73789
             for {
-                if (!jfirst_N73762) {
+                if (!jfirst_N73789) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73762 = false
+                jfirst_N73789 = false
                 if (!jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))) {
                     break
                 }

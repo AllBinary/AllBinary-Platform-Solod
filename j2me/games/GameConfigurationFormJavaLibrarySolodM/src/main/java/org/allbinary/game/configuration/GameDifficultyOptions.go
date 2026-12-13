@@ -208,13 +208,13 @@ func GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this int64, p_list int64, p
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N80069 bool = true
-_ = jfirst_N80069
+            var jfirst_N80178 bool = true
+_ = jfirst_N80178
             for {
-                if (!jfirst_N80069) {
+                if (!jfirst_N80178) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N80069 = false
+                jfirst_N80178 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

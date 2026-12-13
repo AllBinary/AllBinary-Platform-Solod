@@ -106,13 +106,13 @@ func DestroyedLayerProcessor__m_process_1__pO(this int64, p_allBinaryLayerManage
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74046 bool = true
-_ = jfirst_N74046
+            var jfirst_N74061 bool = true
+_ = jfirst_N74061
             for {
-                if (!jfirst_N74046) {
+                if (!jfirst_N74061) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74046 = false
+                jfirst_N74061 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

@@ -100,10 +100,10 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this int64) int64 {
         {
             var l_index int64 = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
         _ = l_index
-            var jfirst_N75324 bool = true
-_ = jfirst_N75324
+            var jfirst_N75437 bool = true
+_ = jfirst_N75437
             for {
-                jfirst_N75324 = false
+                jfirst_N75437 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -119,10 +119,10 @@ _ = jfirst_N75324
         {
             var l_index int64 = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
         _ = l_index
-            var jfirst_N75438 bool = true
-_ = jfirst_N75438
+            var jfirst_N75551 bool = true
+_ = jfirst_N75551
             for {
-                jfirst_N75438 = false
+                jfirst_N75551 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -144,10 +144,10 @@ func CommandCurrentSelectionForm__m_addAll_1__pA(this int64, p_items int64) int6
         {
             var l_index int64 = jr_alen(l_items)
         _ = l_index
-            var jfirst_N75577 bool = true
-_ = jfirst_N75577
+            var jfirst_N75690 bool = true
+_ = jfirst_N75690
             for {
-                jfirst_N75577 = false
+                jfirst_N75690 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -229,10 +229,10 @@ func CommandCurrentSelectionForm__m_updateAll_2__pOA(this int64, p_graphics int6
         {
             var l_index int64 = jr_alen(l_items)
         _ = l_index
-            var jfirst_N76762 bool = true
-_ = jfirst_N76762
+            var jfirst_N76875 bool = true
+_ = jfirst_N76875
             for {
-                jfirst_N76762 = false
+                jfirst_N76875 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

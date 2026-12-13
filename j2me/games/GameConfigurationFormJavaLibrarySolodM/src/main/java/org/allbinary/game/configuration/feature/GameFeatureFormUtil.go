@@ -114,13 +114,13 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this int64, p_hashtable int64
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N81046 bool = true
-_ = jfirst_N81046
+            var jfirst_N81198 bool = true
+_ = jfirst_N81198
             for {
-                if (!jfirst_N81046) {
+                if (!jfirst_N81198) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N81046 = false
+                jfirst_N81198 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -187,13 +187,13 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this int64, p_form int64, p_h
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N81863 bool = true
-_ = jfirst_N81863
+            var jfirst_N82015 bool = true
+_ = jfirst_N82015
             for {
-                if (!jfirst_N81863) {
+                if (!jfirst_N82015) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N81863 = false
+                jfirst_N82015 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -232,13 +232,13 @@ func GameFeatureFormUtil__m_setDefault_1__pO(this int64, p_form int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N82353 bool = true
-_ = jfirst_N82353
+            var jfirst_N82505 bool = true
+_ = jfirst_N82505
             for {
-                if (!jfirst_N82353) {
+                if (!jfirst_N82505) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N82353 = false
+                jfirst_N82505 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

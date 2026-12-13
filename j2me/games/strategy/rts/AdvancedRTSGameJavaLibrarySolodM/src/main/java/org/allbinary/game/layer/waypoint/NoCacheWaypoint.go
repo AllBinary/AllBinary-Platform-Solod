@@ -99,13 +99,13 @@ func NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this int64, p_star
             {
                 var l_index int64 = ji(jm_size_0(l_endList) - 1)
             _ = l_index
-                var jfirst_N79718 bool = true
-_ = jfirst_N79718
+                var jfirst_N79733 bool = true
+_ = jfirst_N79733
                 for {
-                    if (!jfirst_N79718) {
+                    if (!jfirst_N79733) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N79718 = false
+                    jfirst_N79733 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

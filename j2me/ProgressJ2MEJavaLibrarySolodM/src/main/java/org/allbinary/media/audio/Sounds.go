@@ -105,13 +105,13 @@ func Sounds__m_init_0(this int64) int64 {
         {
             var l_i int64 = 0
         _ = l_i
-            var jfirst_N82500 bool = true
-_ = jfirst_N82500
+            var jfirst_N82586 bool = true
+_ = jfirst_N82586
             for {
-                if (!jfirst_N82500) {
+                if (!jfirst_N82586) {
                     l_i = ji(l_i + 1)
                 }
-                jfirst_N82500 = false
+                jfirst_N82586 = false
                 if (!jt(jb(l_i < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -198,13 +198,13 @@ func Sounds__m_stopAll_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N83457 bool = true
-_ = jfirst_N83457
+            var jfirst_N83543 bool = true
+_ = jfirst_N83543
             for {
-                if (!jfirst_N83457) {
+                if (!jfirst_N83543) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83457 = false
+                jfirst_N83543 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -252,13 +252,13 @@ func Sounds__m_closeAll_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N83962 bool = true
-_ = jfirst_N83962
+            var jfirst_N84048 bool = true
+_ = jfirst_N84048
             for {
-                if (!jfirst_N83962) {
+                if (!jfirst_N84048) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83962 = false
+                jfirst_N84048 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }

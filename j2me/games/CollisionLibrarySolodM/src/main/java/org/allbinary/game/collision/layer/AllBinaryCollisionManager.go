@@ -82,13 +82,13 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this int64, p_layerManager int
         {
             var l_index int64 = ji(l_startIndex + 1)
         _ = l_index
-            var jfirst_N69963 bool = true
-_ = jfirst_N69963
+            var jfirst_N69978 bool = true
+_ = jfirst_N69978
             for {
-                if (!jfirst_N69963) {
+                if (!jfirst_N69978) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69963 = false
+                jfirst_N69978 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

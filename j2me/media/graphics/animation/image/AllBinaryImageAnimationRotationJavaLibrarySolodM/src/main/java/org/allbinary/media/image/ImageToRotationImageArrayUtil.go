@@ -93,13 +93,13 @@ func ImageToRotationImageArrayUtil__m_generate_3__pOII(this int64, p_image int64
         {
             var l_index int64 = 1
         _ = l_index
-            var jfirst_N70815 bool = true
-_ = jfirst_N70815
+            var jfirst_N70842 bool = true
+_ = jfirst_N70842
             for {
-                if (!jfirst_N70815) {
+                if (!jfirst_N70842) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70815 = false
+                jfirst_N70842 = false
                 if (!jt(jb(l_index < l_totalFrames))) {
                     break
                 }

@@ -89,10 +89,10 @@ func WorkWaypoint__m_visit_1__pO(this int64, p_unitLayer int64) int64 {
             {
                 var l_index int64 = jm_size_0(l_occupyList)
             _ = l_index
-                var jfirst_N79331 bool = true
-_ = jfirst_N79331
+                var jfirst_N79346 bool = true
+_ = jfirst_N79346
                 for {
-                    jfirst_N79331 = false
+                    jfirst_N79346 = false
                     if (!jt(jb(jr_predec(&l_index) >= 0))) {
                         break
                     }

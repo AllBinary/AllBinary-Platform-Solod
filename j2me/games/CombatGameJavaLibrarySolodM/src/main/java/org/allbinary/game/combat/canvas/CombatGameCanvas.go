@@ -152,10 +152,10 @@ func CombatGameCanvas__m_processPlayingGame_0(this int64) int64 {
         {
             var l_index int64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
         _ = l_index
-            var jfirst_N84425 bool = true
-_ = jfirst_N84425
+            var jfirst_N84503 bool = true
+_ = jfirst_N84503
             for {
-                jfirst_N84425 = false
+                jfirst_N84503 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -179,10 +179,10 @@ func CombatGameCanvas__m_cleanupGame_0(this int64) int64 {
         {
             var l_index int64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
         _ = l_index
-            var jfirst_N84620 bool = true
-_ = jfirst_N84620
+            var jfirst_N84698 bool = true
+_ = jfirst_N84698
             for {
-                jfirst_N84620 = false
+                jfirst_N84698 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

@@ -83,26 +83,26 @@ func PropsTileMapPlacementVisitor__m_visit_2__pOA(this int64, p_lastMap int64, p
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70340 bool = true
-_ = jfirst_N70340
+            var jfirst_N70367 bool = true
+_ = jfirst_N70367
             for {
-                if (!jfirst_N70340) {
+                if (!jfirst_N70367) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70340 = false
+                jfirst_N70367 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N70348 bool = true
-_ = jfirst_N70348
+                var jfirst_N70375 bool = true
+_ = jfirst_N70375
                 for {
-                    if (!jfirst_N70348) {
+                    if (!jfirst_N70375) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N70348 = false
+                    jfirst_N70375 = false
                     if (!jt(jb(l_index2 < l_size2))) {
                         break
                     }
@@ -226,13 +226,13 @@ func PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this int64, p_mapArray int6
         {
             var l_index4 int64 = ji(l_index2 - 1)
         _ = l_index4
-            var jfirst_N71962 bool = true
-_ = jfirst_N71962
+            var jfirst_N71989 bool = true
+_ = jfirst_N71989
             for {
-                if (!jfirst_N71962) {
+                if (!jfirst_N71989) {
                     l_index4 = ji(l_index4 - 1)
                 }
-                jfirst_N71962 = false
+                jfirst_N71989 = false
                 if (!jt(jb(l_index4 > 0))) {
                     break
                 }
@@ -245,26 +245,26 @@ _ = jfirst_N71962
                     {
                         var l_index5 int64 = ji(l_index3 + 1)
                     _ = l_index5
-                        var jfirst_N72182 bool = true
-_ = jfirst_N72182
+                        var jfirst_N72209 bool = true
+_ = jfirst_N72209
                         for {
-                            if (!jfirst_N72182) {
+                            if (!jfirst_N72209) {
                                 l_index5 = ji(l_index5 + 1)
                             }
-                            jfirst_N72182 = false
+                            jfirst_N72209 = false
                             if (!jt(jb(l_index5 < ji(l_index - 1)))) {
                                 break
                             }
                         {
                             var l_index6 int64 = ji(l_index4 + 1)
                         _ = l_index6
-                            var jfirst_N72190 bool = true
-_ = jfirst_N72190
+                            var jfirst_N72217 bool = true
+_ = jfirst_N72217
                             for {
-                                if (!jfirst_N72190) {
+                                if (!jfirst_N72217) {
                                     l_index6 = ji(l_index6 + 1)
                                 }
-                                jfirst_N72190 = false
+                                jfirst_N72217 = false
                                 if (!jt(jb(l_index6 < ji(l_index2 - 1)))) {
                                     break
                                 }

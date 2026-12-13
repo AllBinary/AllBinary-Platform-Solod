@@ -622,13 +622,13 @@ func OpenGLCapabilities__m_toString_0(this int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N79144 bool = true
-_ = jfirst_N79144
+                var jfirst_N80327 bool = true
+_ = jfirst_N80327
                 for {
-                    if (!jfirst_N79144) {
+                    if (!jfirst_N80327) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N79144 = false
+                    jfirst_N80327 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

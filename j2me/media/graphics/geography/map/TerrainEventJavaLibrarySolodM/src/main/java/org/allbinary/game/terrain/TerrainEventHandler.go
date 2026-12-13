@@ -142,10 +142,10 @@ func TerrainEventHandler__m_fireEvent_1__pO(this int64, p_eventObject int64) int
         {
             var l_index int64 = jm_size_0(TerrainEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N69420 bool = true
-_ = jfirst_N69420
+            var jfirst_N69463 bool = true
+_ = jfirst_N69463
             for {
-                jfirst_N69420 = false
+                jfirst_N69463 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

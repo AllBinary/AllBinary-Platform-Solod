@@ -160,13 +160,13 @@ func SVGAsJSONSimpleLoader__m_load_1__pS(this int64, p_svgAsJson int64) int64 {
             if (jexc != 0) {
     break
     }
-            var jif_N70298 int64 = 0
+            var jif_N70919 int64 = 0
     if jt(jb(l_svgValue == 0)) {
-    jif_N70298 = l_root
+    jif_N70919 = l_root
     } else {
-    jif_N70298 = jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
+    jif_N70919 = jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
     }
-    var l_svg int64 = jif_N70298
+    var l_svg int64 = jif_N70919
             _ = l_svg
             if (jexc != 0) {
     break
@@ -186,13 +186,13 @@ func SVGAsJSONSimpleLoader__m_load_1__pS(this int64, p_svgAsJson int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N70519 bool = true
-_ = jfirst_N70519
+                var jfirst_N71140 bool = true
+_ = jfirst_N71140
                 for {
-                    if (!jfirst_N70519) {
+                    if (!jfirst_N71140) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N70519 = false
+                    jfirst_N71140 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -263,13 +263,13 @@ func SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this int64, p_pointVector int64,
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71414 bool = true
-_ = jfirst_N71414
+                var jfirst_N72035 bool = true
+_ = jfirst_N72035
                 for {
-                    if (!jfirst_N71414) {
+                    if (!jfirst_N72035) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71414 = false
+                    jfirst_N72035 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -365,13 +365,13 @@ func SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this int64, p_pointVector int64, 
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72506 bool = true
-_ = jfirst_N72506
+            var jfirst_N73127 bool = true
+_ = jfirst_N73127
             for {
-                if (!jfirst_N72506) {
+                if (!jfirst_N73127) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72506 = false
+                jfirst_N73127 = false
                 if (!jt(jb(l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)))) {
                     break
                 }
@@ -580,13 +580,13 @@ func SVGAsJSONSimpleLoader__m_toPoints_1__pO(this int64, p_pointVector int64) in
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75136 bool = true
-_ = jfirst_N75136
+            var jfirst_N75757 bool = true
+_ = jfirst_N75757
             for {
-                if (!jfirst_N75136) {
+                if (!jfirst_N75757) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75136 = false
+                jfirst_N75757 = false
                 if (!jt(jb(l_index < jm_size_0(l_pointVector)))) {
                     break
                 }
@@ -629,13 +629,13 @@ func SVGAsJSONSimpleLoader__s_main_1__pA(p_args int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75695 bool = true
-_ = jfirst_N75695
+            var jfirst_N76316 bool = true
+_ = jfirst_N76316
             for {
-                if (!jfirst_N75695) {
+                if (!jfirst_N76316) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75695 = false
+                jfirst_N76316 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -647,13 +647,13 @@ _ = jfirst_N75695
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N75761 bool = true
-_ = jfirst_N75761
+                var jfirst_N76382 bool = true
+_ = jfirst_N76382
                 for {
-                    if (!jfirst_N75761) {
+                    if (!jfirst_N76382) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N75761 = false
+                    jfirst_N76382 = false
                     if (!jt(jb(l_index2 < l_size2))) {
                         break
                     }

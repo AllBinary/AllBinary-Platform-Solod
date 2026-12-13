@@ -94,13 +94,13 @@ func LayerManager__m_update_1__pO(this int64, p_layerInterface int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71513 bool = true
-_ = jfirst_N71513
+                var jfirst_N71528 bool = true
+_ = jfirst_N71528
                 for {
-                    if (!jfirst_N71513) {
+                    if (!jfirst_N71528) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71513 = false
+                    jfirst_N71528 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -141,13 +141,13 @@ func LayerManager__m_insert_1__pO(this int64, p_layerInterface int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71915 bool = true
-_ = jfirst_N71915
+            var jfirst_N71930 bool = true
+_ = jfirst_N71930
             for {
-                if (!jfirst_N71915) {
+                if (!jfirst_N71930) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71915 = false
+                jfirst_N71930 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -272,10 +272,10 @@ func LayerManager__m_paint_3__pOII(this int64, p_g int64, p_x int64, p_y int64) 
             {
                 var l_index int64 = jm_size_0(LayerManager__uget_list(this))
             _ = l_index
-                var jfirst_N73086 bool = true
-_ = jfirst_N73086
+                var jfirst_N73101 bool = true
+_ = jfirst_N73101
                 for {
-                    jfirst_N73086 = false
+                    jfirst_N73101 = false
                     if (!jt(jb(jr_predec(&l_index) >= 0))) {
                         break
                     }

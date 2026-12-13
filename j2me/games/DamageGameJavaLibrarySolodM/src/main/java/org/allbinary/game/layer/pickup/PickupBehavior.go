@@ -237,13 +237,13 @@ func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this 
         {
             var l_index int64 = PickupBehavior__uget_countedIndex(this)
         _ = l_index
-            var jfirst_N74677 bool = true
-_ = jfirst_N74677
+            var jfirst_N74692 bool = true
+_ = jfirst_N74692
             for {
-                if (!jfirst_N74677) {
+                if (!jfirst_N74692) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74677 = false
+                jfirst_N74692 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -258,10 +258,10 @@ _ = jfirst_N74677
             {
                 var l_index2 int64 = jr_alen(l_pickedUpLayerTypeArray)
             _ = l_index2
-                var jfirst_N74775 bool = true
-_ = jfirst_N74775
+                var jfirst_N74790 bool = true
+_ = jfirst_N74790
                 for {
-                    jfirst_N74775 = false
+                    jfirst_N74790 = false
                     if (!jt(jb(jr_predec(&l_index2) >= 0))) {
                         break
                     }
@@ -303,13 +303,13 @@ func PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this int64, 
         {
             var l_index int64 = PickupBehavior__uget_countedIndex(this)
         _ = l_index
-            var jfirst_N75310 bool = true
-_ = jfirst_N75310
+            var jfirst_N75325 bool = true
+_ = jfirst_N75325
             for {
-                if (!jfirst_N75310) {
+                if (!jfirst_N75325) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75310 = false
+                jfirst_N75325 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

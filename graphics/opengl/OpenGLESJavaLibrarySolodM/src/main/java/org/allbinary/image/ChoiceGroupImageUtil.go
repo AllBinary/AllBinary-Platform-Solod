@@ -93,13 +93,13 @@ func ChoiceGroupImageUtil__m_init_0(this int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71876 bool = true
-_ = jfirst_N71876
+                var jfirst_N71903 bool = true
+_ = jfirst_N71903
                 for {
-                    if (!jfirst_N71876) {
+                    if (!jfirst_N71903) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71876 = false
+                    jfirst_N71903 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -149,13 +149,13 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGL(this int64, p_gl int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N72379 bool = true
-_ = jfirst_N72379
+                var jfirst_N72406 bool = true
+_ = jfirst_N72406
                 for {
-                    if (!jfirst_N72379) {
+                    if (!jfirst_N72406) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N72379 = false
+                    jfirst_N72406 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -205,13 +205,13 @@ func ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this int64, p_graphics int6
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N72885 bool = true
-_ = jfirst_N72885
+                var jfirst_N72912 bool = true
+_ = jfirst_N72912
                 for {
-                    if (!jfirst_N72885) {
+                    if (!jfirst_N72912) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N72885 = false
+                    jfirst_N72912 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

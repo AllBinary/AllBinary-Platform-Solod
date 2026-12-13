@@ -246,13 +246,13 @@ func LayerManagerLogging__m_log_1__pO(this int64, p_layerManager int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72931 bool = true
-_ = jfirst_N72931
+            var jfirst_N72946 bool = true
+_ = jfirst_N72946
             for {
-                if (!jfirst_N72931) {
+                if (!jfirst_N72946) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72931 = false
+                jfirst_N72946 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

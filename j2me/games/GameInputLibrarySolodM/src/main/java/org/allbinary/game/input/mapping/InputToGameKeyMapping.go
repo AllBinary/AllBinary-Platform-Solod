@@ -102,13 +102,13 @@ func InputToGameKeyMapping__m_clear_0(this int64) int64 {
         {
             var l_index int64 = ji(jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1)
         _ = l_index
-            var jfirst_N75509 bool = true
-_ = jfirst_N75509
+            var jfirst_N75587 bool = true
+_ = jfirst_N75587
             for {
-                if (!jfirst_N75509) {
+                if (!jfirst_N75587) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N75509 = false
+                jfirst_N75587 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -142,13 +142,13 @@ func InputToGameKeyMapping__m_addMapping_1__pO(this int64, p_inputToGameKeyMappi
         {
             var l_index int64 = ji(jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1)
         _ = l_index
-            var jfirst_N75745 bool = true
-_ = jfirst_N75745
+            var jfirst_N75823 bool = true
+_ = jfirst_N75823
             for {
-                if (!jfirst_N75745) {
+                if (!jfirst_N75823) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N75745 = false
+                jfirst_N75823 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -179,13 +179,13 @@ func InputToGameKeyMapping__m_addAll_2__pOO(this int64, p_input int64, p_list in
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N76064 bool = true
-_ = jfirst_N76064
+            var jfirst_N76142 bool = true
+_ = jfirst_N76142
             for {
-                if (!jfirst_N76064) {
+                if (!jfirst_N76142) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N76064 = false
+                jfirst_N76142 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -282,13 +282,13 @@ func InputToGameKeyMapping__m_getReverseInstance_1__pI(this int64, p_id int64) i
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N77178 bool = true
-_ = jfirst_N77178
+            var jfirst_N77256 bool = true
+_ = jfirst_N77256
             for {
-                if (!jfirst_N77178) {
+                if (!jfirst_N77256) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N77178 = false
+                jfirst_N77256 = false
                 if (!jt(jb(l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this))))) {
                     break
                 }
@@ -355,10 +355,10 @@ func InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this int64, p_c
         {
             var l_index int64 = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
         _ = l_index
-            var jfirst_N78087 bool = true
-_ = jfirst_N78087
+            var jfirst_N78165 bool = true
+_ = jfirst_N78165
             for {
-                jfirst_N78087 = false
+                jfirst_N78165 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -404,10 +404,10 @@ func InputToGameKeyMapping__m_init_1__pO(this int64, p_canvas int64) int64 {
                 {
                     var l_index int64 = jr_alen(l_negativePlatformToGameKeyMapping)
                 _ = l_index
-                    var jfirst_N78612 bool = true
-_ = jfirst_N78612
+                    var jfirst_N78690 bool = true
+_ = jfirst_N78690
                     for {
-                        jfirst_N78612 = false
+                        jfirst_N78690 = false
                         if (!jt(jb(jr_predec(&l_index) >= 0))) {
                             break
                         }
@@ -425,10 +425,10 @@ _ = jfirst_N78612
             {
                 var l_index int64 = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
             _ = l_index
-                var jfirst_N78762 bool = true
-_ = jfirst_N78762
+                var jfirst_N78840 bool = true
+_ = jfirst_N78840
                 for {
-                    jfirst_N78762 = false
+                    jfirst_N78840 = false
                     if (!jt(jb(jr_predec(&l_index) >= 0))) {
                         break
                     }

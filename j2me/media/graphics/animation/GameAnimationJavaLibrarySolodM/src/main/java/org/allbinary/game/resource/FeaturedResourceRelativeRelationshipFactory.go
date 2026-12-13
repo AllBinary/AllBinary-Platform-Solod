@@ -90,13 +90,13 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N69844 bool = true
-_ = jfirst_N69844
+            var jfirst_N69859 bool = true
+_ = jfirst_N69859
             for {
-                if (!jfirst_N69844) {
+                if (!jfirst_N69859) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69844 = false
+                jfirst_N69859 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -150,13 +150,13 @@ func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this int64,
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70436 bool = true
-_ = jfirst_N70436
+            var jfirst_N70451 bool = true
+_ = jfirst_N70451
             for {
-                if (!jfirst_N70436) {
+                if (!jfirst_N70451) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70436 = false
+                jfirst_N70451 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

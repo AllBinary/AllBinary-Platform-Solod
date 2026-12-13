@@ -147,13 +147,13 @@ func TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this int64, p_x in
             {
                 var l_index int64 = ji(jm_size_0(l_list) - 1)
             _ = l_index
-                var jfirst_N70813 bool = true
-_ = jfirst_N70813
+                var jfirst_N70825 bool = true
+_ = jfirst_N70825
                 for {
-                    if (!jfirst_N70813) {
+                    if (!jfirst_N70825) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N70813 = false
+                    jfirst_N70825 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }
@@ -215,13 +215,13 @@ func TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this int64, p_x int6
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N71611 bool = true
-_ = jfirst_N71611
+            var jfirst_N71623 bool = true
+_ = jfirst_N71623
             for {
-                if (!jfirst_N71611) {
+                if (!jfirst_N71623) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N71611 = false
+                jfirst_N71623 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

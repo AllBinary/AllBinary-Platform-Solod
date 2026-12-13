@@ -153,13 +153,13 @@ func MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this int64, p_geogra
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N73839 bool = true
-_ = jfirst_N73839
+            var jfirst_N73866 bool = true
+_ = jfirst_N73866
             for {
-                if (!jfirst_N73839) {
+                if (!jfirst_N73866) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73839 = false
+                jfirst_N73866 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -236,10 +236,10 @@ func MiniMapLayer__m_paintDots_1__pO(this int64, p_graphics int64) int64 {
         {
             var l_index int64 = l_length
         _ = l_index
-            var jfirst_N74695 bool = true
-_ = jfirst_N74695
+            var jfirst_N74722 bool = true
+_ = jfirst_N74722
             for {
-                jfirst_N74695 = false
+                jfirst_N74722 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

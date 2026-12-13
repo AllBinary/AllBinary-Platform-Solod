@@ -170,13 +170,13 @@ func ScrollCurrentSelectionForm__m_processHorizontalForm_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75084 bool = true
-_ = jfirst_N75084
+            var jfirst_N75104 bool = true
+_ = jfirst_N75104
             for {
-                if (!jfirst_N75084) {
+                if (!jfirst_N75104) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75084 = false
+                jfirst_N75104 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -224,13 +224,13 @@ func ScrollCurrentSelectionForm__m_processVerticalForm_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75641 bool = true
-_ = jfirst_N75641
+            var jfirst_N75661 bool = true
+_ = jfirst_N75661
             for {
-                if (!jfirst_N75641) {
+                if (!jfirst_N75661) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75641 = false
+                jfirst_N75661 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -366,13 +366,13 @@ func ScrollCurrentSelectionForm__m_paint_1__pO(this int64, p_graphics int64) int
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N77097 bool = true
-_ = jfirst_N77097
+                var jfirst_N77117 bool = true
+_ = jfirst_N77117
                 for {
-                    if (!jfirst_N77097) {
+                    if (!jfirst_N77117) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N77097 = false
+                    jfirst_N77117 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

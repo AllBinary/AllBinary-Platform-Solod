@@ -320,13 +320,13 @@ func UnitLayer__m_updateWaypointBehavior_1__pO(this int64, p_geographicMapInterf
         if (jexc != 0) {
     return 0
     }
-        var jif_N103661 int64 = 0
+        var jif_N104611 int64 = 0
     if jt(J2MEUtil__s_isHTML_0()) {
-    jif_N103661 = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
+    jif_N104611 = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
     } else {
-    jif_N103661 = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
+    jif_N104611 = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
     }
-    var l_waypoint int64 = jif_N103661
+    var l_waypoint int64 = jif_N104611
         _ = l_waypoint
         if (jexc != 0) {
     return 0
@@ -458,26 +458,26 @@ func UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this int64) int64 
             {
                 var l_index int64 = ji(l_lastColumn - 1)
             _ = l_index
-                var jfirst_N105285 bool = true
-_ = jfirst_N105285
+                var jfirst_N106235 bool = true
+_ = jfirst_N106235
                 for {
-                    if (!jfirst_N105285) {
+                    if (!jfirst_N106235) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N105285 = false
+                    jfirst_N106235 = false
                     if (!jt(jb(l_index >= l_firstColumn))) {
                         break
                     }
                 {
                     var l_index2 int64 = ji(l_lastRow - 1)
                 _ = l_index2
-                    var jfirst_N105293 bool = true
-_ = jfirst_N105293
+                    var jfirst_N106243 bool = true
+_ = jfirst_N106243
                     for {
-                        if (!jfirst_N105293) {
+                        if (!jfirst_N106243) {
                             l_index2 = ji(l_index2 - 1)
                         }
-                        jfirst_N105293 = false
+                        jfirst_N106243 = false
                         if (!jt(jb(l_index2 >= l_firstRow))) {
                             break
                         }
@@ -581,13 +581,13 @@ func UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this int64, p_pathsLi
         {
             var l_index int64 = ji(jm_size_0(l_pathsList) - 1)
         _ = l_index
-            var jfirst_N106319 bool = true
-_ = jfirst_N106319
+            var jfirst_N107269 bool = true
+_ = jfirst_N107269
             for {
-                if (!jfirst_N106319) {
+                if (!jfirst_N107269) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N106319 = false
+                jfirst_N107269 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -970,13 +970,13 @@ func UnitLayer__m_processInput_1__pO(this int64, p_layerManager int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N110784 bool = true
-_ = jfirst_N110784
+            var jfirst_N111734 bool = true
+_ = jfirst_N111734
             for {
-                if (!jfirst_N110784) {
+                if (!jfirst_N111734) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N110784 = false
+                jfirst_N111734 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -1356,13 +1356,13 @@ func UnitLayer__m_trackToDXYTargetAngle_3__pIII(this int64, p_dx int64, p_dy int
             {
                 var l_index int64 = ji(jm_size_0(l_list) - 1)
             _ = l_index
-                var jfirst_N115749 bool = true
-_ = jfirst_N115749
+                var jfirst_N116699 bool = true
+_ = jfirst_N116699
                 for {
-                    if (!jfirst_N115749) {
+                    if (!jfirst_N116699) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N115749 = false
+                    jfirst_N116699 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

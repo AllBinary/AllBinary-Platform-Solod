@@ -114,10 +114,10 @@ func GeographicMapEventHandler__m_fireEvent_0(this int64) int64 {
         {
             var l_index int64 = jm_size_0(GeographicMapEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N69961 bool = true
-_ = jfirst_N69961
+            var jfirst_N69976 bool = true
+_ = jfirst_N69976
             for {
-                jfirst_N69961 = false
+                jfirst_N69976 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

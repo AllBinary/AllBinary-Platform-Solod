@@ -273,13 +273,13 @@ func GameConfigurationUtil__m_updateChallange_2__pOO(this int64, p_gameOptionsFo
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N80197 bool = true
-_ = jfirst_N80197
+                var jfirst_N81035 bool = true
+_ = jfirst_N81035
                 for {
-                    if (!jfirst_N80197) {
+                    if (!jfirst_N81035) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N80197 = false
+                    jfirst_N81035 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

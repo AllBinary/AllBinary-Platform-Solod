@@ -72,13 +72,13 @@ func LayerPlacer__m_processList_1__pO(this int64, p_list int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70008 bool = true
-_ = jfirst_N70008
+            var jfirst_N70066 bool = true
+_ = jfirst_N70066
             for {
-                if (!jfirst_N70008) {
+                if (!jfirst_N70066) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70008 = false
+                jfirst_N70066 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

@@ -51,13 +51,13 @@ func AnimationDamageFloaters__init_4(this int64, p_layerInterface int64, p_anima
         {
             var l_index int64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)
         _ = l_index
-            var jfirst_N71420 bool = true
-_ = jfirst_N71420
+            var jfirst_N71435 bool = true
+_ = jfirst_N71435
             for {
-                if (!jfirst_N71420) {
+                if (!jfirst_N71435) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N71420 = false
+                jfirst_N71435 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -132,13 +132,13 @@ func AnimationDamageFloaters__m_paint_1__pO(this int64, p_graphics int64) int64 
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N72148 bool = true
-_ = jfirst_N72148
+                var jfirst_N72163 bool = true
+_ = jfirst_N72163
                 for {
-                    if (!jfirst_N72148) {
+                    if (!jfirst_N72163) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N72148 = false
+                    jfirst_N72163 = false
                     if (!jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) {
                         break
                     }

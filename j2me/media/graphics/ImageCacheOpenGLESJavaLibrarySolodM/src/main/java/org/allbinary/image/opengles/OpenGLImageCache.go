@@ -88,13 +88,13 @@ func OpenGLImageCache__m_update_1__pO(this int64, p_gl int64) int64 {
             {
                 var l_index int64 = ji(jm_size_0(OpenGLImageCache__uget_list(this)) - 1)
             _ = l_index
-                var jfirst_N77471 bool = true
-_ = jfirst_N77471
+                var jfirst_N77576 bool = true
+_ = jfirst_N77576
                 for {
-                    if (!jfirst_N77471) {
+                    if (!jfirst_N77576) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N77471 = false
+                    jfirst_N77576 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

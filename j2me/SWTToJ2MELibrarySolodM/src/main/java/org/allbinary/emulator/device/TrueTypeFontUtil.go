@@ -73,13 +73,13 @@ func TrueTypeFontUtil__init_0(this int64) int64 {
     return 0
     }
         }
-        var jif_N80005 int64 = 0
+        var jif_N80137 int64 = 0
     if jt((jb(TrueTypeFontUtil__uget_scale(this) == 2))) {
-    jif_N80005 = jd(1.2)
+    jif_N80137 = jd(1.2)
     } else {
-    jif_N80005 = jd(1.0)
+    jif_N80137 = jd(1.0)
     }
-    TrueTypeFontUtil__uset_widthScale(this, jif_N80005)
+    TrueTypeFontUtil__uset_widthScale(this, jif_N80137)
     return 0
     return 0
 }
@@ -232,13 +232,13 @@ func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N81788 bool = true
-_ = jfirst_N81788
+            var jfirst_N81920 bool = true
+_ = jfirst_N81920
             for {
-                if (!jfirst_N81788) {
+                if (!jfirst_N81920) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N81788 = false
+                jfirst_N81920 = false
                 if (!jt(jb(l_index < jr_alen(l_pixels)))) {
                     break
                 }
@@ -254,13 +254,13 @@ _ = jfirst_N81788
         {
             var l_row int64 = 0
         _ = l_row
-            var jfirst_N81903 bool = true
-_ = jfirst_N81903
+            var jfirst_N82035 bool = true
+_ = jfirst_N82035
             for {
-                if (!jfirst_N81903) {
+                if (!jfirst_N82035) {
                     l_row = ji(l_row + 1)
                 }
-                jfirst_N81903 = false
+                jfirst_N82035 = false
                 if (!jt(jb(l_row < l_height))) {
                     break
                 }
@@ -335,13 +335,13 @@ func TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this int64, p_filename int64, p_c
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N82923 bool = true
-_ = jfirst_N82923
+            var jfirst_N83055 bool = true
+_ = jfirst_N83055
             for {
-                if (!jfirst_N82923) {
+                if (!jfirst_N83055) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N82923 = false
+                jfirst_N83055 = false
                 if (!jt(jb(l_index < TrueTypeFontUtil__uget_size(this)))) {
                     break
                 }
@@ -415,13 +415,13 @@ func TrueTypeFontUtil__m_getFontWidths_2__pSI(this int64, p_filename int64, p_fo
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N84071 bool = true
-_ = jfirst_N84071
+            var jfirst_N84203 bool = true
+_ = jfirst_N84203
             for {
-                if (!jfirst_N84071) {
+                if (!jfirst_N84203) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84071 = false
+                jfirst_N84203 = false
                 if (!jt(jb(l_index < TrueTypeFontUtil__uget_size(this)))) {
                     break
                 }

@@ -183,13 +183,13 @@ func LoadGameForm__m_getChoiceGroup_3__pOSI(this int64, p_list int64, p_name int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N81117 bool = true
-_ = jfirst_N81117
+            var jfirst_N81226 bool = true
+_ = jfirst_N81226
             for {
-                if (!jfirst_N81117) {
+                if (!jfirst_N81226) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N81117 = false
+                jfirst_N81226 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

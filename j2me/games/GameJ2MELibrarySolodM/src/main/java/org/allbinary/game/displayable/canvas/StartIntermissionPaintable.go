@@ -165,13 +165,13 @@ func StartIntermissionPaintable__m_paint_1__pO(this int64, p_graphics int64) int
         {
             var l_index int64 = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)
         _ = l_index
-            var jfirst_N83722 bool = true
-_ = jfirst_N83722
+            var jfirst_N83800 bool = true
+_ = jfirst_N83800
             for {
-                if (!jfirst_N83722) {
+                if (!jfirst_N83800) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N83722 = false
+                jfirst_N83800 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -215,13 +215,13 @@ func StartIntermissionPaintable__m_update_0(this int64) int64 {
         {
             var l_index int64 = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)
         _ = l_index
-            var jfirst_N84468 bool = true
-_ = jfirst_N84468
+            var jfirst_N84546 bool = true
+_ = jfirst_N84546
             for {
-                if (!jfirst_N84468) {
+                if (!jfirst_N84546) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N84468 = false
+                jfirst_N84546 = false
                 if (!jt(jb(l_index >= 1))) {
                     break
                 }

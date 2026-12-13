@@ -453,13 +453,13 @@ func DemoCanvas__m_initCommands_1__pO(this int64, p_cmdListener int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N106595 bool = true
-_ = jfirst_N106595
+            var jfirst_N106765 bool = true
+_ = jfirst_N106765
             for {
-                if (!jfirst_N106595) {
+                if (!jfirst_N106765) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N106595 = false
+                jfirst_N106765 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -1403,16 +1403,7 @@ func DemoCanvas__m_run_0(this int64) int64 {
     break
     }
             } else {
-                for jt(jm_isRunning_0(this)) {
-                    jm_run3_0(this)
-                    if (jexc != 0) {
-    break
-    }
-                }
-                if (jexc != 0) {
-    break
-    }
-                jm_end_0(this)
+                jm_runCanvasLoop_0(this)
                 if (jexc != 0) {
     break
     }
@@ -1432,6 +1423,23 @@ _ = l_e
     return 0
     }
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
+}
+func DemoCanvas__m_runCanvasLoop_0(this int64) int64 {
+        for jt(jm_isRunning_0(this)) {
+            jm_run3_0(this)
+            if (jexc != 0) {
+    break
+    }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+        jm_end_0(this)
         if (jexc != 0) {
     return 0
     }

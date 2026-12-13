@@ -87,13 +87,13 @@ func MultiKeyPressesAI__m_update_0(this int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71785 bool = true
-_ = jfirst_N71785
+                var jfirst_N71843 bool = true
+_ = jfirst_N71843
                 for {
-                    if (!jfirst_N71785) {
+                    if (!jfirst_N71843) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71785 = false
+                    jfirst_N71843 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -117,13 +117,13 @@ _ = jfirst_N71785
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71564 bool = true
-_ = jfirst_N71564
+                var jfirst_N71622 bool = true
+_ = jfirst_N71622
                 for {
-                    if (!jfirst_N71564) {
+                    if (!jfirst_N71622) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71564 = false
+                    jfirst_N71622 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

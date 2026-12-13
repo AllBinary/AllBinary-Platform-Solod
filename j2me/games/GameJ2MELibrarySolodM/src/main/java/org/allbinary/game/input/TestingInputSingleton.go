@@ -138,13 +138,13 @@ func TestingInputSingleton__m_processInputList_2__pOO(this int64, p_allbinaryLay
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N79115 bool = true
-_ = jfirst_N79115
+            var jfirst_N79235 bool = true
+_ = jfirst_N79235
             for {
-                if (!jfirst_N79115) {
+                if (!jfirst_N79235) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N79115 = false
+                jfirst_N79235 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

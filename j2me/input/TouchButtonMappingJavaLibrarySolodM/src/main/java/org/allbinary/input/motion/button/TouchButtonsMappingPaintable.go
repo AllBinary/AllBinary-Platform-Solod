@@ -128,26 +128,26 @@ func TouchButtonsMappingPaintable__m_createPaintableTable_0(this int64) int64 {
         {
             var l_index int64 = ji(l_totalColumns - 1)
         _ = l_index
-            var jfirst_N70377 bool = true
-_ = jfirst_N70377
+            var jfirst_N70404 bool = true
+_ = jfirst_N70404
             for {
-                if (!jfirst_N70377) {
+                if (!jfirst_N70404) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N70377 = false
+                jfirst_N70404 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
             {
                 var l_rowIndex int64 = ji(l_totalRows - 1)
             _ = l_rowIndex
-                var jfirst_N70385 bool = true
-_ = jfirst_N70385
+                var jfirst_N70412 bool = true
+_ = jfirst_N70412
                 for {
-                    if (!jfirst_N70385) {
+                    if (!jfirst_N70412) {
                         l_rowIndex = ji(l_rowIndex - 1)
                     }
-                    jfirst_N70385 = false
+                    jfirst_N70412 = false
                     if (!jt(jb(l_rowIndex >= 0))) {
                         break
                     }
@@ -185,26 +185,26 @@ func TouchButtonsMappingPaintable__m_paint_1__pO(this int64, p_graphics int64) i
         {
             var l_index int64 = ji(l_totalColumns - 1)
         _ = l_index
-            var jfirst_N70882 bool = true
-_ = jfirst_N70882
+            var jfirst_N70909 bool = true
+_ = jfirst_N70909
             for {
-                if (!jfirst_N70882) {
+                if (!jfirst_N70909) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N70882 = false
+                jfirst_N70909 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
             {
                 var l_rowIndex int64 = ji(l_totalRows - 1)
             _ = l_rowIndex
-                var jfirst_N70890 bool = true
-_ = jfirst_N70890
+                var jfirst_N70917 bool = true
+_ = jfirst_N70917
                 for {
-                    if (!jfirst_N70890) {
+                    if (!jfirst_N70917) {
                         l_rowIndex = ji(l_rowIndex - 1)
                     }
-                    jfirst_N70890 = false
+                    jfirst_N70917 = false
                     if (!jt(jb(l_rowIndex >= 0))) {
                         break
                     }

@@ -113,13 +113,13 @@ func GameScrollMenuPaintable__m_setColor_1__pO(this int64, p_basicColor int64) i
         {
             var l_index int64 = ji(jm_size_0(l_scrollSelectionForm) - 1)
         _ = l_index
-            var jfirst_N74560 bool = true
-_ = jfirst_N74560
+            var jfirst_N74595 bool = true
+_ = jfirst_N74595
             for {
-                if (!jfirst_N74560) {
+                if (!jfirst_N74595) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N74560 = false
+                jfirst_N74595 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

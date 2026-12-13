@@ -363,13 +363,13 @@ func BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this int64, p_rtsPlayerLayerI
         {
             var l_index int64 = ji(jm_size_0(l_occupyList) - 1)
         _ = l_index
-            var jfirst_N92558 bool = true
-_ = jfirst_N92558
+            var jfirst_N93322 bool = true
+_ = jfirst_N93322
             for {
-                if (!jfirst_N92558) {
+                if (!jfirst_N93322) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N92558 = false
+                jfirst_N93322 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

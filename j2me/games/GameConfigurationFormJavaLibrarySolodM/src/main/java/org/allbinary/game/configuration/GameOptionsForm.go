@@ -162,13 +162,13 @@ func GameOptionsForm__m_addTextFields_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N82791 bool = true
-_ = jfirst_N82791
+            var jfirst_N83527 bool = true
+_ = jfirst_N83527
             for {
-                if (!jfirst_N82791) {
+                if (!jfirst_N83527) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N82791 = false
+                jfirst_N83527 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -224,13 +224,13 @@ func GameOptionsForm__m_addConfiguration_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N83429 bool = true
-_ = jfirst_N83429
+            var jfirst_N84165 bool = true
+_ = jfirst_N84165
             for {
-                if (!jfirst_N83429) {
+                if (!jfirst_N84165) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83429 = false
+                jfirst_N84165 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -310,13 +310,13 @@ func GameOptionsForm__m_save_1__pO(this int64, p_abeClientInformation int64) int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N84170 bool = true
-_ = jfirst_N84170
+            var jfirst_N84906 bool = true
+_ = jfirst_N84906
             for {
-                if (!jfirst_N84170) {
+                if (!jfirst_N84906) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84170 = false
+                jfirst_N84906 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -390,13 +390,13 @@ _ = jfirst_N84170
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N84947 bool = true
-_ = jfirst_N84947
+            var jfirst_N85683 bool = true
+_ = jfirst_N85683
             for {
-                if (!jfirst_N84947) {
+                if (!jfirst_N85683) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84947 = false
+                jfirst_N85683 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }

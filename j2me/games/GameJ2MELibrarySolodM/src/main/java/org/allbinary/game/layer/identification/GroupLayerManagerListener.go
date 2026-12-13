@@ -91,13 +91,13 @@ func GroupLayerManagerListener__m_clear_0(this int64) int64 {
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N71357 bool = true
-_ = jfirst_N71357
+            var jfirst_N72567 bool = true
+_ = jfirst_N72567
             for {
-                if (!jfirst_N71357) {
+                if (!jfirst_N72567) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N71357 = false
+                jfirst_N72567 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -198,13 +198,13 @@ func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this int64, p_gro
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N72390 bool = true
-_ = jfirst_N72390
+            var jfirst_N73600 bool = true
+_ = jfirst_N73600
             for {
-                if (!jfirst_N72390) {
+                if (!jfirst_N73600) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N72390 = false
+                jfirst_N73600 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -250,13 +250,13 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this int64, p_id int64, p_ex
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N72862 bool = true
-_ = jfirst_N72862
+            var jfirst_N74072 bool = true
+_ = jfirst_N74072
             for {
-                if (!jfirst_N72862) {
+                if (!jfirst_N74072) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N72862 = false
+                jfirst_N74072 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -269,13 +269,13 @@ _ = jfirst_N72862
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N72978 bool = true
-_ = jfirst_N72978
+                var jfirst_N74188 bool = true
+_ = jfirst_N74188
                 for {
-                    if (!jfirst_N72978) {
+                    if (!jfirst_N74188) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N72978 = false
+                    jfirst_N74188 = false
                     if (!jt(jb(l_index2 < l_size2))) {
                         break
                     }
@@ -317,13 +317,13 @@ func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this int64, p
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N73379 bool = true
-_ = jfirst_N73379
+            var jfirst_N74589 bool = true
+_ = jfirst_N74589
             for {
-                if (!jfirst_N73379) {
+                if (!jfirst_N74589) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N73379 = false
+                jfirst_N74589 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -393,13 +393,13 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this int64, p_
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74131 bool = true
-_ = jfirst_N74131
+            var jfirst_N75341 bool = true
+_ = jfirst_N75341
             for {
-                if (!jfirst_N74131) {
+                if (!jfirst_N75341) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74131 = false
+                jfirst_N75341 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -454,13 +454,13 @@ func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this int64, p_
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74796 bool = true
-_ = jfirst_N74796
+            var jfirst_N76006 bool = true
+_ = jfirst_N76006
             for {
-                if (!jfirst_N74796) {
+                if (!jfirst_N76006) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74796 = false
+                jfirst_N76006 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -510,13 +510,13 @@ func GroupLayerManagerListener__m_log_0(this int64) int64 {
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N75334 bool = true
-_ = jfirst_N75334
+            var jfirst_N76544 bool = true
+_ = jfirst_N76544
             for {
-                if (!jfirst_N75334) {
+                if (!jfirst_N76544) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N75334 = false
+                jfirst_N76544 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

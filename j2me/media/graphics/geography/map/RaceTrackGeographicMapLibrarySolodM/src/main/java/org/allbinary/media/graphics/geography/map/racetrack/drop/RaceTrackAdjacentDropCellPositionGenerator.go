@@ -130,10 +130,10 @@ func RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPo
         {
             var l_index int64 = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this))
         _ = l_index
-            var jfirst_N75470 bool = true
-_ = jfirst_N75470
+            var jfirst_N75528 bool = true
+_ = jfirst_N75528
             for {
-                jfirst_N75470 = false
+                jfirst_N75528 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -259,10 +259,10 @@ func RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this int64, p_all
             {
                 var l_index2 int64 = jm_size_0(l_list)
             _ = l_index2
-                var jfirst_N77226 bool = true
-_ = jfirst_N77226
+                var jfirst_N77284 bool = true
+_ = jfirst_N77284
                 for {
-                    jfirst_N77226 = false
+                    jfirst_N77284 = false
                     if (!jt(jb(jr_predec(&l_index2) >= 0))) {
                         break
                     }

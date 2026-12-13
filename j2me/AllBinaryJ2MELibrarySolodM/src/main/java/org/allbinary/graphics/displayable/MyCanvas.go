@@ -182,13 +182,13 @@ func MyCanvas__m_removeAllCommands_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N80596 bool = true
-_ = jfirst_N80596
+            var jfirst_N80708 bool = true
+_ = jfirst_N80708
             for {
-                if (!jfirst_N80596) {
+                if (!jfirst_N80708) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N80596 = false
+                jfirst_N80708 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

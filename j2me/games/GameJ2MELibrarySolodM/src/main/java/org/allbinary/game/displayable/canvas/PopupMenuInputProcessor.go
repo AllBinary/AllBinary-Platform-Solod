@@ -120,13 +120,13 @@ func PopupMenuInputProcessor__m_processInputList_0(this int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N82819 bool = true
-_ = jfirst_N82819
+                var jfirst_N82909 bool = true
+_ = jfirst_N82909
                 for {
-                    if (!jfirst_N82819) {
+                    if (!jfirst_N82909) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N82819 = false
+                    jfirst_N82909 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

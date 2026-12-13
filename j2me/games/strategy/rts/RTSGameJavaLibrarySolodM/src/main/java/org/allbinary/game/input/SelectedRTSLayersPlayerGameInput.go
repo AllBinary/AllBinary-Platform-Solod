@@ -153,13 +153,13 @@ func SelectedRTSLayersPlayerGameInput__m_upgrade_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
         _ = l_index
-            var jfirst_N90781 bool = true
-_ = jfirst_N90781
+            var jfirst_N90874 bool = true
+_ = jfirst_N90874
             for {
-                if (!jfirst_N90781) {
+                if (!jfirst_N90874) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N90781 = false
+                jfirst_N90874 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -237,10 +237,10 @@ func SelectedRTSLayersPlayerGameInput__m_downgrade_0(this int64) int64 {
         {
             var l_index int64 = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
         _ = l_index
-            var jfirst_N91596 bool = true
-_ = jfirst_N91596
+            var jfirst_N91689 bool = true
+_ = jfirst_N91689
             for {
-                jfirst_N91596 = false
+                jfirst_N91689 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -341,13 +341,13 @@ func SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this int64, p_layerM
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N92598 bool = true
-_ = jfirst_N92598
+                var jfirst_N92691 bool = true
+_ = jfirst_N92691
                 for {
-                    if (!jfirst_N92598) {
+                    if (!jfirst_N92691) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N92598 = false
+                    jfirst_N92691 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -521,13 +521,13 @@ func SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this int64) int6
         {
             var l_index int64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
         _ = l_index
-            var jfirst_N94374 bool = true
-_ = jfirst_N94374
+            var jfirst_N94467 bool = true
+_ = jfirst_N94467
             for {
-                if (!jfirst_N94374) {
+                if (!jfirst_N94467) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N94374 = false
+                jfirst_N94467 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -569,13 +569,13 @@ func SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this int64) in
         {
             var l_index int64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
         _ = l_index
-            var jfirst_N94746 bool = true
-_ = jfirst_N94746
+            var jfirst_N94839 bool = true
+_ = jfirst_N94839
             for {
-                if (!jfirst_N94746) {
+                if (!jfirst_N94839) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N94746 = false
+                jfirst_N94839 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -604,13 +604,13 @@ func SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
         _ = l_index
-            var jfirst_N94977 bool = true
-_ = jfirst_N94977
+            var jfirst_N95070 bool = true
+_ = jfirst_N95070
             for {
-                if (!jfirst_N94977) {
+                if (!jfirst_N95070) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N94977 = false
+                jfirst_N95070 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

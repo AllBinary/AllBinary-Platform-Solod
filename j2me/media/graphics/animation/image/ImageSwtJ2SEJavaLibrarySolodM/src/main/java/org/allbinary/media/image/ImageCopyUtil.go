@@ -540,13 +540,13 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int64, p_originalImage int64
             {
                 var l_i int64 = 0
             _ = l_i
-                var jfirst_N91564 bool = true
-_ = jfirst_N91564
+                var jfirst_N91669 bool = true
+_ = jfirst_N91669
                 for {
-                    if (!jfirst_N91564) {
+                    if (!jfirst_N91669) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N91564 = false
+                    jfirst_N91669 = false
                     if (!jt(jb(l_i < l_height))) {
                         break
                     }
@@ -562,26 +562,26 @@ _ = jfirst_N91564
             {
                 var l_index int64 = l_halfWidthDelta
             _ = l_index
-                var jfirst_N91714 bool = true
-_ = jfirst_N91714
+                var jfirst_N91819 bool = true
+_ = jfirst_N91819
                 for {
-                    if (!jfirst_N91714) {
+                    if (!jfirst_N91819) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N91714 = false
+                    jfirst_N91819 = false
                     if (!jt(jb(l_index < l_width))) {
                         break
                     }
                 {
                     var l_index2 int64 = l_halfHeightDelta
                 _ = l_index2
-                    var jfirst_N91722 bool = true
-_ = jfirst_N91722
+                    var jfirst_N91827 bool = true
+_ = jfirst_N91827
                     for {
-                        if (!jfirst_N91722) {
+                        if (!jfirst_N91827) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N91722 = false
+                        jfirst_N91827 = false
                         if (!jt(jb(l_index2 < l_height))) {
                             break
                         }
@@ -645,13 +645,13 @@ _ = jfirst_N91722
             {
                 var l_i int64 = 0
             _ = l_i
-                var jfirst_N90410 bool = true
-_ = jfirst_N90410
+                var jfirst_N90515 bool = true
+_ = jfirst_N90515
                 for {
-                    if (!jfirst_N90410) {
+                    if (!jfirst_N90515) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N90410 = false
+                    jfirst_N90515 = false
                     if (!jt(jb(l_i < l_height))) {
                         break
                     }
@@ -667,26 +667,26 @@ _ = jfirst_N90410
             {
                 var l_index int64 = l_halfWidthDelta
             _ = l_index
-                var jfirst_N90560 bool = true
-_ = jfirst_N90560
+                var jfirst_N90665 bool = true
+_ = jfirst_N90665
                 for {
-                    if (!jfirst_N90560) {
+                    if (!jfirst_N90665) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N90560 = false
+                    jfirst_N90665 = false
                     if (!jt(jb(l_index < l_width))) {
                         break
                     }
                 {
                     var l_index2 int64 = l_halfHeightDelta
                 _ = l_index2
-                    var jfirst_N90568 bool = true
-_ = jfirst_N90568
+                    var jfirst_N90673 bool = true
+_ = jfirst_N90673
                     for {
-                        if (!jfirst_N90568) {
+                        if (!jfirst_N90673) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N90568 = false
+                        jfirst_N90673 = false
                         if (!jt(jb(l_index2 < l_height))) {
                             break
                         }

@@ -326,13 +326,13 @@ func HumanRTSPlayerGameInput__m_makeSelection_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(l_rtsLayerList) - 1)
         _ = l_index
-            var jfirst_N100889 bool = true
-_ = jfirst_N100889
+            var jfirst_N101017 bool = true
+_ = jfirst_N101017
             for {
-                if (!jfirst_N100889) {
+                if (!jfirst_N101017) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N100889 = false
+                jfirst_N101017 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -432,13 +432,13 @@ func HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(this int64,
         {
             var l_index int64 = ji(jm_size_0(jm_getMotionGestureInputList_0(this)) - 1)
         _ = l_index
-            var jfirst_N102105 bool = true
-_ = jfirst_N102105
+            var jfirst_N102233 bool = true
+_ = jfirst_N102233
             for {
-                if (!jfirst_N102105) {
+                if (!jfirst_N102233) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N102105 = false
+                jfirst_N102233 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

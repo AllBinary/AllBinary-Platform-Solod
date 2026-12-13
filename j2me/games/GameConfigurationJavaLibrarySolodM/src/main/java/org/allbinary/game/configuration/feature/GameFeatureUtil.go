@@ -131,13 +131,13 @@ func GameFeatureUtil__m_setDefault_1__pO(this int64, p_choiceGroup int64) int64 
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75207 bool = true
-_ = jfirst_N75207
+            var jfirst_N75258 bool = true
+_ = jfirst_N75258
             for {
-                if (!jfirst_N75207) {
+                if (!jfirst_N75258) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75207 = false
+                jfirst_N75258 = false
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     break
                 }
@@ -251,13 +251,13 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this int64, p_choiceGroup int64) in
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N76309 bool = true
-_ = jfirst_N76309
+            var jfirst_N76360 bool = true
+_ = jfirst_N76360
             for {
-                if (!jfirst_N76309) {
+                if (!jfirst_N76360) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N76309 = false
+                jfirst_N76360 = false
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     break
                 }
@@ -358,13 +358,13 @@ func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this int64, p_choice
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N77365 bool = true
-_ = jfirst_N77365
+            var jfirst_N77416 bool = true
+_ = jfirst_N77416
             for {
-                if (!jfirst_N77365) {
+                if (!jfirst_N77416) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N77365 = false
+                jfirst_N77416 = false
                 if (!jt(jb(l_index < jr_alen(l_selectedArray_return)))) {
                     break
                 }
@@ -473,13 +473,13 @@ func GameFeatureUtil__m_updateExclusive_1__pS(this int64, p_selectedChoiceLabel 
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N78590 bool = true
-_ = jfirst_N78590
+            var jfirst_N78641 bool = true
+_ = jfirst_N78641
             for {
-                if (!jfirst_N78590) {
+                if (!jfirst_N78641) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N78590 = false
+                jfirst_N78641 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -527,13 +527,13 @@ func GameFeatureUtil__m_updateExclusiveList_2__pOO(this int64, p_gameFeature int
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N79033 bool = true
-_ = jfirst_N79033
+                var jfirst_N79084 bool = true
+_ = jfirst_N79084
                 for {
-                    if (!jfirst_N79033) {
+                    if (!jfirst_N79084) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N79033 = false
+                    jfirst_N79084 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

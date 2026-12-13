@@ -114,20 +114,20 @@ func Waypoint__m_releaseCachedPaths_0(this int64) int64 {
         {
             var l_columnIndex int64 = jr_alen(Waypoint__uget_paths(this))
         _ = l_columnIndex
-            var jfirst_N80662 bool = true
-_ = jfirst_N80662
+            var jfirst_N80677 bool = true
+_ = jfirst_N80677
             for {
-                jfirst_N80662 = false
+                jfirst_N80677 = false
                 if (!jt(jb(jr_predec(&l_columnIndex) >= 0))) {
                     break
                 }
             {
                 var l_rowIndex int64 = jr_alen(Waypoint__uget_paths(this))
             _ = l_rowIndex
-                var jfirst_N80670 bool = true
-_ = jfirst_N80670
+                var jfirst_N80685 bool = true
+_ = jfirst_N80685
                 for {
-                    jfirst_N80670 = false
+                    jfirst_N80685 = false
                     if (!jt(jb(jr_predec(&l_rowIndex) >= 0))) {
                         break
                     }
@@ -196,13 +196,13 @@ func Waypoint__m_getEndGeographicMapCellPosition_1__pO(this int64, p_startGeogra
             {
                 var l_index int64 = ji(jm_size_0(Waypoint__uget_endList(this)) - 1)
             _ = l_index
-                var jfirst_N81540 bool = true
-_ = jfirst_N81540
+                var jfirst_N81555 bool = true
+_ = jfirst_N81555
                 for {
-                    if (!jfirst_N81540) {
+                    if (!jfirst_N81555) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N81540 = false
+                    jfirst_N81555 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }
@@ -327,20 +327,20 @@ func Waypoint__m_clearPaths_0(this int64) int64 {
         {
             var l_columnIndex int64 = jr_alen(Waypoint__uget_paths(this))
         _ = l_columnIndex
-            var jfirst_N83161 bool = true
-_ = jfirst_N83161
+            var jfirst_N83176 bool = true
+_ = jfirst_N83176
             for {
-                jfirst_N83161 = false
+                jfirst_N83176 = false
                 if (!jt(jb(jr_predec(&l_columnIndex) >= 0))) {
                     break
                 }
             {
                 var l_rowIndex int64 = jr_alen(Waypoint__uget_paths(this))
             _ = l_rowIndex
-                var jfirst_N83169 bool = true
-_ = jfirst_N83169
+                var jfirst_N83184 bool = true
+_ = jfirst_N83184
                 for {
-                    jfirst_N83169 = false
+                    jfirst_N83184 = false
                     if (!jt(jb(jr_predec(&l_rowIndex) >= 0))) {
                         break
                     }

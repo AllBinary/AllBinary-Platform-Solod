@@ -419,13 +419,13 @@ func ScrollSelectionForm__m_getItemIndex_1__pO(this int64, p_item int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N84409 bool = true
-_ = jfirst_N84409
+            var jfirst_N84507 bool = true
+_ = jfirst_N84507
             for {
-                if (!jfirst_N84409) {
+                if (!jfirst_N84507) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84409 = false
+                jfirst_N84507 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -523,13 +523,13 @@ func ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this int64, p_point i
         {
             var l_index int64 = l_start
         _ = l_index
-            var jfirst_N85371 bool = true
-_ = jfirst_N85371
+            var jfirst_N85469 bool = true
+_ = jfirst_N85469
             for {
-                if (!jfirst_N85371) {
+                if (!jfirst_N85469) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N85371 = false
+                jfirst_N85469 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

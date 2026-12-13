@@ -91,13 +91,13 @@ func ImageCache__m_getIndex_1__pO(this int64, p_key int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75331 bool = true
-_ = jfirst_N75331
+            var jfirst_N75556 bool = true
+_ = jfirst_N75556
             for {
-                if (!jfirst_N75331) {
+                if (!jfirst_N75556) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75331 = false
+                jfirst_N75556 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

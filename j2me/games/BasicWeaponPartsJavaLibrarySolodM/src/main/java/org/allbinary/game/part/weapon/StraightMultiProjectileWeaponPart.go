@@ -129,13 +129,13 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this int64, p_a
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74354 bool = true
-_ = jfirst_N74354
+            var jfirst_N74369 bool = true
+_ = jfirst_N74369
             for {
-                if (!jfirst_N74354) {
+                if (!jfirst_N74369) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74354 = false
+                jfirst_N74369 = false
                 if (!jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) {
                     break
                 }

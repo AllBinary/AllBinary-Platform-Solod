@@ -106,10 +106,10 @@ func GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this int64) int
         {
             var l_index int64 = jm_size_0(l_list)
         _ = l_index
-            var jfirst_N77123 bool = true
-_ = jfirst_N77123
+            var jfirst_N77138 bool = true
+_ = jfirst_N77138
             for {
-                jfirst_N77123 = false
+                jfirst_N77138 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

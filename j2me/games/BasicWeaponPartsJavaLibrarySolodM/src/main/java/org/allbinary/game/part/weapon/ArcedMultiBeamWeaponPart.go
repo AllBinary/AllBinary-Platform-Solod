@@ -91,13 +91,13 @@ func ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this int64, p_allbinaryL
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N73847 bool = true
-_ = jfirst_N73847
+            var jfirst_N73862 bool = true
+_ = jfirst_N73862
             for {
-                if (!jfirst_N73847) {
+                if (!jfirst_N73862) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73847 = false
+                jfirst_N73862 = false
                 if (!jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
                     break
                 }

@@ -78,13 +78,13 @@ func ImageCacheBase__init_0(this int64) int64 {
         {
             var l_index int64 = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)
         _ = l_index
-            var jfirst_N74824 bool = true
-_ = jfirst_N74824
+            var jfirst_N74894 bool = true
+_ = jfirst_N74894
             for {
-                if (!jfirst_N74824) {
+                if (!jfirst_N74894) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N74824 = false
+                jfirst_N74894 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -100,13 +100,13 @@ _ = jfirst_N74824
         {
             var l_index int64 = ji(jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1)
         _ = l_index
-            var jfirst_N74966 bool = true
-_ = jfirst_N74966
+            var jfirst_N75036 bool = true
+_ = jfirst_N75036
             for {
-                if (!jfirst_N74966) {
+                if (!jfirst_N75036) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N74966 = false
+                jfirst_N75036 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -152,13 +152,13 @@ func ImageCacheBase__m_releaseAll_0(this int64) int64 {
         {
             var l_index int64 = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)
         _ = l_index
-            var jfirst_N75322 bool = true
-_ = jfirst_N75322
+            var jfirst_N75392 bool = true
+_ = jfirst_N75392
             for {
-                if (!jfirst_N75322) {
+                if (!jfirst_N75392) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N75322 = false
+                jfirst_N75392 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -194,13 +194,13 @@ func ImageCacheBase__m_getIndexWH_2__pII(this int64, p_width int64, p_height int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75701 bool = true
-_ = jfirst_N75701
+            var jfirst_N75771 bool = true
+_ = jfirst_N75771
             for {
-                if (!jfirst_N75701) {
+                if (!jfirst_N75771) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75701 = false
+                jfirst_N75771 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -291,13 +291,13 @@ func ImageCacheBase__m_toString_0(this int64) int64 {
         {
             var l_index int64 = ji(ImageCacheBase__uget_nextIndex(this) - 1)
         _ = l_index
-            var jfirst_N76842 bool = true
-_ = jfirst_N76842
+            var jfirst_N76912 bool = true
+_ = jfirst_N76912
             for {
-                if (!jfirst_N76842) {
+                if (!jfirst_N76912) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N76842 = false
+                jfirst_N76912 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

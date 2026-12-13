@@ -142,13 +142,13 @@ func ImageUtil__m_createBufferedImage_3__pAIZ(this int64, p_bufferedImageArray i
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N96555 bool = true
-_ = jfirst_N96555
+            var jfirst_N96644 bool = true
+_ = jfirst_N96644
             for {
-                if (!jfirst_N96555) {
+                if (!jfirst_N96644) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N96555 = false
+                jfirst_N96644 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -198,13 +198,13 @@ func ImageUtil__m_createBufferedImage2_3__pADZ(this int64, p_bufferedImageArray 
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N97230 bool = true
-_ = jfirst_N97230
+            var jfirst_N97319 bool = true
+_ = jfirst_N97319
             for {
-                if (!jfirst_N97230) {
+                if (!jfirst_N97319) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N97230 = false
+                jfirst_N97319 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -252,13 +252,13 @@ func ImageUtil__m_createBufferedImage3_4__pAIIZ(this int64, p_bufferedImageArray
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N97833 bool = true
-_ = jfirst_N97833
+            var jfirst_N97922 bool = true
+_ = jfirst_N97922
             for {
-                if (!jfirst_N97833) {
+                if (!jfirst_N97922) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N97833 = false
+                jfirst_N97922 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

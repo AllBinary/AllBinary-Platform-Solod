@@ -84,10 +84,10 @@ func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this int64, p_graphics in
         {
             var l_index int64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this))
         _ = l_index
-            var jfirst_N75991 bool = true
-_ = jfirst_N75991
+            var jfirst_N76026 bool = true
+_ = jfirst_N76026
             for {
-                jfirst_N75991 = false
+                jfirst_N76026 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

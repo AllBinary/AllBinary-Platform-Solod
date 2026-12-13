@@ -436,13 +436,13 @@ func BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this int64) int64 {
         {
             var l_index2 int64 = ji(jm_size_0(l_occupyList) - 1)
         _ = l_index2
-            var jfirst_N90315 bool = true
-_ = jfirst_N90315
+            var jfirst_N91561 bool = true
+_ = jfirst_N91561
             for {
-                if (!jfirst_N90315) {
+                if (!jfirst_N91561) {
                     l_index2 = ji(l_index2 - 1)
                 }
-                jfirst_N90315 = false
+                jfirst_N91561 = false
                 if (!jt(jb(l_index2 >= 0))) {
                     break
                 }
@@ -457,13 +457,13 @@ _ = jfirst_N90315
             {
                 var l_index int64 = ji(jm_size_0(l_surroundList) - 1)
             _ = l_index
-                var jfirst_N90408 bool = true
-_ = jfirst_N90408
+                var jfirst_N91654 bool = true
+_ = jfirst_N91654
                 for {
-                    if (!jfirst_N90408) {
+                    if (!jfirst_N91654) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N90408 = false
+                    jfirst_N91654 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

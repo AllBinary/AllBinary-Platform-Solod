@@ -83,13 +83,13 @@ func AllBinaryLayerManager__m_log_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70008 bool = true
-_ = jfirst_N70008
+            var jfirst_N70023 bool = true
+_ = jfirst_N70023
             for {
-                if (!jfirst_N70008) {
+                if (!jfirst_N70023) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70008 = false
+                jfirst_N70023 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -156,10 +156,10 @@ func AllBinaryLayerManager__m_appendProcessors_1__pO(this int64, p_layerInterfac
         {
             var l_index int64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
         _ = l_index
-            var jfirst_N70619 bool = true
-_ = jfirst_N70619
+            var jfirst_N70634 bool = true
+_ = jfirst_N70634
             for {
-                jfirst_N70619 = false
+                jfirst_N70634 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -197,10 +197,10 @@ func AllBinaryLayerManager__m_remove_1__pO(this int64, p_layerInterface int64) i
         {
             var l_index int64 = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
         _ = l_index
-            var jfirst_N70987 bool = true
-_ = jfirst_N70987
+            var jfirst_N71002 bool = true
+_ = jfirst_N71002
             for {
-                jfirst_N70987 = false
+                jfirst_N71002 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -232,13 +232,13 @@ func AllBinaryLayerManager__m_process_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71317 bool = true
-_ = jfirst_N71317
+            var jfirst_N71332 bool = true
+_ = jfirst_N71332
             for {
-                if (!jfirst_N71317) {
+                if (!jfirst_N71332) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71317 = false
+                jfirst_N71332 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -266,13 +266,13 @@ func AllBinaryLayerManager__m_cleanup_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71574 bool = true
-_ = jfirst_N71574
+            var jfirst_N71589 bool = true
+_ = jfirst_N71589
             for {
-                if (!jfirst_N71574) {
+                if (!jfirst_N71589) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71574 = false
+                jfirst_N71589 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

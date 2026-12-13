@@ -131,13 +131,13 @@ func RTSLayerHudPaintable__m_paint_1__pO(this int64, p_graphics int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N77858 bool = true
-_ = jfirst_N77858
+            var jfirst_N77873 bool = true
+_ = jfirst_N77873
             for {
-                if (!jfirst_N77858) {
+                if (!jfirst_N77873) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N77858 = false
+                jfirst_N77873 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

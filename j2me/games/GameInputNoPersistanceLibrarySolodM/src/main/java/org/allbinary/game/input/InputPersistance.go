@@ -148,13 +148,13 @@ func InputPersistance__m_save_2__pOO(this int64, p_abeClientInformation int64, p
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71295 bool = true
-_ = jfirst_N71295
+            var jfirst_N71338 bool = true
+_ = jfirst_N71338
             for {
-                if (!jfirst_N71295) {
+                if (!jfirst_N71338) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71295 = false
+                jfirst_N71338 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -169,13 +169,13 @@ _ = jfirst_N71295
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N71420 bool = true
-_ = jfirst_N71420
+                var jfirst_N71463 bool = true
+_ = jfirst_N71463
                 for {
-                    if (!jfirst_N71420) {
+                    if (!jfirst_N71463) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N71420 = false
+                    jfirst_N71463 = false
                     if (!jt(jb(l_index2 < jm_size_0(l_list)))) {
                         break
                     }

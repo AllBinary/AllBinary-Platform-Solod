@@ -345,10 +345,10 @@ func WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this int64, p_rtsPlayerLayerI
         {
             var l_index int64 = jm_size_0(l_list)
         _ = l_index
-            var jfirst_N92894 bool = true
-_ = jfirst_N92894
+            var jfirst_N93658 bool = true
+_ = jfirst_N93658
             for {
-                jfirst_N92894 = false
+                jfirst_N93658 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

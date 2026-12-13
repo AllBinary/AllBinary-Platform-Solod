@@ -94,13 +94,13 @@ func AssignWaypointsUtil__m_set_2__pOO(this int64, p_unitLayer int64, p_ownerAdv
             {
                 var l_index int64 = ji(jm_size_0(l_list) - 1)
             _ = l_index
-                var jfirst_N79143 bool = true
-_ = jfirst_N79143
+                var jfirst_N79158 bool = true
+_ = jfirst_N79158
                 for {
-                    if (!jfirst_N79143) {
+                    if (!jfirst_N79158) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N79143 = false
+                    jfirst_N79158 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

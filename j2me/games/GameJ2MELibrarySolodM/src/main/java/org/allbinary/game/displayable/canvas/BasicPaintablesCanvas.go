@@ -76,13 +76,13 @@ func BasicPaintablesCanvas__m_paint_1__pO(this int64, p_graphics int64) int64 {
         {
             var l_index int64 = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)
         _ = l_index
-            var jfirst_N78999 bool = true
-_ = jfirst_N78999
+            var jfirst_N79104 bool = true
+_ = jfirst_N79104
             for {
-                if (!jfirst_N78999) {
+                if (!jfirst_N79104) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N78999 = false
+                jfirst_N79104 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

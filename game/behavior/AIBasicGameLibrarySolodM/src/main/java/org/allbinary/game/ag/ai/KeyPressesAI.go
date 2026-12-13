@@ -59,13 +59,13 @@ func KeyPressesAI__init_3(this int64, p_hashtable int64, p_ownerLayerInterface i
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71134 bool = true
-_ = jfirst_N71134
+            var jfirst_N71192 bool = true
+_ = jfirst_N71192
             for {
-                if (!jfirst_N71134) {
+                if (!jfirst_N71192) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71134 = false
+                jfirst_N71192 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -99,13 +99,13 @@ func KeyPressesAI__m_processAI_1__pO(this int64, p_allBinaryLayerManager int64) 
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N71417 bool = true
-_ = jfirst_N71417
+                var jfirst_N71475 bool = true
+_ = jfirst_N71475
                 for {
-                    if (!jfirst_N71417) {
+                    if (!jfirst_N71475) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N71417 = false
+                    jfirst_N71475 = false
                     if (!jt(jb(l_index < jr_alen(KeyPressesAI__uget_keys(this))))) {
                         break
                     }

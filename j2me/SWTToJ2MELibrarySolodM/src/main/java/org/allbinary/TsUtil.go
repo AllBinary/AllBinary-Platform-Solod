@@ -120,13 +120,13 @@ func TsUtil__m_getRecord_2__pOI(this int64, p_anyType int64, p_recordId int64) i
     return 0
     }
         }
-        var jif_N74731 int64 = 0
+        var jif_N75546 int64 = 0
     if jt(jb(jr_alen(l_data) < 1)) {
-    jif_N74731 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+    jif_N75546 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     } else {
-    jif_N74731 = l_data
+    jif_N75546 = l_data
     }
-    return jif_N74731
+    return jif_N75546
     return 0
     return 0
 }

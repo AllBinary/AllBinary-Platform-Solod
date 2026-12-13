@@ -139,13 +139,13 @@ func PathAnimation__m_paintXY_3__pOII(this int64, p_graphics int64, p_x int64, p
                     {
                         var l_index int64 = 0
                     _ = l_index
-                        var jfirst_N76923 bool = true
-_ = jfirst_N76923
+                        var jfirst_N76938 bool = true
+_ = jfirst_N76938
                         for {
-                            if (!jfirst_N76923) {
+                            if (!jfirst_N76938) {
                                 l_index = ji(l_index + 1)
                             }
-                            jfirst_N76923 = false
+                            jfirst_N76938 = false
                             if (!jt(jb(l_index < ji(l_size - 1)))) {
                                 break
                             }

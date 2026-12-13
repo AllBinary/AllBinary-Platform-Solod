@@ -265,8 +265,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N72849 int64 = jexc
-_ = jsave_N72849
+            var jsave_N72892 int64 = jexc
+_ = jsave_N72892
             jexc = 0
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -279,7 +279,7 @@ _ = jsave_N72849
     }
             }
             if (jexc == 0) {
-    jexc = jsave_N72849
+    jexc = jsave_N72892
     }
         }
         if (jexc != 0) {
@@ -347,13 +347,13 @@ func InputPersistance__m_save_2__pOO(this int64, p_abeClientInformation int64, p
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N76155 bool = true
-_ = jfirst_N76155
+                var jfirst_N76198 bool = true
+_ = jfirst_N76198
                 for {
-                    if (!jfirst_N76155) {
+                    if (!jfirst_N76198) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N76155 = false
+                    jfirst_N76198 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -368,13 +368,13 @@ _ = jfirst_N76155
                 {
                     var l_index2 int64 = 0
                 _ = l_index2
-                    var jfirst_N76292 bool = true
-_ = jfirst_N76292
+                    var jfirst_N76335 bool = true
+_ = jfirst_N76335
                     for {
-                        if (!jfirst_N76292) {
+                        if (!jfirst_N76335) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N76292 = false
+                        jfirst_N76335 = false
                         if (!jt(jb(l_index2 < jm_size_0(l_list)))) {
                             break
                         }
@@ -434,8 +434,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N75367 int64 = jexc
-_ = jsave_N75367
+            var jsave_N75410 int64 = jexc
+_ = jsave_N75410
             jexc = 0
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -448,7 +448,7 @@ _ = jsave_N75367
     }
             }
             if (jexc == 0) {
-    jexc = jsave_N75367
+    jexc = jsave_N75410
     }
         }
         if (jexc != 0) {

@@ -67,13 +67,13 @@ func ComboSequenceAI__m_processAI_1__pO(this int64, p_allBinaryLayerManager int6
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70244 bool = true
-_ = jfirst_N70244
+            var jfirst_N70259 bool = true
+_ = jfirst_N70259
             for {
-                if (!jfirst_N70244) {
+                if (!jfirst_N70259) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70244 = false
+                jfirst_N70259 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

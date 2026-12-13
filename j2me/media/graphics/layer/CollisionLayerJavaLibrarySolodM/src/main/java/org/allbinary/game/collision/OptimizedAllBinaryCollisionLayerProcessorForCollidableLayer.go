@@ -80,13 +80,13 @@ func OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3_
             {
                 var l_index int64 = ji(l_startIndex + 1)
             _ = l_index
-                var jfirst_N70569 bool = true
-_ = jfirst_N70569
+                var jfirst_N70584 bool = true
+_ = jfirst_N70584
                 for {
-                    if (!jfirst_N70569) {
+                    if (!jfirst_N70584) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N70569 = false
+                    jfirst_N70584 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

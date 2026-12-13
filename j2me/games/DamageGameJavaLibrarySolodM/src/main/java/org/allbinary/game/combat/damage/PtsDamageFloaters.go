@@ -87,13 +87,13 @@ func PtsDamageFloaters__init_1(this int64, p_layerInterface int64) int64 {
         {
             var l_index int64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1)
         _ = l_index
-            var jfirst_N70656 bool = true
-_ = jfirst_N70656
+            var jfirst_N70671 bool = true
+_ = jfirst_N70671
             for {
-                if (!jfirst_N70656) {
+                if (!jfirst_N70671) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N70656 = false
+                jfirst_N70671 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -168,13 +168,13 @@ func PtsDamageFloaters__m_paint_1__pO(this int64, p_graphics int64) int64 {
         {
             var l_index int64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1)
         _ = l_index
-            var jfirst_N71316 bool = true
-_ = jfirst_N71316
+            var jfirst_N71331 bool = true
+_ = jfirst_N71331
             for {
-                if (!jfirst_N71316) {
+                if (!jfirst_N71331) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N71316 = false
+                jfirst_N71331 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

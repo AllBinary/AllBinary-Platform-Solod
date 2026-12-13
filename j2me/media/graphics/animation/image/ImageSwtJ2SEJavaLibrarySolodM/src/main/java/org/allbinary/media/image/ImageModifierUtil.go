@@ -144,26 +144,26 @@ func ImageModifierUtil__m_setColor_4__pOOIO(this int64, p_unusedOriginalImage in
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N74805 bool = true
-_ = jfirst_N74805
+                var jfirst_N74832 bool = true
+_ = jfirst_N74832
                 for {
-                    if (!jfirst_N74805) {
+                    if (!jfirst_N74832) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N74805 = false
+                    jfirst_N74832 = false
                     if (!jt(jb(l_index < l_width))) {
                         break
                     }
                 {
                     var l_index2 int64 = 0
                 _ = l_index2
-                    var jfirst_N74813 bool = true
-_ = jfirst_N74813
+                    var jfirst_N74840 bool = true
+_ = jfirst_N74840
                     for {
-                        if (!jfirst_N74813) {
+                        if (!jfirst_N74840) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N74813 = false
+                        jfirst_N74840 = false
                         if (!jt(jb(l_index2 < l_height))) {
                             break
                         }
@@ -285,13 +285,13 @@ func ImageModifierUtil__m_changeColor_4__pOOIO(this int64, p_unusedOriginalImage
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N76800 bool = true
-_ = jfirst_N76800
+                var jfirst_N76827 bool = true
+_ = jfirst_N76827
                 for {
-                    if (!jfirst_N76800) {
+                    if (!jfirst_N76827) {
                         l_index = ji(l_index + 4)
                     }
-                    jfirst_N76800 = false
+                    jfirst_N76827 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -409,13 +409,13 @@ func ImageModifierUtil__m_getImageArray_1__pA(this int64, p_originalImageArray i
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N78563 bool = true
-_ = jfirst_N78563
+                var jfirst_N78590 bool = true
+_ = jfirst_N78590
                 for {
-                    if (!jfirst_N78563) {
+                    if (!jfirst_N78590) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N78563 = false
+                    jfirst_N78590 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

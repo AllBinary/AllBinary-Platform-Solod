@@ -82,10 +82,10 @@ func ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this int64, p_images int64, p_widt
         {
             var l_index int64 = jr_alen(l_images)
         _ = l_index
-            var jfirst_N71406 bool = true
-_ = jfirst_N71406
+            var jfirst_N71433 bool = true
+_ = jfirst_N71433
             for {
-                jfirst_N71406 = false
+                jfirst_N71433 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

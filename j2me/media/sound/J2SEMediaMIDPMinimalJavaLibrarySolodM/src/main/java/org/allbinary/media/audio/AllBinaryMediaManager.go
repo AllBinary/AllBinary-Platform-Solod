@@ -145,7 +145,7 @@ func AllBinaryMediaManager__s_createPlayer_1__pS(p_resource int64) int64 {
     AllBinaryMediaManager__clinit()
     var l_resource int64 = p_resource
     _ = l_resource
-        if jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) {
+        if jt(jb(jt(jb(jt(jb(l_resource != 0)) && jt(jb(Manager__sget_TONE_DEVICE_LOCATOR() != 0)))) && jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())))) {
             return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())))
         } else if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) {
             for {

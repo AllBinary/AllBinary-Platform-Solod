@@ -116,10 +116,10 @@ func DestroyedEventHandler__m_fireEvent_1__pO(this int64, p_eventObject int64) i
         {
             var l_index int64 = jm_size_0(DestroyedEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N74330 bool = true
-_ = jfirst_N74330
+            var jfirst_N74345 bool = true
+_ = jfirst_N74345
             for {
-                jfirst_N74330 = false
+                jfirst_N74345 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

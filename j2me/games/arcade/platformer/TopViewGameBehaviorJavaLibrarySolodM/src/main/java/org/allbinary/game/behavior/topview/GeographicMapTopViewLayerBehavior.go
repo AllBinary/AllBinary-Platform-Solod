@@ -180,13 +180,13 @@ func GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this int64, p_geo
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72557 bool = true
-_ = jfirst_N72557
+            var jfirst_N72572 bool = true
+_ = jfirst_N72572
             for {
-                if (!jfirst_N72557) {
+                if (!jfirst_N72572) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72557 = false
+                jfirst_N72572 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -218,13 +218,13 @@ func GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this int64, p_geograph
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72922 bool = true
-_ = jfirst_N72922
+            var jfirst_N72937 bool = true
+_ = jfirst_N72937
             for {
-                if (!jfirst_N72922) {
+                if (!jfirst_N72937) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72922 = false
+                jfirst_N72937 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

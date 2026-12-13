@@ -219,13 +219,13 @@ func ImageArrayBaseRotationAnimation__m_close_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75155 bool = true
-_ = jfirst_N75155
+            var jfirst_N75182 bool = true
+_ = jfirst_N75182
             for {
-                if (!jfirst_N75155) {
+                if (!jfirst_N75182) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75155 = false
+                jfirst_N75182 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }
@@ -243,13 +243,13 @@ _ = jfirst_N75155
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75324 bool = true
-_ = jfirst_N75324
+            var jfirst_N75351 bool = true
+_ = jfirst_N75351
             for {
-                if (!jfirst_N75324) {
+                if (!jfirst_N75351) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75324 = false
+                jfirst_N75351 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -280,13 +280,13 @@ func ImageArrayBaseRotationAnimation__m_finalize_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75613 bool = true
-_ = jfirst_N75613
+            var jfirst_N75640 bool = true
+_ = jfirst_N75640
             for {
-                if (!jfirst_N75613) {
+                if (!jfirst_N75640) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75613 = false
+                jfirst_N75640 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }
@@ -304,13 +304,13 @@ _ = jfirst_N75613
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N75782 bool = true
-_ = jfirst_N75782
+            var jfirst_N75809 bool = true
+_ = jfirst_N75809
             for {
-                if (!jfirst_N75782) {
+                if (!jfirst_N75809) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N75782 = false
+                jfirst_N75809 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

@@ -99,13 +99,13 @@ func WaypointCellPositionHistory__m_addList_2__pOO(this int64, p_list int64, p_l
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N68961 bool = true
-_ = jfirst_N68961
+            var jfirst_N68976 bool = true
+_ = jfirst_N68976
             for {
-                if (!jfirst_N68961) {
+                if (!jfirst_N68976) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N68961 = false
+                jfirst_N68976 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -194,13 +194,13 @@ func WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int64, p_
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N69772 bool = true
-_ = jfirst_N69772
+            var jfirst_N69787 bool = true
+_ = jfirst_N69787
             for {
-                if (!jfirst_N69772) {
+                if (!jfirst_N69787) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N69772 = false
+                jfirst_N69787 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

@@ -217,13 +217,13 @@ func MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this int6
             {
                 var l_index int64 = ji(jm_size_0(l_endList) - 1)
             _ = l_index
-                var jfirst_N82012 bool = true
-_ = jfirst_N82012
+                var jfirst_N82027 bool = true
+_ = jfirst_N82027
                 for {
-                    if (!jfirst_N82012) {
+                    if (!jfirst_N82027) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N82012 = false
+                    jfirst_N82027 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

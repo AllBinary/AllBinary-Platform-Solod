@@ -37,13 +37,13 @@ func CapitalEventHandlerFactory__clinit() int64 {
         {
             var l_index int64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
         _ = l_index
-            var jfirst_N67645 bool = true
-_ = jfirst_N67645
+            var jfirst_N68855 bool = true
+_ = jfirst_N68855
             for {
-                if (!jfirst_N67645) {
+                if (!jfirst_N68855) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N67645 = false
+                jfirst_N68855 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -100,13 +100,13 @@ func CapitalEventHandlerFactory__s_removeAll_0() int64 {
         {
             var l_index int64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
         _ = l_index
-            var jfirst_N67944 bool = true
-_ = jfirst_N67944
+            var jfirst_N69154 bool = true
+_ = jfirst_N69154
             for {
-                if (!jfirst_N67944) {
+                if (!jfirst_N69154) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N67944 = false
+                jfirst_N69154 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

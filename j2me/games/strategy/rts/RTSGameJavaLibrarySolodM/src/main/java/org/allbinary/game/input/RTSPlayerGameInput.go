@@ -251,13 +251,13 @@ func RTSPlayerGameInput__m_processInput_1__pO(this int64, p_layerManager int64) 
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N97708 bool = true
-_ = jfirst_N97708
+                var jfirst_N97809 bool = true
+_ = jfirst_N97809
                 for {
-                    if (!jfirst_N97708) {
+                    if (!jfirst_N97809) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N97708 = false
+                    jfirst_N97809 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -456,13 +456,13 @@ func RTSPlayerGameInput__m_paint_1__pO(this int64, p_graphics int64) int64 {
             {
                 var l_index int64 = ji(jm_size_0(l_list) - 1)
             _ = l_index
-                var jfirst_N100237 bool = true
-_ = jfirst_N100237
+                var jfirst_N100338 bool = true
+_ = jfirst_N100338
                 for {
-                    if (!jfirst_N100237) {
+                    if (!jfirst_N100338) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N100237 = false
+                    jfirst_N100338 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

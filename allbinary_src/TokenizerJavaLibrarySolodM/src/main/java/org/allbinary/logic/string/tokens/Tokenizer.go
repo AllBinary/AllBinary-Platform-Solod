@@ -185,13 +185,13 @@ func Tokenizer__m_getTokens_1__pO(this int64, p_stringVector int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N69647 bool = true
-_ = jfirst_N69647
+            var jfirst_N70873 bool = true
+_ = jfirst_N70873
             for {
-                if (!jfirst_N69647) {
+                if (!jfirst_N70873) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69647 = false
+                jfirst_N70873 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

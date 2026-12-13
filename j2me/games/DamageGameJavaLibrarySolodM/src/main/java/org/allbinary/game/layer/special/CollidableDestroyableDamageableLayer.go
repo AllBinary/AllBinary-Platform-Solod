@@ -429,13 +429,13 @@ func CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this int64, p_
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N81261 bool = true
-_ = jfirst_N81261
+            var jfirst_N82082 bool = true
+_ = jfirst_N82082
             for {
-                if (!jfirst_N81261) {
+                if (!jfirst_N82082) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N81261 = false
+                jfirst_N82082 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

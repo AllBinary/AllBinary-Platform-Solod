@@ -146,13 +146,13 @@ func CountedLayersHudPaintable__m_paint_1__pO(this int64, p_graphics int64) int6
         {
             var l_index int64 = CountedLayersHudPaintable__uget_startIndex(this)
         _ = l_index
-            var jfirst_N73070 bool = true
-_ = jfirst_N73070
+            var jfirst_N73085 bool = true
+_ = jfirst_N73085
             for {
-                if (!jfirst_N73070) {
+                if (!jfirst_N73085) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73070 = false
+                jfirst_N73085 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

@@ -116,10 +116,10 @@ func ViewPositionEventHandler__m_fireEvent_1__pO(this int64, p_eventObject int64
         {
             var l_index int64 = jm_size_0(ViewPositionEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N69686 bool = true
-_ = jfirst_N69686
+            var jfirst_N69701 bool = true
+_ = jfirst_N69701
             for {
-                jfirst_N69686 = false
+                jfirst_N69701 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

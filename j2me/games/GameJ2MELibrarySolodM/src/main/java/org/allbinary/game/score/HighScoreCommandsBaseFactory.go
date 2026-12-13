@@ -62,13 +62,13 @@ func HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this int64, p_comm
         {
             var l_index int64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
         _ = l_index
-            var jfirst_N69092 bool = true
-_ = jfirst_N69092
+            var jfirst_N69178 bool = true
+_ = jfirst_N69178
             for {
-                if (!jfirst_N69092) {
+                if (!jfirst_N69178) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N69092 = false
+                jfirst_N69178 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -90,13 +90,13 @@ func HighScoreCommandsBaseFactory__m_getIndex_1__pO(this int64, p_command int64)
         {
             var l_index int64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
         _ = l_index
-            var jfirst_N69295 bool = true
-_ = jfirst_N69295
+            var jfirst_N69381 bool = true
+_ = jfirst_N69381
             for {
-                if (!jfirst_N69295) {
+                if (!jfirst_N69381) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N69295 = false
+                jfirst_N69381 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

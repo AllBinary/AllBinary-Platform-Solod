@@ -138,13 +138,13 @@ func KeyValuePersistance__m_loadAllSize_2__pOI(this int64, p_abeClientInformatio
                     {
                         var l_index int64 = 0
                     _ = l_index
-                        var jfirst_N72829 bool = true
-_ = jfirst_N72829
+                        var jfirst_N72872 bool = true
+_ = jfirst_N72872
                         for {
-                            if (!jfirst_N72829) {
+                            if (!jfirst_N72872) {
                                 l_index = ji(l_index + 1)
                             }
-                            jfirst_N72829 = false
+                            jfirst_N72872 = false
                             if (!jt(jb(l_index < l_size))) {
                                 break
                             }
@@ -194,8 +194,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N71857 int64 = jexc
-_ = jsave_N71857
+            var jsave_N71900 int64 = jexc
+_ = jsave_N71900
             jexc = 0
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -208,7 +208,7 @@ _ = jsave_N71857
     }
             }
             if (jexc == 0) {
-    jexc = jsave_N71857
+    jexc = jsave_N71900
     }
         }
         if (jexc != 0) {
@@ -262,13 +262,13 @@ func KeyValuePersistance__m_save_2__pOO(this int64, p_abeClientInformation int64
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N73961 bool = true
-_ = jfirst_N73961
+                var jfirst_N74004 bool = true
+_ = jfirst_N74004
                 for {
-                    if (!jfirst_N73961) {
+                    if (!jfirst_N74004) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N73961 = false
+                    jfirst_N74004 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -323,8 +323,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N73302 int64 = jexc
-_ = jsave_N73302
+            var jsave_N73345 int64 = jexc
+_ = jsave_N73345
             jexc = 0
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -337,7 +337,7 @@ _ = jsave_N73302
     }
             }
             if (jexc == 0) {
-    jexc = jsave_N73302
+    jexc = jsave_N73345
     }
         }
         if (jexc != 0) {

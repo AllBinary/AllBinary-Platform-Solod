@@ -263,13 +263,13 @@ func OpenGLUtil__m_processRunnables_0(this int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N88818 bool = true
-_ = jfirst_N88818
+                var jfirst_N88931 bool = true
+_ = jfirst_N88931
                 for {
-                    if (!jfirst_N88818) {
+                    if (!jfirst_N88931) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N88818 = false
+                    jfirst_N88931 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }
@@ -307,13 +307,13 @@ func OpenGLUtil__m_set_1__pO(this int64, p_gl int64) int64 {
         {
             var l_index2 int64 = 0
         _ = l_index2
-            var jfirst_N89117 bool = true
-_ = jfirst_N89117
+            var jfirst_N89230 bool = true
+_ = jfirst_N89230
             for {
-                if (!jfirst_N89117) {
+                if (!jfirst_N89230) {
                     l_index2 = ji(l_index2 + 1)
                 }
-                jfirst_N89117 = false
+                jfirst_N89230 = false
                 if (!jt(jb(l_index2 < l_size))) {
                     break
                 }

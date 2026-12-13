@@ -77,13 +77,13 @@ func SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this int64, p_anyType int64) i
             {
                 var l_index int64 = ji(jm_size_0(l_list) - 1)
             _ = l_index
-                var jfirst_N78922 bool = true
-_ = jfirst_N78922
+                var jfirst_N78937 bool = true
+_ = jfirst_N78937
                 for {
-                    if (!jfirst_N78922) {
+                    if (!jfirst_N78937) {
                         l_index = ji(l_index - 1)
                     }
-                    jfirst_N78922 = false
+                    jfirst_N78937 = false
                     if (!jt(jb(l_index >= 0))) {
                         break
                     }

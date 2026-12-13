@@ -66,13 +66,13 @@ func RTSFormInput__init_1(this int64, p_groupInterfaceArray int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N83598 bool = true
-_ = jfirst_N83598
+            var jfirst_N84405 bool = true
+_ = jfirst_N84405
             for {
-                if (!jfirst_N83598) {
+                if (!jfirst_N84405) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83598 = false
+                jfirst_N84405 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

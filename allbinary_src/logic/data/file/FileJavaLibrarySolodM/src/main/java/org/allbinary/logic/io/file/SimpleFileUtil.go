@@ -228,13 +228,13 @@ func SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this int64, p_string
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71858 bool = true
-_ = jfirst_N71858
+            var jfirst_N73413 bool = true
+_ = jfirst_N73413
             for {
-                if (!jfirst_N71858) {
+                if (!jfirst_N73413) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71858 = false
+                jfirst_N73413 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

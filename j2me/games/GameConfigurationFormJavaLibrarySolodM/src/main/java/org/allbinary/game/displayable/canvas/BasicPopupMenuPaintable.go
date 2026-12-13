@@ -160,14 +160,14 @@ func BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this int64, p_graphics i
     }
             }
         }
-        var jtmp_N78690 int64 = (jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1))
-    var jif_N78717 int64 = 0
+        var jtmp_N78702 int64 = (jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1))
+    var jif_N78729 int64 = 0
     if jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) {
-    jif_N78717 = 4
+    jif_N78729 = 4
     } else {
-    jif_N78717 = 0
+    jif_N78729 = 0
     }
-    BasicPopupMenuPaintable__uset_offset(this, ji(jtmp_N78690 + (jif_N78717)))
+    BasicPopupMenuPaintable__uset_offset(this, ji(jtmp_N78702 + (jif_N78729)))
         if (jexc != 0) {
     return 0
     }

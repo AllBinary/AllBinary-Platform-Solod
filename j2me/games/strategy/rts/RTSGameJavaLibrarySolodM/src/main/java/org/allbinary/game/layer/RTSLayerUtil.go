@@ -124,10 +124,10 @@ func RTSLayerUtil__m_downgrade_1__pO(this int64, p_rtsLayer int64) int64 {
         {
             var l_index int64 = l_size
         _ = l_index
-            var jfirst_N80758 bool = true
-_ = jfirst_N80758
+            var jfirst_N80816 bool = true
+_ = jfirst_N80816
             for {
-                jfirst_N80758 = false
+                jfirst_N80816 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -170,10 +170,10 @@ func RTSLayerUtil__m_upgrade_1__pO(this int64, p_rtsLayer int64) int64 {
         {
             var l_index int64 = l_size
         _ = l_index
-            var jfirst_N81212 bool = true
-_ = jfirst_N81212
+            var jfirst_N81270 bool = true
+_ = jfirst_N81270
             for {
-                jfirst_N81212 = false
+                jfirst_N81270 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -239,13 +239,13 @@ func RTSLayerUtil__m_getCost_1__pO(this int64, p_rtsLayer int64) int64 {
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N82102 bool = true
-_ = jfirst_N82102
+            var jfirst_N82160 bool = true
+_ = jfirst_N82160
             for {
-                if (!jfirst_N82102) {
+                if (!jfirst_N82160) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N82102 = false
+                jfirst_N82160 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -293,13 +293,13 @@ func RTSLayerUtil__m_getDowngradeCost_1__pO(this int64, p_rtsLayer int64) int64 
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N82592 bool = true
-_ = jfirst_N82592
+            var jfirst_N82650 bool = true
+_ = jfirst_N82650
             for {
-                if (!jfirst_N82592) {
+                if (!jfirst_N82650) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N82592 = false
+                jfirst_N82650 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -357,13 +357,13 @@ func RTSLayerUtil__m_getUpgradeCost_1__pO(this int64, p_rtsLayer int64) int64 {
         {
             var l_index int64 = ji(l_size - 1)
         _ = l_index
-            var jfirst_N83355 bool = true
-_ = jfirst_N83355
+            var jfirst_N83413 bool = true
+_ = jfirst_N83413
             for {
-                if (!jfirst_N83355) {
+                if (!jfirst_N83413) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N83355 = false
+                jfirst_N83413 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -405,13 +405,13 @@ func RTSLayerUtil__m_destroyAndClear_1__pO(this int64, p_list int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N83874 bool = true
-_ = jfirst_N83874
+            var jfirst_N83932 bool = true
+_ = jfirst_N83932
             for {
-                if (!jfirst_N83874) {
+                if (!jfirst_N83932) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N83874 = false
+                jfirst_N83932 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

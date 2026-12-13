@@ -103,13 +103,13 @@ func DropCellPositionHistory__m_addAll_2__pOO(this int64, p_list int64, p_layerI
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N69148 bool = true
-_ = jfirst_N69148
+            var jfirst_N69163 bool = true
+_ = jfirst_N69163
             for {
-                if (!jfirst_N69148) {
+                if (!jfirst_N69163) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N69148 = false
+                jfirst_N69163 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -198,13 +198,13 @@ func DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this int64, p_list
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N69994 bool = true
-_ = jfirst_N69994
+            var jfirst_N70009 bool = true
+_ = jfirst_N70009
             for {
-                if (!jfirst_N69994) {
+                if (!jfirst_N70009) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N69994 = false
+                jfirst_N70009 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -228,13 +228,13 @@ func DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this int64, p_list
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N70245 bool = true
-_ = jfirst_N70245
+            var jfirst_N70260 bool = true
+_ = jfirst_N70260
             for {
-                if (!jfirst_N70245) {
+                if (!jfirst_N70260) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N70245 = false
+                jfirst_N70260 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

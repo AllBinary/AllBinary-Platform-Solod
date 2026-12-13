@@ -87,13 +87,13 @@ func TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this int64, p_geographicMa
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70375 bool = true
-_ = jfirst_N70375
+            var jfirst_N70390 bool = true
+_ = jfirst_N70390
             for {
-                if (!jfirst_N70375) {
+                if (!jfirst_N70390) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70375 = false
+                jfirst_N70390 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

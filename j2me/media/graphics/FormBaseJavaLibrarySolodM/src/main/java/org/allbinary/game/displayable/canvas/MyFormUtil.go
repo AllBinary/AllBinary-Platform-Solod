@@ -102,13 +102,13 @@ func MyFormUtil__m_updateMeasurement_1__pO(this int64, p_graphics int64) int64 {
         if (jexc != 0) {
     return 0
     }
-        var jif_N77289 int64 = 0
+        var jif_N77301 int64 = 0
     if jt(jb(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) && jt(l_isOpenGL))) {
-    jif_N77289 = 2
+    jif_N77301 = 2
     } else {
-    jif_N77289 = 3
+    jif_N77301 = 3
     }
-    var l_TOTAL_CHAR_WIDTH int64 = jif_N77289
+    var l_TOTAL_CHAR_WIDTH int64 = jif_N77301
         _ = l_TOTAL_CHAR_WIDTH
         if (jexc != 0) {
     return 0

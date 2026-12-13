@@ -99,13 +99,13 @@ func CommandTextItemArrayFactory__m_getInstance_3__pOOO(this int64, p_vector int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N73813 bool = true
-_ = jfirst_N73813
+            var jfirst_N73899 bool = true
+_ = jfirst_N73899
             for {
-                if (!jfirst_N73813) {
+                if (!jfirst_N73899) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73813 = false
+                jfirst_N73899 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -145,13 +145,13 @@ _ = jfirst_N73813
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74348 bool = true
-_ = jfirst_N74348
+            var jfirst_N74434 bool = true
+_ = jfirst_N74434
             for {
-                if (!jfirst_N74348) {
+                if (!jfirst_N74434) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74348 = false
+                jfirst_N74434 = false
                 if (!jt(jb(l_index < l_size2))) {
                     break
                 }

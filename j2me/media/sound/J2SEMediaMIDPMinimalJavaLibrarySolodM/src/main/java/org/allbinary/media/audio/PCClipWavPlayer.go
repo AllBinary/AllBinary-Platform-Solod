@@ -269,13 +269,13 @@ func PCClipWavPlayer__m_update_1__pO(this int64, p_event int64) int64 {
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N85687 bool = true
-_ = jfirst_N85687
+                var jfirst_N85747 bool = true
+_ = jfirst_N85747
                 for {
-                    if (!jfirst_N85687) {
+                    if (!jfirst_N85747) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N85687 = false
+                    jfirst_N85747 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

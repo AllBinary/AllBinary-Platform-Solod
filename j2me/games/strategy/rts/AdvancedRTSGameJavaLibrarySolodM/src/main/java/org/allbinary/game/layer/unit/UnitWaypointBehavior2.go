@@ -135,13 +135,13 @@ func UnitWaypointBehavior2__init_2(this int64, p_ownerAdvancedRTSGameLayer int64
         if (jexc != 0) {
     return 0
     }
-        var jif_N82244 int64 = 0
+        var jif_N82259 int64 = 0
     if jt(J2MEUtil__s_isHTML_0()) {
-    jif_N82244 = MultipassWaypointPathRunnable__new_0()
+    jif_N82259 = MultipassWaypointPathRunnable__new_0()
     } else {
-    jif_N82244 = WaypointPathRunnable__new_0()
+    jif_N82259 = WaypointPathRunnable__new_0()
     }
-    UnitWaypointBehavior2__uset_waypointPathRunnable(this, jif_N82244)
+    UnitWaypointBehavior2__uset_waypointPathRunnable(this, jif_N82259)
         if (jexc != 0) {
     return 0
     }
@@ -634,13 +634,13 @@ func UnitWaypointBehavior2__m_processTargetList_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(jm_getPossibleTargetList_0(this)) - 1)
         _ = l_index
-            var jfirst_N88514 bool = true
-_ = jfirst_N88514
+            var jfirst_N88529 bool = true
+_ = jfirst_N88529
             for {
-                if (!jfirst_N88514) {
+                if (!jfirst_N88529) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N88514 = false
+                jfirst_N88529 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -924,13 +924,13 @@ func UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this int64) int
         {
             var l_index int64 = ji(jm_size_0(l_list) - 1)
         _ = l_index
-            var jfirst_N91934 bool = true
-_ = jfirst_N91934
+            var jfirst_N91949 bool = true
+_ = jfirst_N91949
             for {
-                if (!jfirst_N91934) {
+                if (!jfirst_N91949) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N91934 = false
+                jfirst_N91949 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

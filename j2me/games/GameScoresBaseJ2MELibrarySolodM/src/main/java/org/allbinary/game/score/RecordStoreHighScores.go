@@ -213,8 +213,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N74206 int64 = jexc
-_ = jsave_N74206
+            var jsave_N74249 int64 = jexc
+_ = jsave_N74249
             jexc = 0
             for {
                 if jt(jb(l_recordStore != 0)) {
@@ -242,7 +242,7 @@ _ = l_e
     return 0
     }
             if (jexc == 0) {
-    jexc = jsave_N74206
+    jexc = jsave_N74249
     }
         }
         if (jexc != 0) {
@@ -349,8 +349,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N75288 int64 = jexc
-_ = jsave_N75288
+            var jsave_N75331 int64 = jexc
+_ = jsave_N75331
             jexc = 0
             for {
                 if jt(jb(l_recordStore != 0)) {
@@ -378,7 +378,7 @@ _ = l_e
     return 0
     }
             if (jexc == 0) {
-    jexc = jsave_N75288
+    jexc = jsave_N75331
     }
         }
         if (jexc != 0) {
@@ -460,13 +460,13 @@ func RecordStoreHighScores__m_load_0(this int64) int64 {
                         {
                             var l_index int64 = 0
                         _ = l_index
-                            var jfirst_N77882 bool = true
-_ = jfirst_N77882
+                            var jfirst_N77925 bool = true
+_ = jfirst_N77925
                             for {
-                                if (!jfirst_N77882) {
+                                if (!jfirst_N77925) {
                                     l_index = ji(l_index + 1)
                                 }
-                                jfirst_N77882 = false
+                                jfirst_N77925 = false
                                 if (!jt(jb(l_index < l_size))) {
                                     break
                                 }
@@ -547,8 +547,8 @@ _ = l_e
     }
         }
         {
-            var jsave_N76851 int64 = jexc
-_ = jsave_N76851
+            var jsave_N76894 int64 = jexc
+_ = jsave_N76894
             jexc = 0
             for {
                 if jt(jb(l_recordStore != 0)) {
@@ -576,7 +576,7 @@ _ = l_e
     return 0
     }
             if (jexc == 0) {
-    jexc = jsave_N76851
+    jexc = jsave_N76894
     }
         }
         if (jexc != 0) {
@@ -622,13 +622,13 @@ func RecordStoreHighScores__m_isBestScore_1__pO(this int64, p_newHighScore int64
                 {
                     var l_index int64 = 0
                 _ = l_index
-                    var jfirst_N79105 bool = true
-_ = jfirst_N79105
+                    var jfirst_N79148 bool = true
+_ = jfirst_N79148
                     for {
-                        if (!jfirst_N79105) {
+                        if (!jfirst_N79148) {
                             l_index = ji(l_index + 1)
                         }
-                        jfirst_N79105 = false
+                        jfirst_N79148 = false
                         if (!jt(jb(l_index < l_size))) {
                             break
                         }
@@ -699,13 +699,13 @@ func RecordStoreHighScores__m_toString_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N79856 bool = true
-_ = jfirst_N79856
+            var jfirst_N79899 bool = true
+_ = jfirst_N79899
             for {
-                if (!jfirst_N79856) {
+                if (!jfirst_N79899) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N79856 = false
+                jfirst_N79899 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

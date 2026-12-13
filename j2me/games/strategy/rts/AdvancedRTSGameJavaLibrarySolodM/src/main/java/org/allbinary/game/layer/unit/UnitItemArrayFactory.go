@@ -137,13 +137,13 @@ func UnitItemArrayFactory__m_indexOf_1__pO(this int64, p_basicGameResources int6
         {
             var l_index int64 = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
         _ = l_index
-            var jfirst_N78920 bool = true
-_ = jfirst_N78920
+            var jfirst_N79033 bool = true
+_ = jfirst_N79033
             for {
-                if (!jfirst_N78920) {
+                if (!jfirst_N79033) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N78920 = false
+                jfirst_N79033 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

@@ -106,10 +106,10 @@ func OnDemandLoader__m_initAll_2__pOS(this int64, p_imageCache int64, p_loadingS
         {
             var l_onDemandIndex int64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
         _ = l_onDemandIndex
-            var jfirst_N70714 bool = true
-_ = jfirst_N70714
+            var jfirst_N70819 bool = true
+_ = jfirst_N70819
             for {
-                jfirst_N70714 = false
+                jfirst_N70819 = false
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }
@@ -163,10 +163,10 @@ func OnDemandLoader__m_initLevel_4__pOOIS(this int64, p_layerPlacementInterfaceB
         {
             var l_onDemandIndex int64 = jr_alen(l_onDemandArray)
         _ = l_onDemandIndex
-            var jfirst_N71338 bool = true
-_ = jfirst_N71338
+            var jfirst_N71443 bool = true
+_ = jfirst_N71443
             for {
-                jfirst_N71338 = false
+                jfirst_N71443 = false
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) {
                     break
                 }

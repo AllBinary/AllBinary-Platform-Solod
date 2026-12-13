@@ -109,13 +109,13 @@ func CamelCaseUtil__m_getAsCamelCase_2__pSO(this int64, p_string int64, p_string
         {
             var l_i int64 = 0
         _ = l_i
-            var jfirst_N68086 bool = true
-_ = jfirst_N68086
+            var jfirst_N69269 bool = true
+_ = jfirst_N69269
             for {
-                if (!jfirst_N68086) {
+                if (!jfirst_N69269) {
                     l_i = ji(l_i + 1)
                 }
-                jfirst_N68086 = false
+                jfirst_N69269 = false
                 if (!jt(jb(l_i < l_size))) {
                     break
                 }
@@ -123,13 +123,13 @@ _ = jfirst_N68086
             if (jexc != 0) {
     break
     }
-            var jif_N68169 int64 = 0
+            var jif_N69352 int64 = 0
     if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) {
-    jif_N68169 = l_word
+    jif_N69352 = l_word
     } else {
-    jif_N68169 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))
+    jif_N69352 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))
     }
-    l_word = jif_N68169
+    l_word = jif_N69352
             if (jexc != 0) {
     break
     }

@@ -106,13 +106,13 @@ func BasicTopViewGeographicMapCellTypeFactory__init_2(this int64, p_tileTypeToTi
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N69310 bool = true
-_ = jfirst_N69310
+            var jfirst_N69353 bool = true
+_ = jfirst_N69353
             for {
-                if (!jfirst_N69310) {
+                if (!jfirst_N69353) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69310 = false
+                jfirst_N69353 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

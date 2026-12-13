@@ -81,10 +81,10 @@ func TouchButtonsPaintable__m_paint_1__pO(this int64, p_graphics int64) int64 {
         {
             var l_index int64 = jm_size_0(l_list)
         _ = l_index
-            var jfirst_N68955 bool = true
-_ = jfirst_N68955
+            var jfirst_N68982 bool = true
+_ = jfirst_N68982
             for {
-                jfirst_N68955 = false
+                jfirst_N68982 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -104,10 +104,10 @@ _ = jfirst_N68955
         {
             var l_index int64 = jm_size_0(l_list)
         _ = l_index
-            var jfirst_N69114 bool = true
-_ = jfirst_N69114
+            var jfirst_N69141 bool = true
+_ = jfirst_N69141
             for {
-                jfirst_N69114 = false
+                jfirst_N69141 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }

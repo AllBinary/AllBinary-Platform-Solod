@@ -230,13 +230,13 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this int64, p_list
         {
             var l_index int64 = l_size
         _ = l_index
-            var jfirst_N89900 bool = true
-_ = jfirst_N89900
+            var jfirst_N89949 bool = true
+_ = jfirst_N89949
             for {
-                if (!jfirst_N89900) {
+                if (!jfirst_N89949) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N89900 = false
+                jfirst_N89949 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -248,13 +248,13 @@ _ = jfirst_N89900
             {
                 var l_index2 int64 = l_currentSize
             _ = l_index2
-                var jfirst_N89982 bool = true
-_ = jfirst_N89982
+                var jfirst_N90031 bool = true
+_ = jfirst_N90031
                 for {
-                    if (!jfirst_N89982) {
+                    if (!jfirst_N90031) {
                         l_index2 = ji(l_index2 - 1)
                     }
-                    jfirst_N89982 = false
+                    jfirst_N90031 = false
                     if (!jt(jb(l_index2 >= 0))) {
                         break
                     }

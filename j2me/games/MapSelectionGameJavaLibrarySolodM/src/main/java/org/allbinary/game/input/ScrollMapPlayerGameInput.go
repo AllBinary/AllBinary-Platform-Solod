@@ -320,13 +320,13 @@ func ScrollMapPlayerGameInput__m_processInput_1__pO(this int64, p_layerManager i
             {
                 var l_index int64 = 0
             _ = l_index
-                var jfirst_N81940 bool = true
-_ = jfirst_N81940
+                var jfirst_N82018 bool = true
+_ = jfirst_N82018
                 for {
-                    if (!jfirst_N81940) {
+                    if (!jfirst_N82018) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N81940 = false
+                    jfirst_N82018 = false
                     if (!jt(jb(l_index < l_size))) {
                         break
                     }

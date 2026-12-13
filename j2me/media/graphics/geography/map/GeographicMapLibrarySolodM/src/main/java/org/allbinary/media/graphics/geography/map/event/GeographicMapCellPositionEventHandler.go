@@ -116,10 +116,10 @@ func GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(this int64, p_even
         {
             var l_index int64 = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N70512 bool = true
-_ = jfirst_N70512
+            var jfirst_N70527 bool = true
+_ = jfirst_N70527
             for {
-                jfirst_N70512 = false
+                jfirst_N70527 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -167,10 +167,10 @@ func GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(this int64, 
         {
             var l_index int64 = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
         _ = l_index
-            var jfirst_N70951 bool = true
-_ = jfirst_N70951
+            var jfirst_N70966 bool = true
+_ = jfirst_N70966
             for {
-                jfirst_N70951 = false
+                jfirst_N70966 = false
                 if (!jt(jb(jr_predec(&l_index) >= 0))) {
                     break
                 }
@@ -215,13 +215,13 @@ _ = l_e
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71359 bool = true
-_ = jfirst_N71359
+            var jfirst_N71374 bool = true
+_ = jfirst_N71374
             for {
-                if (!jfirst_N71359) {
+                if (!jfirst_N71374) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71359 = false
+                jfirst_N71374 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

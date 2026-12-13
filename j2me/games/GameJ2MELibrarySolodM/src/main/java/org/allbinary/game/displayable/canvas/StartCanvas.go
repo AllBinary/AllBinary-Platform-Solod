@@ -415,13 +415,13 @@ func StartCanvas__m_initCommands_1__pO(this int64, p_cmdListener int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N100582 bool = true
-_ = jfirst_N100582
+            var jfirst_N100746 bool = true
+_ = jfirst_N100746
             for {
-                if (!jfirst_N100582) {
+                if (!jfirst_N100746) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N100582 = false
+                jfirst_N100746 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

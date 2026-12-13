@@ -101,13 +101,13 @@ func TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71593 bool = true
-_ = jfirst_N71593
+            var jfirst_N71651 bool = true
+_ = jfirst_N71651
             for {
-                if (!jfirst_N71593) {
+                if (!jfirst_N71651) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71593 = false
+                jfirst_N71651 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }

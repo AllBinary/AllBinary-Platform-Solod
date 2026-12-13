@@ -175,13 +175,13 @@ func CommandForm__m_removeAllCommands_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N77903 bool = true
-_ = jfirst_N77903
+            var jfirst_N78666 bool = true
+_ = jfirst_N78666
             for {
-                if (!jfirst_N77903) {
+                if (!jfirst_N78666) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N77903 = false
+                jfirst_N78666 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
