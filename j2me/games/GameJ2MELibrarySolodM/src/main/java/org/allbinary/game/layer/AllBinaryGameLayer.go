@@ -1,229 +1,228 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
+
 // jclass AllBinaryGameLayer extends AllBinaryLayer implements ViewPositionEventListenerInterface OpenGLSurfaceChangedInterface
 // jfield AllBinaryGameLayer commonStrings basicSetColorUtil RED paintable gameKeyEventList
 var AllBinaryGameLayer__sinit int64 = 0
 func AllBinaryGameLayer__clinit() int64 {
-	if (AllBinaryGameLayer__sinit != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__sinit = 1
-	AllBinaryLayer__clinit()
-	return 0
-	return 0
+    if (AllBinaryGameLayer__sinit != 0) {
+        return 0
+    }
+    AllBinaryGameLayer__sinit = 1
+    AllBinaryLayer__clinit()
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__initFields(this int64) int64 {
-	AllBinaryGameLayer__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__uset_RED(this, jgetf_RED(BasicColorFactory__s_getInstance_0()))
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__uset_paintable(this, AllBinaryGameLayer__s_createPaintable_0())
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__uset_gameKeyEventList(this, BasicArrayListD__new_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    AllBinaryGameLayer__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    AllBinaryGameLayer__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    AllBinaryGameLayer__uset_RED(this, jgetf_RED(BasicColorFactory__s_getInstance_0()))
+    if (jexc != 0) {
+        return 0
+    }
+    AllBinaryGameLayer__uset_paintable(this, AllBinaryGameLayer__s_createPaintable_0())
+    if (jexc != 0) {
+        return 0
+    }
+    AllBinaryGameLayer__uset_gameKeyEventList(this, BasicArrayListD__new_0())
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__s_createPaintable_0() int64 {
-	AllBinaryGameLayer__clinit()
-	if jt(SWTUtil__sget_isSWT()) {
-		return SWTBlackPaintable__new_0()
-	}
-	return NullPaintable__s_getInstance_0()
-	return 0
-	return 0
+    AllBinaryGameLayer__clinit()
+        if jt(SWTUtil__sget_isSWT()) {
+            return SWTBlackPaintable__new_0()
+        }
+        return NullPaintable__s_getInstance_0()
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__init_3(this int64, p_name int64, p_layerInfo int64, p_viewPosition int64) int64 {
-	var l_name int64 = p_name
-	_ = l_name
-	var l_layerInfo int64 = p_layerInfo
-	_ = l_layerInfo
-	var l_viewPosition int64 = p_viewPosition
-	_ = l_viewPosition
-	AllBinaryLayer__init_3(this, l_name, l_layerInfo, l_viewPosition)
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryGameLayer__initFields(this)
-	return 0
-	return 0
+    var l_name int64 = p_name
+    _ = l_name
+    var l_layerInfo int64 = p_layerInfo
+    _ = l_layerInfo
+    var l_viewPosition int64 = p_viewPosition
+    _ = l_viewPosition
+        AllBinaryLayer__init_3(this, l_name, l_layerInfo, l_viewPosition)
+        if (jexc != 0) {
+    return 0
+    }
+        AllBinaryGameLayer__initFields(this)
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__new_3(p_name int64, p_layerInfo int64, p_viewPosition int64) int64 {
-	AllBinaryGameLayer__clinit()
-	var this int64 = jnew(jcid_AllBinaryGameLayer, jsize_AllBinaryGameLayer)
-	_ = this
-	AllBinaryGameLayer__init_3(this, p_name, p_layerInfo, p_viewPosition)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    AllBinaryGameLayer__clinit()
+    var this int64 = jnew(jcid_AllBinaryGameLayer, jsize_AllBinaryGameLayer)
+    _ = this
+    AllBinaryGameLayer__init_3(this, p_name, p_layerInfo, p_viewPosition)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func AllBinaryGameLayer__m_set_1__pO(this int64, p_gl int64) int64 {
-	var l_gl int64 = p_gl
-	_ = l_gl
-	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gl int64 = p_gl
+    _ = l_gl
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_move_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_getGameKeyEventList_0(this int64) int64 {
-	return AllBinaryGameLayer__uget_gameKeyEventList(this)
-	return 0
-	return 0
+        return AllBinaryGameLayer__uget_gameKeyEventList(this)
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_processInput_1__pO(this int64, p_allBinaryLayerManager int64) int64 {
-	var l_allBinaryLayerManager int64 = p_allBinaryLayerManager
-	_ = l_allBinaryLayerManager
-	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_allBinaryLayerManager int64 = p_allBinaryLayerManager
+    _ = l_allBinaryLayerManager
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_processTick_1__pO(this int64, p_allBinaryLayerManager int64) int64 {
-	var l_allBinaryLayerManager int64 = p_allBinaryLayerManager
-	_ = l_allBinaryLayerManager
-	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_allBinaryLayerManager int64 = p_allBinaryLayerManager
+    _ = l_allBinaryLayerManager
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_onEvent_1__pO(this int64, p_eventObject int64) int64 {
-	var l_eventObject int64 = p_eventObject
-	_ = l_eventObject
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_eventObject int64 = p_eventObject
+    _ = l_eventObject
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this int64) int64 {
-	jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_onChangeEvent_1__pO(this int64, p_layerManagerEvent int64) int64 {
-	var l_layerManagerEvent int64 = p_layerManagerEvent
-	_ = l_layerManagerEvent
-	if jt(GameLayerUtil__s_isOnScreen_1__hO(this)) {
-		jm_setVisible_1__hZ(this, 1)
-		if (jexc != 0) {
-			return 0
-		}
-	} else {
-		jm_setVisible_1__hZ(this, 0)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	return 0
-	return 0
+    var l_layerManagerEvent int64 = p_layerManagerEvent
+    _ = l_layerManagerEvent
+        if jt(GameLayerUtil__s_isOnScreen_1__hO(this)) {
+            jm_setVisible_1__hZ(this, 1)
+            if (jexc != 0) {
+    return 0
+    }
+        } else {
+            jm_setVisible_1__hZ(this, 0)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_paintFirst_1__pO(this int64, p_graphics int64) int64 {
-	var l_graphics int64 = p_graphics
-	_ = l_graphics
-	jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_graphics int64 = p_graphics
+    _ = l_graphics
+        jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_paintDebug_1__pO(this int64, p_graphics int64) int64 {
-	var l_graphics int64 = p_graphics
-	_ = l_graphics
-	var l_viewPosition int64 = jm_getViewPosition_0(this)
-	_ = l_viewPosition
-	if (jexc != 0) {
-		return 0
-	}
-	var l_viewX int64 = jm_getX_0(l_viewPosition)
-	_ = l_viewX
-	if (jexc != 0) {
-		return 0
-	}
-	var l_viewY int64 = jm_getY_0(l_viewPosition)
-	_ = l_viewY
-	if (jexc != 0) {
-		return 0
-	}
-	jm_setBasicColorP_2__hOO(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this))
-	if (jexc != 0) {
-		return 0
-	}
-	jm_drawRect_4__hIIII(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_graphics int64 = p_graphics
+    _ = l_graphics
+        var l_viewPosition int64 = jm_getViewPosition_0(this)
+        _ = l_viewPosition
+        if (jexc != 0) {
+    return 0
+    }
+        var l_viewX int64 = jm_getX_0(l_viewPosition)
+        _ = l_viewX
+        if (jexc != 0) {
+    return 0
+    }
+        var l_viewY int64 = jm_getY_0(l_viewPosition)
+        _ = l_viewY
+        if (jexc != 0) {
+    return 0
+    }
+        jm_setBasicColorP_2__hOO(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this))
+        if (jexc != 0) {
+    return 0
+    }
+        jm_drawRect_4__hIIII(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_setWidth_1__pI(this int64, p_width int64) int64 {
-	var l_width int64 = p_width
-	_ = l_width
-	AllBinaryLayer__m_setLayerWidth_1__hI(this, l_width)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_setHalfWidth_1__hI(this, jishr(l_width, 1))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_width int64 = p_width
+    _ = l_width
+        AllBinaryLayer__m_setLayerWidth_1__hI(this, l_width)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_setHalfWidth_1__hI(this, jishr(l_width, 1))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func AllBinaryGameLayer__m_setHeight_1__pI(this int64, p_height int64) int64 {
-	var l_height int64 = p_height
-	_ = l_height
-	AllBinaryLayer__m_setLayerHeight_1__hI(this, l_height)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_setHalfHeight_1__hI(this, jishr(l_height, 1))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_height int64 = p_height
+    _ = l_height
+        AllBinaryLayer__m_setLayerHeight_1__hI(this, l_height)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_setHalfHeight_1__hI(this, jishr(l_height, 1))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 

@@ -1,94 +1,93 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media
+
 // jclass AllBinaryVibration extends AllBinaryVibrationME
 var AllBinaryVibration__sinit int64 = 0
 var AllBinaryVibration__sv_VIBRATION int64 = 0
 func AllBinaryVibration__sget_VIBRATION() int64 {
-	AllBinaryVibration__clinit()
-	return AllBinaryVibration__sv_VIBRATION
-	return 0
+    AllBinaryVibration__clinit()
+    return AllBinaryVibration__sv_VIBRATION
+    return 0
 }
 func AllBinaryVibration__sset_VIBRATION(v int64) int64 {
-	AllBinaryVibration__clinit()
-	AllBinaryVibration__sv_VIBRATION = v
-	return v
-	return 0
+    AllBinaryVibration__clinit()
+    AllBinaryVibration__sv_VIBRATION = v
+    return v
+    return 0
 }
 func AllBinaryVibration__clinit() int64 {
-	if (AllBinaryVibration__sinit != 0) {
-		return 0
-	}
-	AllBinaryVibration__sinit = 1
-	AllBinaryVibrationME__clinit()
-	AllBinaryVibration__sv_VIBRATION = AllBinaryNoVibration__sget_NO_VIBRATION()
-	return 0
-	return 0
+    if (AllBinaryVibration__sinit != 0) {
+        return 0
+    }
+    AllBinaryVibration__sinit = 1
+    AllBinaryVibrationME__clinit()
+    AllBinaryVibration__sv_VIBRATION = AllBinaryNoVibration__sget_NO_VIBRATION()
+    return 0
+    return 0
 }
 func AllBinaryVibration__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func AllBinaryVibration__init_0(this int64) int64 {
-	AllBinaryVibrationME__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	AllBinaryVibration__initFields(this)
-	return 0
-	return 0
+    AllBinaryVibrationME__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    AllBinaryVibration__initFields(this)
+    return 0
+    return 0
 }
 func AllBinaryVibration__new_0() int64 {
-	AllBinaryVibration__clinit()
-	var this int64 = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration)
-	_ = this
-	AllBinaryVibration__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    AllBinaryVibration__clinit()
+    var this int64 = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration)
+    _ = this
+    AllBinaryVibration__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func AllBinaryVibration__s_getInstance_0() int64 {
-	AllBinaryVibration__clinit()
-	return AllBinaryVibration__sget_VIBRATION()
-	return 0
-	return 0
+    AllBinaryVibration__clinit()
+        return AllBinaryVibration__sget_VIBRATION()
+    return 0
+    return 0
 }
 func AllBinaryVibration__s_init_0() int64 {
-	AllBinaryVibration__clinit()
-	if jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0))) {
-		AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION())
-	} else {
-		AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0())
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	return 0
-	return 0
+    AllBinaryVibration__clinit()
+        if jt(jb(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0)) {
+            AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION())
+        } else {
+            AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0())
+            if (jexc != 0) {
+    return 0
+    }
+        }
+    return 0
+    return 0
 }
 func AllBinaryVibration__m_vibrate_3__pIII(this int64, p_duration int64, p_type int64, p_volume int64) int64 {
-	var l_duration int64 = p_duration
-	_ = l_duration
-	var l_type int64 = p_type
-	_ = l_type
-	var l_volume int64 = p_volume
-	_ = l_volume
-	return 0
-	return 0
+    var l_duration int64 = p_duration
+    _ = l_duration
+    var l_type int64 = p_type
+    _ = l_type
+    var l_volume int64 = p_volume
+    _ = l_volume
+    return 0
+    return 0
 }
 

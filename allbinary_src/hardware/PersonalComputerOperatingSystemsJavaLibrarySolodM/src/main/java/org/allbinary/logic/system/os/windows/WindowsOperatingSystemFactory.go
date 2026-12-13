@@ -1,160 +1,159 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.os.windows
+
 // jclass WindowsOperatingSystemFactory extends Object
 // jfield WindowsOperatingSystemFactory logUtil
 var WindowsOperatingSystemFactory__sinit int64 = 0
 var WindowsOperatingSystemFactory__sv_instance int64 = 0
 func WindowsOperatingSystemFactory__sget_instance() int64 {
-	WindowsOperatingSystemFactory__clinit()
-	return WindowsOperatingSystemFactory__sv_instance
-	return 0
+    WindowsOperatingSystemFactory__clinit()
+    return WindowsOperatingSystemFactory__sv_instance
+    return 0
 }
 func WindowsOperatingSystemFactory__sset_instance(v int64) int64 {
-	WindowsOperatingSystemFactory__clinit()
-	WindowsOperatingSystemFactory__sv_instance = v
-	return v
-	return 0
+    WindowsOperatingSystemFactory__clinit()
+    WindowsOperatingSystemFactory__sv_instance = v
+    return v
+    return 0
 }
 func WindowsOperatingSystemFactory__clinit() int64 {
-	if (WindowsOperatingSystemFactory__sinit != 0) {
-		return 0
-	}
-	WindowsOperatingSystemFactory__sinit = 1
-	Object__clinit()
-	WindowsOperatingSystemFactory__sv_instance = WindowsOperatingSystemFactory__new_0()
-	return 0
-	return 0
+    if (WindowsOperatingSystemFactory__sinit != 0) {
+        return 0
+    }
+    WindowsOperatingSystemFactory__sinit = 1
+    Object__clinit()
+    WindowsOperatingSystemFactory__sv_instance = WindowsOperatingSystemFactory__new_0()
+    return 0
+    return 0
 }
 func WindowsOperatingSystemFactory__initFields(this int64) int64 {
-	WindowsOperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    WindowsOperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func WindowsOperatingSystemFactory__s_getInstance_0() int64 {
-	WindowsOperatingSystemFactory__clinit()
-	return WindowsOperatingSystemFactory__sget_instance()
-	return 0
-	return 0
+    WindowsOperatingSystemFactory__clinit()
+        return WindowsOperatingSystemFactory__sget_instance()
+    return 0
+    return 0
 }
 func WindowsOperatingSystemFactory__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	WindowsOperatingSystemFactory__initFields(this)
-	return 0
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    WindowsOperatingSystemFactory__initFields(this)
+    return 0
+    return 0
 }
 func WindowsOperatingSystemFactory__new_0() int64 {
-	WindowsOperatingSystemFactory__clinit()
-	var this int64 = jnew(jcid_WindowsOperatingSystemFactory, jsize_WindowsOperatingSystemFactory)
-	_ = this
-	WindowsOperatingSystemFactory__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    WindowsOperatingSystemFactory__clinit()
+    var this int64 = jnew(jcid_WindowsOperatingSystemFactory, jsize_WindowsOperatingSystemFactory)
+    _ = this
+    WindowsOperatingSystemFactory__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this int64) int64 {
-	for {
-		var l_operatingSystems int64 = OperatingSystems__s_getInstance_0()
-		_ = l_operatingSystems
-		if (jexc != 0) {
-			break
-		}
-		var l_osName int64 = jm_getName_0(SystemProperties__s_getInstance_0())
-		_ = l_osName
-		if (jexc != 0) {
-			break
-		}
-		var l_operatingSystemInterface int64 = 0
-		_ = l_operatingSystemInterface
-		if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0))) {
-			l_operatingSystemInterface = WindowsOS__new_0()
-			if (jexc != 0) {
-				break
-			}
-		} else {
-			if jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) {
-				l_operatingSystemInterface = WindowsOS__new_0()
-				if (jexc != 0) {
-					break
-				}
-			} else {
-				jthrow(Exception__new_1(jr_concat(jr_literal(&jls_6b875f9c79ea, "Specific Windows OS Not Supported: "), l_osName)))
-				if (jexc != 0) {
-					break
-				}
-			}
-		}
-		return l_operatingSystemInterface
-		break
-	}
-	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
-		var l_e int64 = jexc
-		_ = l_e
-		jexc = 0
-		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-			var l_commonStrings int64 = CommonStrings__s_getInstance_0()
-			_ = l_commonStrings
-			if (jexc != 0) {
-				return 0
-			}
-			jm_put_4__hSOSU(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-			if (jexc != 0) {
-				return 0
-			}
-		}
-		return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        for {
+            var l_operatingSystems int64 = OperatingSystems__s_getInstance_0()
+            _ = l_operatingSystems
+            if (jexc != 0) {
+    break
+    }
+            var l_osName int64 = jm_getName_0(SystemProperties__s_getInstance_0())
+            _ = l_osName
+            if (jexc != 0) {
+    break
+    }
+            var l_operatingSystemInterface int64 = 0
+            _ = l_operatingSystemInterface
+            if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0)) {
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) {
+    break
+    }
+            } else {
+                if jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) {
+                    l_operatingSystemInterface = WindowsOS__new_0()
+                    if (jexc != 0) {
+    break
+    }
+                } else {
+                    jthrow(Exception__new_1(jr_concat(jr_literal(&jls_6b875f9c79ea, "Specific Windows OS Not Supported: "), l_osName)))
+                    if (jexc != 0) {
+    break
+    }
+                }
+            }
+            return l_operatingSystemInterface
+            break
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e int64 = jexc
+_ = l_e
+            jexc = 0
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+                var l_commonStrings int64 = CommonStrings__s_getInstance_0()
+                _ = l_commonStrings
+                if (jexc != 0) {
+    return 0
+    }
+                jm_put_4__hSOSU(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc != 0) {
+    return 0
+    }
+            }
+            return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
+        }
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 var jls_6b875f9c79ea int64 = 0
 

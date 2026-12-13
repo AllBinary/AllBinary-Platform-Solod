@@ -1,189 +1,188 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2025 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
+
 // jclass NullGameCanvasRunnable extends Object implements GameCanvasRunnableInterface
 // jfield NullGameCanvasRunnable gameStateFactory
 var NullGameCanvasRunnable__sinit int64 = 0
 var NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE int64 = 0
 func NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE() int64 {
-	NullGameCanvasRunnable__clinit()
-	return NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE
-	return 0
+    NullGameCanvasRunnable__clinit()
+    return NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE
+    return 0
 }
 func NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE(v int64) int64 {
-	NullGameCanvasRunnable__clinit()
-	NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = v
-	return v
-	return 0
+    NullGameCanvasRunnable__clinit()
+    NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = v
+    return v
+    return 0
 }
 func NullGameCanvasRunnable__clinit() int64 {
-	if (NullGameCanvasRunnable__sinit != 0) {
-		return 0
-	}
-	NullGameCanvasRunnable__sinit = 1
-	Object__clinit()
-	NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = NullGameCanvasRunnable__new_0()
-	return 0
-	return 0
+    if (NullGameCanvasRunnable__sinit != 0) {
+        return 0
+    }
+    NullGameCanvasRunnable__sinit = 1
+    Object__clinit()
+    NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = NullGameCanvasRunnable__new_0()
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__initFields(this int64) int64 {
-	NullGameCanvasRunnable__uset_gameStateFactory(this, GameStateFactory__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    NullGameCanvasRunnable__uset_gameStateFactory(this, GameStateFactory__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return NullGameCanvasRunnable__initFields(this)
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return NullGameCanvasRunnable__initFields(this)
+    return 0
 }
 func NullGameCanvasRunnable__new_0() int64 {
-	NullGameCanvasRunnable__clinit()
-	var this int64 = jnew(jcid_NullGameCanvasRunnable, jsize_NullGameCanvasRunnable)
-	_ = this
-	NullGameCanvasRunnable__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    NullGameCanvasRunnable__clinit()
+    var this int64 = jnew(jcid_NullGameCanvasRunnable, jsize_NullGameCanvasRunnable)
+    _ = this
+    NullGameCanvasRunnable__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func NullGameCanvasRunnable__m_getTitle_0(this int64) int64 {
-	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-	return 0
-	return 0
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_isInitialized_0(this int64) int64 {
-	return 0
-	return 0
-	return 0
+        return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_isPaused_0(this int64) int64 {
-	return 0
-	return 0
-	return 0
+        return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_unPause_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_pause_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_isHighScoreSubmitted_0(this int64) int64 {
-	return 0
-	return 0
-	return 0
+        return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_setHighScoreSubmitted_1__pZ(this int64, p_highScoreSubmitted int64) int64 {
-	var l_highScoreSubmitted int64 = p_highScoreSubmitted
-	_ = l_highScoreSubmitted
-	return 0
-	return 0
+    var l_highScoreSubmitted int64 = p_highScoreSubmitted
+    _ = l_highScoreSubmitted
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_processGameOver_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_isGameOver_0(this int64) int64 {
-	return 0
-	return 0
-	return 0
+        return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_initCommands_1__pO(this int64, p_cmdListener int64) int64 {
-	var l_cmdListener int64 = p_cmdListener
-	_ = l_cmdListener
-	return 0
-	return 0
+    var l_cmdListener int64 = p_cmdListener
+    _ = l_cmdListener
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_getCurrentStateHashtable_0(this int64) int64 {
-	return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
-	return 0
-	return 0
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_getLoadStateHashtable_0(this int64) int64 {
-	return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
-	return 0
-	return 0
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this int64, p_hashtable int64) int64 {
-	var l_hashtable int64 = p_hashtable
-	_ = l_hashtable
-	return 0
-	return 0
+    var l_hashtable int64 = p_hashtable
+    _ = l_hashtable
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_getType_0(this int64) int64 {
-	return ((-1))
-	return 0
-	return 0
+        return (-1)
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_setGameState_1__pO(this int64, p_gameState int64) int64 {
-	var l_gameState int64 = p_gameState
-	_ = l_gameState
-	return 0
-	return 0
+    var l_gameState int64 = p_gameState
+    _ = l_gameState
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_getGameState_0(this int64) int64 {
-	return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
-	return 0
-	return 0
+        return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_itemStateChanged_1__pO(this int64, p_item int64) int64 {
-	var l_item int64 = p_item
-	_ = l_item
-	return 0
-	return 0
+    var l_item int64 = p_item
+    _ = l_item
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_paint_1__pO(this int64, p_graphics int64) int64 {
-	var l_graphics int64 = p_graphics
-	_ = l_graphics
-	return 0
-	return 0
+    var l_graphics int64 = p_graphics
+    _ = l_graphics
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_paintThreed_1__pO(this int64, p_graphics int64) int64 {
-	var l_graphics int64 = p_graphics
-	_ = l_graphics
-	return 0
-	return 0
+    var l_graphics int64 = p_graphics
+    _ = l_graphics
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_isRunning_0(this int64) int64 {
-	return 0
-	return 0
-	return 0
+        return 0
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_setRunning_1__pZ(this int64, p_isRunning int64) int64 {
-	var l_isRunning int64 = p_isRunning
-	_ = l_isRunning
-	return 0
-	return 0
+    var l_isRunning int64 = p_isRunning
+    _ = l_isRunning
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_setThread_1__pO(this int64, p_thread int64) int64 {
-	var l_thread int64 = p_thread
-	_ = l_thread
-	return 0
-	return 0
+    var l_thread int64 = p_thread
+    _ = l_thread
+    return 0
+    return 0
 }
 func NullGameCanvasRunnable__m_run_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 

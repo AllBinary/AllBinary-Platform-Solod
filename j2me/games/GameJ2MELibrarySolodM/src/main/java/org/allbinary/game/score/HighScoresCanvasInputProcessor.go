@@ -1,117 +1,116 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
+
 // jclass HighScoresCanvasInputProcessor extends PlayerGameInput
 // jfield HighScoresCanvasInputProcessor highScoresCanvas
 var HighScoresCanvasInputProcessor__sinit int64 = 0
 func HighScoresCanvasInputProcessor__clinit() int64 {
-	if (HighScoresCanvasInputProcessor__sinit != 0) {
-		return 0
-	}
-	HighScoresCanvasInputProcessor__sinit = 1
-	PlayerGameInput__clinit()
-	return 0
-	return 0
+    if (HighScoresCanvasInputProcessor__sinit != 0) {
+        return 0
+    }
+    HighScoresCanvasInputProcessor__sinit = 1
+    PlayerGameInput__clinit()
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__init_1(this int64, p_highScoresCanvas int64) int64 {
-	var l_highScoresCanvas int64 = p_highScoresCanvas
-	_ = l_highScoresCanvas
-	PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-	if (jexc != 0) {
-		return 0
-	}
-	HighScoresCanvasInputProcessor__initFields(this)
-	HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas)
-	return 0
-	return 0
+    var l_highScoresCanvas int64 = p_highScoresCanvas
+    _ = l_highScoresCanvas
+        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1))
+        if (jexc != 0) {
+    return 0
+    }
+        HighScoresCanvasInputProcessor__initFields(this)
+        HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas)
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__new_1(p_highScoresCanvas int64) int64 {
-	HighScoresCanvasInputProcessor__clinit()
-	var this int64 = jnew(jcid_HighScoresCanvasInputProcessor, jsize_HighScoresCanvasInputProcessor)
-	_ = this
-	HighScoresCanvasInputProcessor__init_1(this, p_highScoresCanvas)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    HighScoresCanvasInputProcessor__clinit()
+    var this int64 = jnew(jcid_HighScoresCanvasInputProcessor, jsize_HighScoresCanvasInputProcessor)
+    _ = this
+    HighScoresCanvasInputProcessor__init_1(this, p_highScoresCanvas)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_open_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_close_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_update_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_update_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_update_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_update_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_update_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_update_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_paint_1__pO(this int64, p_graphics int64) int64 {
-	var l_graphics int64 = p_graphics
-	_ = l_graphics
-	return 0
-	return 0
+    var l_graphics int64 = p_graphics
+    _ = l_graphics
+    return 0
+    return 0
 }
 func HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0(this int64) int64 {
-	return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this)
-	return 0
-	return 0
+        return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this)
+    return 0
+    return 0
 }
 

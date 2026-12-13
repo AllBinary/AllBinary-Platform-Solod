@@ -1,64 +1,63 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// *
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// *
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// *
-// * Created By: Travis Berthelot
-// * 
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+//
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+//
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+//
+// Created By: Travis Berthelot
 // 
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.hud.basic
+
 // jclass SetAndRemoveProcessor extends Processor
 // jfield SetAndRemoveProcessor updateMeasurementProcessor
 var SetAndRemoveProcessor__sinit int64 = 0
 func SetAndRemoveProcessor__clinit() int64 {
-	if (SetAndRemoveProcessor__sinit != 0) {
-		return 0
-	}
-	SetAndRemoveProcessor__sinit = 1
-	Processor__clinit()
-	return 0
-	return 0
+    if (SetAndRemoveProcessor__sinit != 0) {
+        return 0
+    }
+    SetAndRemoveProcessor__sinit = 1
+    Processor__clinit()
+    return 0
+    return 0
 }
 func SetAndRemoveProcessor__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func SetAndRemoveProcessor__init_1(this int64, p_updateMeasurementProcessor int64) int64 {
-	var l_updateMeasurementProcessor int64 = p_updateMeasurementProcessor
-	_ = l_updateMeasurementProcessor
-	Processor__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	SetAndRemoveProcessor__initFields(this)
-	SetAndRemoveProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor)
-	return 0
-	return 0
+    var l_updateMeasurementProcessor int64 = p_updateMeasurementProcessor
+    _ = l_updateMeasurementProcessor
+    Processor__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    SetAndRemoveProcessor__initFields(this)
+        SetAndRemoveProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor)
+    return 0
+    return 0
 }
 func SetAndRemoveProcessor__new_1(p_updateMeasurementProcessor int64) int64 {
-	SetAndRemoveProcessor__clinit()
-	var this int64 = jnew(jcid_SetAndRemoveProcessor, jsize_SetAndRemoveProcessor)
-	_ = this
-	SetAndRemoveProcessor__init_1(this, p_updateMeasurementProcessor)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    SetAndRemoveProcessor__clinit()
+    var this int64 = jnew(jcid_SetAndRemoveProcessor, jsize_SetAndRemoveProcessor)
+    _ = this
+    SetAndRemoveProcessor__init_1(this, p_updateMeasurementProcessor)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func SetAndRemoveProcessor__m_process_0(this int64) int64 {
-	jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 

@@ -1,80 +1,79 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.midlet
+
 // jclass DemoGameMidletEvent extends AllBinaryEventObject
 // jfield DemoGameMidletEvent demoGameMidletState
 var DemoGameMidletEvent__sinit int64 = 0
 func DemoGameMidletEvent__clinit() int64 {
-	if (DemoGameMidletEvent__sinit != 0) {
-		return 0
-	}
-	DemoGameMidletEvent__sinit = 1
-	AllBinaryEventObject__clinit()
-	return 0
-	return 0
+    if (DemoGameMidletEvent__sinit != 0) {
+        return 0
+    }
+    DemoGameMidletEvent__sinit = 1
+    AllBinaryEventObject__clinit()
+    return 0
+    return 0
 }
 func DemoGameMidletEvent__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func DemoGameMidletEvent__init_2(this int64, p_anyType int64, p_demoGameMidletState int64) int64 {
-	var l_anyType int64 = p_anyType
-	_ = l_anyType
-	var l_demoGameMidletState int64 = p_demoGameMidletState
-	_ = l_demoGameMidletState
-	AllBinaryEventObject__init_1(this, l_anyType)
-	if (jexc != 0) {
-		return 0
-	}
-	DemoGameMidletEvent__initFields(this)
-	DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
-	return 0
-	return 0
+    var l_anyType int64 = p_anyType
+    _ = l_anyType
+    var l_demoGameMidletState int64 = p_demoGameMidletState
+    _ = l_demoGameMidletState
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) {
+    return 0
+    }
+        DemoGameMidletEvent__initFields(this)
+        DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
+    return 0
+    return 0
 }
 func DemoGameMidletEvent__new_2(p_anyType int64, p_demoGameMidletState int64) int64 {
-	DemoGameMidletEvent__clinit()
-	var this int64 = jnew(jcid_DemoGameMidletEvent, jsize_DemoGameMidletEvent)
-	_ = this
-	DemoGameMidletEvent__init_2(this, p_anyType, p_demoGameMidletState)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    DemoGameMidletEvent__clinit()
+    var this int64 = jnew(jcid_DemoGameMidletEvent, jsize_DemoGameMidletEvent)
+    _ = this
+    DemoGameMidletEvent__init_2(this, p_anyType, p_demoGameMidletState)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func DemoGameMidletEvent__m_init_1__pO(this int64, p_anyType int64) int64 {
-	var l_anyType int64 = p_anyType
-	_ = l_anyType
-	jm_setSource_1__hO(this, l_anyType)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_anyType int64 = p_anyType
+    _ = l_anyType
+        jm_setSource_1__hO__xAny(this, l_anyType)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(this int64, p_demoGameMidletState int64) int64 {
-	var l_demoGameMidletState int64 = p_demoGameMidletState
-	_ = l_demoGameMidletState
-	DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
-	return 0
-	return 0
+    var l_demoGameMidletState int64 = p_demoGameMidletState
+    _ = l_demoGameMidletState
+        DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
+    return 0
+    return 0
 }
 func DemoGameMidletEvent__m_getDemoGameMidletState_0(this int64) int64 {
-	return DemoGameMidletEvent__uget_demoGameMidletState(this)
-	return 0
-	return 0
+        return DemoGameMidletEvent__uget_demoGameMidletState(this)
+    return 0
+    return 0
 }
 

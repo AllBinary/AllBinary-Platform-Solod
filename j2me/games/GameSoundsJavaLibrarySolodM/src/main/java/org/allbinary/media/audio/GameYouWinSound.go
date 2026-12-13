@@ -1,72 +1,71 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
+
 // jclass GameYouWinSound extends CompositeSound
 var GameYouWinSound__sinit int64 = 0
 var GameYouWinSound__sv_soundInterface int64 = 0
 func GameYouWinSound__sget_soundInterface() int64 {
-	GameYouWinSound__clinit()
-	return GameYouWinSound__sv_soundInterface
-	return 0
+    GameYouWinSound__clinit()
+    return GameYouWinSound__sv_soundInterface
+    return 0
 }
 func GameYouWinSound__sset_soundInterface(v int64) int64 {
-	GameYouWinSound__clinit()
-	GameYouWinSound__sv_soundInterface = v
-	return v
-	return 0
+    GameYouWinSound__clinit()
+    GameYouWinSound__sv_soundInterface = v
+    return v
+    return 0
 }
 func GameYouWinSound__clinit() int64 {
-	if (GameYouWinSound__sinit != 0) {
-		return 0
-	}
-	GameYouWinSound__sinit = 1
-	CompositeSound__clinit()
-	GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0()
-	return 0
-	return 0
+    if (GameYouWinSound__sinit != 0) {
+        return 0
+    }
+    GameYouWinSound__sinit = 1
+    CompositeSound__clinit()
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0()
+    return 0
+    return 0
 }
 func GameYouWinSound__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func GameYouWinSound__init_0(this int64) int64 {
-	CompositeSound__init_1(this, jr_literal(&jls_d97b05db5d7d, "resource:/wav/youwin.wav"))
-	if (jexc != 0) {
-		return 0
-	}
-	GameYouWinSound__initFields(this)
-	return 0
-	return 0
+        CompositeSound__init_1(this, jr_literal(&jls_d97b05db5d7d, "resource:/wav/youwin.wav"))
+        if (jexc != 0) {
+    return 0
+    }
+        GameYouWinSound__initFields(this)
+    return 0
+    return 0
 }
 func GameYouWinSound__new_0() int64 {
-	GameYouWinSound__clinit()
-	var this int64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound)
-	_ = this
-	GameYouWinSound__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    GameYouWinSound__clinit()
+    var this int64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound)
+    _ = this
+    GameYouWinSound__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func GameYouWinSound__s_getInstance_0() int64 {
-	GameYouWinSound__clinit()
-	return GameYouWinSound__sget_soundInterface()
-	return 0
-	return 0
+    GameYouWinSound__clinit()
+        return GameYouWinSound__sget_soundInterface()
+    return 0
+    return 0
 }
 var jls_d97b05db5d7d int64 = 0
 

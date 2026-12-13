@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.special
+
 // jinterface SpecialGameInputInterface extends PaintableInterface
 // jabstract SpecialGameInputInterface up_0
 // jabstract SpecialGameInputInterface down_0
@@ -29,11 +28,11 @@
 // jabstract SpecialGameInputInterface special5_2
 var SpecialGameInputInterface__sinit int64 = 0
 func SpecialGameInputInterface__clinit() int64 {
-	if (SpecialGameInputInterface__sinit != 0) {
-		return 0
-	}
-	SpecialGameInputInterface__sinit = 1
-	return 0
-	return 0
+    if (SpecialGameInputInterface__sinit != 0) {
+        return 0
+    }
+    SpecialGameInputInterface__sinit = 1
+    return 0
+    return 0
 }
 

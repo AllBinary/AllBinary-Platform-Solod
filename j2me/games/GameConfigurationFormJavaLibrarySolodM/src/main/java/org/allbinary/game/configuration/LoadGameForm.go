@@ -1,253 +1,252 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
+
 // jclass LoadGameForm extends CommandForm
 // jfield LoadGameForm meUtil areChoices
 var LoadGameForm__sinit int64 = 0
 func LoadGameForm__clinit() int64 {
-	if (LoadGameForm__sinit != 0) {
-		return 0
-	}
-	LoadGameForm__sinit = 1
-	CommandForm__clinit()
-	return 0
-	return 0
+    if (LoadGameForm__sinit != 0) {
+        return 0
+    }
+    LoadGameForm__sinit = 1
+    CommandForm__clinit()
+    return 0
+    return 0
 }
 func LoadGameForm__initFields(this int64) int64 {
-	LoadGameForm__uset_meUtil(this, MIDPUtil__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    LoadGameForm__uset_meUtil(this, MIDPUtil__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func LoadGameForm__init_4(this int64, p_commandListener int64, p_title int64, p_backgrounBasicColor int64, p_foregroundBasicColor int64) int64 {
-	var l_commandListener int64 = p_commandListener
-	_ = l_commandListener
-	var l_title int64 = p_title
-	_ = l_title
-	var l_backgrounBasicColor int64 = p_backgrounBasicColor
-	_ = l_backgrounBasicColor
-	var l_foregroundBasicColor int64 = p_foregroundBasicColor
-	_ = l_foregroundBasicColor
-	CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
-	if (jexc != 0) {
-		return 0
-	}
-	LoadGameForm__initFields(this)
-	jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this)))
-	if (jexc != 0) {
-		return 0
-	}
-	jm_update_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_initCommands_1__hO(this, l_commandListener)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_commandListener int64 = p_commandListener
+    _ = l_commandListener
+    var l_title int64 = p_title
+    _ = l_title
+    var l_backgrounBasicColor int64 = p_backgrounBasicColor
+    _ = l_backgrounBasicColor
+    var l_foregroundBasicColor int64 = p_foregroundBasicColor
+    _ = l_foregroundBasicColor
+        CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) {
+    return 0
+    }
+        LoadGameForm__initFields(this)
+        jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this)))
+        if (jexc != 0) {
+    return 0
+    }
+        jm_update_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func LoadGameForm__new_4(p_commandListener int64, p_title int64, p_backgrounBasicColor int64, p_foregroundBasicColor int64) int64 {
-	LoadGameForm__clinit()
-	var this int64 = jnew(jcid_LoadGameForm, jsize_LoadGameForm)
-	_ = this
-	LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    LoadGameForm__clinit()
+    var this int64 = jnew(jcid_LoadGameForm, jsize_LoadGameForm)
+    _ = this
+    LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func LoadGameForm__m_initCommands_1__pO(this int64, p_cmdListener int64) int64 {
-	var l_cmdListener int64 = p_cmdListener
-	_ = l_cmdListener
-	var l_gameCommandsFactory int64 = GameCommandsFactory__s_getInstance_0()
-	_ = l_gameCommandsFactory
-	if (jexc != 0) {
-		return 0
-	}
-	jm_removeAllCommands_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	jm_addCommand_1__hU(this, jgetf_LOAD_FILE(l_gameCommandsFactory))
-	if (jexc != 0) {
-		return 0
-	}
-	jm_addCommand_1__hU(this, jgetf_DELETE_FILE(l_gameCommandsFactory))
-	if (jexc != 0) {
-		return 0
-	}
-	jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
-	if (jexc != 0) {
-		return 0
-	}
-	jm_setCommandListener_1__hO(this, l_cmdListener)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_cmdListener int64 = p_cmdListener
+    _ = l_cmdListener
+        var l_gameCommandsFactory int64 = GameCommandsFactory__s_getInstance_0()
+        _ = l_gameCommandsFactory
+        if (jexc != 0) {
+    return 0
+    }
+        jm_removeAllCommands_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+        jm_addCommand_1__hU(this, jgetf_LOAD_FILE(l_gameCommandsFactory))
+        if (jexc != 0) {
+    return 0
+    }
+        jm_addCommand_1__hU(this, jgetf_DELETE_FILE(l_gameCommandsFactory))
+        if (jexc != 0) {
+    return 0
+    }
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        if (jexc != 0) {
+    return 0
+    }
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func LoadGameForm__m_update_0(this int64) int64 {
-	var l_list int64 = jm_getIds_0(GamePersistanceSingleton__s_getInstance_0())
-	_ = l_list
-	if (jexc != 0) {
-		return 0
-	}
-	jm_deleteAll_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	if jt(jb((jm_size_0(l_list) > 0))) {
-		jm_add_3__hOSI(this, l_list, jr_literal(&jls_b81e270f0375, "Select A Saved Game"), Choice__sget_EXCLUSIVE())
-		if (jexc != 0) {
-			return 0
-		}
-		LoadGameForm__uset_areChoices(this, 1)
-	} else {
-		jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_literal(&jls_2365a600d6a1, "No Saved Games"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN()))
-		if (jexc != 0) {
-			return 0
-		}
-		LoadGameForm__uset_areChoices(this, 0)
-	}
-	CommandForm__m_update_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        var l_list int64 = jm_getIds_0(GamePersistanceSingleton__s_getInstance_0())
+        _ = l_list
+        if (jexc != 0) {
+    return 0
+    }
+        jm_deleteAll_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+        if jt(jb(jm_size_0(l_list) > 0)) {
+            jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_literal(&jls_b81e270f0375, "Select A Saved Game"), Choice__sget_EXCLUSIVE())
+            if (jexc != 0) {
+    return 0
+    }
+            LoadGameForm__uset_areChoices(this, 1)
+        } else {
+            jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_literal(&jls_2365a600d6a1, "No Saved Games"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN()))
+            if (jexc != 0) {
+    return 0
+    }
+            LoadGameForm__uset_areChoices(this, 0)
+        }
+        CommandForm__m_update_0(this)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func LoadGameForm__m_add_3__pOSI(this int64, p_list int64, p_name int64, p_option int64) int64 {
-	var l_list int64 = p_list
-	_ = l_list
-	var l_name int64 = p_name
-	_ = l_name
-	var l_option int64 = p_option
-	_ = l_option
-	var l_choiceGroup int64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
-	_ = l_choiceGroup
-	if (jexc != 0) {
-		return 0
-	}
-	if jt(jb((jm_size_0(l_list) > 0))) {
-		jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, l_choiceGroup)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_list int64 = p_list
+    _ = l_list
+    var l_name int64 = p_name
+    _ = l_name
+    var l_option int64 = p_option
+    _ = l_option
+        var l_choiceGroup int64 = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
+        _ = l_choiceGroup
+        if (jexc != 0) {
+    return 0
+    }
+        if jt(jb(jm_size_0(l_list) > 0)) {
+            jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+        jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, l_choiceGroup)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func LoadGameForm__m_getChoiceGroup_3__pOSI(this int64, p_list int64, p_name int64, p_option int64) int64 {
-	var l_list int64 = p_list
-	_ = l_list
-	var l_name int64 = p_name
-	_ = l_name
-	var l_option int64 = p_option
-	_ = l_option
-	var l_METHOD_NAME int64 = jr_literal(&jls_1cb9e62df544, "getChoiceGroup")
-	_ = l_METHOD_NAME
-	var l_ADDING_CHOICE int64 = jr_literal(&jls_c7b6f63d43bc, "Adding Choice: ")
-	_ = l_ADDING_CHOICE
-	var l_choiceGroup int64 = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY())
-	_ = l_choiceGroup
-	if (jexc != 0) {
-		return 0
-	}
-	var l_size int64 = jm_size_0(l_list)
-	_ = l_size
-	if (jexc != 0) {
-		return 0
-	}
-	{
-		var l_index int64 = 0
-		_ = l_index
-		var jfirst_N80747 bool = true
-		_ = jfirst_N80747
-		for {
-			if (!jfirst_N80747) {
-				l_index = ji((l_index + 1))
-			}
-			jfirst_N80747 = false
-			if (!jt(jb((l_index < l_size)))) {
-				break
-			}
-			var l_anyType int64 = jr_aget(jgetf_objectArray(l_list), l_index)
-			_ = l_anyType
-			if (jexc != 0) {
-				break
-			}
-			jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
-			if (jexc != 0) {
-				break
-			}
-			jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
-			if (jexc != 0) {
-				break
-			}
-		}
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return l_choiceGroup
-	return 0
-	return 0
+    var l_list int64 = p_list
+    _ = l_list
+    var l_name int64 = p_name
+    _ = l_name
+    var l_option int64 = p_option
+    _ = l_option
+        var l_METHOD_NAME int64 = jr_literal(&jls_1cb9e62df544, "getChoiceGroup")
+        _ = l_METHOD_NAME
+        var l_ADDING_CHOICE int64 = jr_literal(&jls_c7b6f63d43bc, "Adding Choice: ")
+        _ = l_ADDING_CHOICE
+        var l_choiceGroup int64 = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY())
+        _ = l_choiceGroup
+        if (jexc != 0) {
+    return 0
+    }
+        var l_size int64 = jm_size_0(l_list)
+        _ = l_size
+        if (jexc != 0) {
+    return 0
+    }
+        {
+            var l_index int64 = 0
+        _ = l_index
+            var jfirst_N81117 bool = true
+_ = jfirst_N81117
+            for {
+                if (!jfirst_N81117) {
+                    l_index = ji(l_index + 1)
+                }
+                jfirst_N81117 = false
+                if (!jt(jb(l_index < l_size))) {
+                    break
+                }
+            var l_anyType int64 = jr_aget(jgetf_objectArray(l_list), l_index)
+            _ = l_anyType
+            if (jexc != 0) {
+    break
+    }
+            jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
+            if (jexc != 0) {
+    break
+    }
+            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+            if (jexc != 0) {
+    break
+    }
+            }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+        return l_choiceGroup
+    return 0
+    return 0
 }
 func LoadGameForm__m_getSelectedId_0(this int64) int64 {
-	if jt(LoadGameForm__uget_areChoices(this)) {
-		var l_choiceGroup int64 = jm_get_1__hI(this, 0)
-		_ = l_choiceGroup
-		if (jexc != 0) {
-			return 0
-		}
-		return jm_getSelectedIndex_0(l_choiceGroup)
-	} else {
-		return ((-1))
-	}
-	return 0
-	return 0
+        if jt(LoadGameForm__uget_areChoices(this)) {
+            var l_choiceGroup int64 = jm_get_1__hI(this, 0)
+            _ = l_choiceGroup
+            if (jexc != 0) {
+    return 0
+    }
+            return jm_getSelectedIndex_0(l_choiceGroup)
+        } else {
+            return (-1)
+        }
+    return 0
+    return 0
 }
 func LoadGameForm__m_getSelectedText_0(this int64) int64 {
-	if jt(LoadGameForm__uget_areChoices(this)) {
-		var l_choiceGroup int64 = jm_get_1__hI(this, 0)
-		_ = l_choiceGroup
-		if (jexc != 0) {
-			return 0
-		}
-		var l_value int64 = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))
-		_ = l_value
-		if (jexc != 0) {
-			return 0
-		}
-		return l_value
-	} else {
-		return ((-1))
-	}
-	return 0
-	return 0
+        if jt(LoadGameForm__uget_areChoices(this)) {
+            var l_choiceGroup int64 = jm_get_1__hI(this, 0)
+            _ = l_choiceGroup
+            if (jexc != 0) {
+    return 0
+    }
+            var l_value int64 = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))
+            _ = l_value
+            if (jexc != 0) {
+    return 0
+    }
+            return l_value
+        } else {
+            return (-1)
+        }
+    return 0
+    return 0
 }
 var jls_b81e270f0375 int64 = 0
 var jls_2365a600d6a1 int64 = 0

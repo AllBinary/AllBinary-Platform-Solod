@@ -1,5 +1,6 @@
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form.item
+
 // jinterface ABCustomItemInterface
 // jabstract ABCustomItemInterface getMinimumWidth_0
 // jabstract ABCustomItemInterface getMinimumHeight_0
@@ -8,11 +9,11 @@
 // jabstract ABCustomItemInterface paintUnselected_3
 var ABCustomItemInterface__sinit int64 = 0
 func ABCustomItemInterface__clinit() int64 {
-	if (ABCustomItemInterface__sinit != 0) {
-		return 0
-	}
-	ABCustomItemInterface__sinit = 1
-	return 0
-	return 0
+    if (ABCustomItemInterface__sinit != 0) {
+        return 0
+    }
+    ABCustomItemInterface__sinit = 1
+    return 0
+    return 0
 }
 

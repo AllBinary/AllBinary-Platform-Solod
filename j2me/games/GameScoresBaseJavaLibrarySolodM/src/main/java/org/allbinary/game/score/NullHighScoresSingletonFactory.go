@@ -1,71 +1,70 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
+
 // jclass NullHighScoresSingletonFactory extends Object
 var NullHighScoresSingletonFactory__sinit int64 = 0
 var NullHighScoresSingletonFactory__sv_SINGLETON int64 = 0
 func NullHighScoresSingletonFactory__sget_SINGLETON() int64 {
-	NullHighScoresSingletonFactory__clinit()
-	return NullHighScoresSingletonFactory__sv_SINGLETON
-	return 0
+    NullHighScoresSingletonFactory__clinit()
+    return NullHighScoresSingletonFactory__sv_SINGLETON
+    return 0
 }
 func NullHighScoresSingletonFactory__sset_SINGLETON(v int64) int64 {
-	NullHighScoresSingletonFactory__clinit()
-	NullHighScoresSingletonFactory__sv_SINGLETON = v
-	return v
-	return 0
+    NullHighScoresSingletonFactory__clinit()
+    NullHighScoresSingletonFactory__sv_SINGLETON = v
+    return v
+    return 0
 }
 func NullHighScoresSingletonFactory__clinit() int64 {
-	if (NullHighScoresSingletonFactory__sinit != 0) {
-		return 0
-	}
-	NullHighScoresSingletonFactory__sinit = 1
-	Object__clinit()
-	NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_literal(&jls_5d1ed5071577, "High Scores Not Loaded"), jgetf_PERIODS(CommonStrings__s_getInstance_0()))
-	return 0
-	return 0
+    if (NullHighScoresSingletonFactory__sinit != 0) {
+        return 0
+    }
+    NullHighScoresSingletonFactory__sinit = 1
+    Object__clinit()
+    NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_literal(&jls_5d1ed5071577, "High Scores Not Loaded"), jgetf_PERIODS(CommonStrings__s_getInstance_0()))
+    return 0
+    return 0
 }
 func NullHighScoresSingletonFactory__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NullHighScoresSingletonFactory__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return NullHighScoresSingletonFactory__initFields(this)
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return NullHighScoresSingletonFactory__initFields(this)
+    return 0
 }
 func NullHighScoresSingletonFactory__new_0() int64 {
-	NullHighScoresSingletonFactory__clinit()
-	var this int64 = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory)
-	_ = this
-	NullHighScoresSingletonFactory__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    NullHighScoresSingletonFactory__clinit()
+    var this int64 = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory)
+    _ = this
+    NullHighScoresSingletonFactory__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func NullHighScoresSingletonFactory__s_getInstance_0() int64 {
-	NullHighScoresSingletonFactory__clinit()
-	return NullHighScoresSingletonFactory__sget_SINGLETON()
-	return 0
-	return 0
+    NullHighScoresSingletonFactory__clinit()
+        return NullHighScoresSingletonFactory__sget_SINGLETON()
+    return 0
+    return 0
 }
 var jls_5d1ed5071577 int64 = 0
 

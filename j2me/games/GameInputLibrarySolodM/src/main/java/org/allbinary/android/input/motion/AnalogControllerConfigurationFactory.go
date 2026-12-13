@@ -1,100 +1,99 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.android.input.motion
+
 // jclass AnalogControllerConfigurationFactory extends Object
 // jfield AnalogControllerConfigurationFactory SCALE_FACTOR SCALE_VALUE available analogControllerConfigurationEvent
 var AnalogControllerConfigurationFactory__sinit int64 = 0
 var AnalogControllerConfigurationFactory__sv_instance int64 = 0
 func AnalogControllerConfigurationFactory__sget_instance() int64 {
-	AnalogControllerConfigurationFactory__clinit()
-	return AnalogControllerConfigurationFactory__sv_instance
-	return 0
+    AnalogControllerConfigurationFactory__clinit()
+    return AnalogControllerConfigurationFactory__sv_instance
+    return 0
 }
 func AnalogControllerConfigurationFactory__sset_instance(v int64) int64 {
-	AnalogControllerConfigurationFactory__clinit()
-	AnalogControllerConfigurationFactory__sv_instance = v
-	return v
-	return 0
+    AnalogControllerConfigurationFactory__clinit()
+    AnalogControllerConfigurationFactory__sv_instance = v
+    return v
+    return 0
 }
 func AnalogControllerConfigurationFactory__clinit() int64 {
-	if (AnalogControllerConfigurationFactory__sinit != 0) {
-		return 0
-	}
-	AnalogControllerConfigurationFactory__sinit = 1
-	Object__clinit()
-	AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0()
-	return 0
-	return 0
+    if (AnalogControllerConfigurationFactory__sinit != 0) {
+        return 0
+    }
+    AnalogControllerConfigurationFactory__sinit = 1
+    Object__clinit()
+    AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0()
+    return 0
+    return 0
 }
 func AnalogControllerConfigurationFactory__initFields(this int64) int64 {
-	AnalogControllerConfigurationFactory__uset_SCALE_FACTOR(this, jgetf_DEFAULT_SCALE_FACTOR(ScaleFactorFactory__s_getInstance_0()))
-	if (jexc != 0) {
-		return 0
-	}
-	AnalogControllerConfigurationFactory__uset_SCALE_VALUE(this, jgetf_DEFAULT_SCALE_VALUE(ScaleFactorFactory__s_getInstance_0()))
-	if (jexc != 0) {
-		return 0
-	}
-	AnalogControllerConfigurationFactory__uset_analogControllerConfigurationEvent(this, AnalogControllerConfigurationEvent__new_1(this))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    AnalogControllerConfigurationFactory__uset_SCALE_FACTOR(this, jgetf_DEFAULT_SCALE_FACTOR(ScaleFactorFactory__s_getInstance_0()))
+    if (jexc != 0) {
+        return 0
+    }
+    AnalogControllerConfigurationFactory__uset_SCALE_VALUE(this, jgetf_DEFAULT_SCALE_VALUE(ScaleFactorFactory__s_getInstance_0()))
+    if (jexc != 0) {
+        return 0
+    }
+    AnalogControllerConfigurationFactory__uset_analogControllerConfigurationEvent(this, AnalogControllerConfigurationEvent__new_1(this))
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func AnalogControllerConfigurationFactory__s_getInstance_0() int64 {
-	AnalogControllerConfigurationFactory__clinit()
-	return AnalogControllerConfigurationFactory__sget_instance()
-	return 0
-	return 0
+    AnalogControllerConfigurationFactory__clinit()
+        return AnalogControllerConfigurationFactory__sget_instance()
+    return 0
+    return 0
 }
 func AnalogControllerConfigurationFactory__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	AnalogControllerConfigurationFactory__initFields(this)
-	return 0
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    AnalogControllerConfigurationFactory__initFields(this)
+    return 0
+    return 0
 }
 func AnalogControllerConfigurationFactory__new_0() int64 {
-	AnalogControllerConfigurationFactory__clinit()
-	var this int64 = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory)
-	_ = this
-	AnalogControllerConfigurationFactory__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    AnalogControllerConfigurationFactory__clinit()
+    var this int64 = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory)
+    _ = this
+    AnalogControllerConfigurationFactory__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func AnalogControllerConfigurationFactory__m_isAvailable_0(this int64) int64 {
-	return AnalogControllerConfigurationFactory__uget_available(this)
-	return 0
-	return 0
+        return AnalogControllerConfigurationFactory__uget_available(this)
+    return 0
+    return 0
 }
 func AnalogControllerConfigurationFactory__m_setAvailable_1__pZ(this int64, p_available int64) int64 {
-	var l_available int64 = p_available
-	_ = l_available
-	AnalogControllerConfigurationFactory__uset_available(this, l_available)
-	jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_available int64 = p_available
+    _ = l_available
+        AnalogControllerConfigurationFactory__uset_available(this, l_available)
+        jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 

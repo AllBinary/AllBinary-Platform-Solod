@@ -1,54 +1,53 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
+
 // jclass AbDataOutputStream extends DataOutputStream
 var AbDataOutputStream__sinit int64 = 0
 func AbDataOutputStream__clinit() int64 {
-	if (AbDataOutputStream__sinit != 0) {
-		return 0
-	}
-	AbDataOutputStream__sinit = 1
-	DataOutputStream__clinit()
-	return 0
-	return 0
+    if (AbDataOutputStream__sinit != 0) {
+        return 0
+    }
+    AbDataOutputStream__sinit = 1
+    DataOutputStream__clinit()
+    return 0
+    return 0
 }
 func AbDataOutputStream__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func AbDataOutputStream__init_1(this int64, p_out int64) int64 {
-	var l_out int64 = p_out
-	_ = l_out
-	DataOutputStream__init_1(this, l_out)
-	if (jexc != 0) {
-		return 0
-	}
-	AbDataOutputStream__initFields(this)
-	return 0
-	return 0
+    var l_out int64 = p_out
+    _ = l_out
+        DataOutputStream__init_1(this, l_out)
+        if (jexc != 0) {
+    return 0
+    }
+        AbDataOutputStream__initFields(this)
+    return 0
+    return 0
 }
 func AbDataOutputStream__new_1(p_out int64) int64 {
-	AbDataOutputStream__clinit()
-	var this int64 = jnew(jcid_AbDataOutputStream, jsize_AbDataOutputStream)
-	_ = this
-	AbDataOutputStream__init_1(this, p_out)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    AbDataOutputStream__clinit()
+    var this int64 = jnew(jcid_AbDataOutputStream, jsize_AbDataOutputStream)
+    _ = this
+    AbDataOutputStream__init_1(this, p_out)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 

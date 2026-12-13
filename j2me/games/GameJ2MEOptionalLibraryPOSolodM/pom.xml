@@ -63,7 +63,7 @@
         <module>../../../../worksolod/j2me/media/graphics/FormJSEJavaLibrarySolodM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySolodM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySolodM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibrarySolodM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibrarySolodM</module>-->
 

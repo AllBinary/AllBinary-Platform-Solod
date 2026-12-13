@@ -1,61 +1,60 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.accelerometer
+
 // jclass NoAccelerometerSensor extends AllBinaryOrientationSensor
 var NoAccelerometerSensor__sinit int64 = 0
 func NoAccelerometerSensor__clinit() int64 {
-	if (NoAccelerometerSensor__sinit != 0) {
-		return 0
-	}
-	NoAccelerometerSensor__sinit = 1
-	AllBinaryOrientationSensor__clinit()
-	return 0
-	return 0
+    if (NoAccelerometerSensor__sinit != 0) {
+        return 0
+    }
+    NoAccelerometerSensor__sinit = 1
+    AllBinaryOrientationSensor__clinit()
+    return 0
+    return 0
 }
 func NoAccelerometerSensor__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NoAccelerometerSensor__init_0(this int64) int64 {
-	AllBinaryOrientationSensor__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	NoAccelerometerSensor__initFields(this)
-	return 0
-	return 0
+    AllBinaryOrientationSensor__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    NoAccelerometerSensor__initFields(this)
+    return 0
+    return 0
 }
 func NoAccelerometerSensor__new_0() int64 {
-	NoAccelerometerSensor__clinit()
-	var this int64 = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor)
-	_ = this
-	NoAccelerometerSensor__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    NoAccelerometerSensor__clinit()
+    var this int64 = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor)
+    _ = this
+    NoAccelerometerSensor__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func NoAccelerometerSensor__m_getOrientation_0(this int64) int64 {
-	return Orientation__sget_NONE()
-	return 0
-	return 0
+        return Orientation__sget_NONE()
+    return 0
+    return 0
 }
 func NoAccelerometerSensor__m_onSensorChange_0(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 

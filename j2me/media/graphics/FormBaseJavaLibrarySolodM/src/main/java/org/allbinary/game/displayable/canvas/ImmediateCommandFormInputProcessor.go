@@ -1,207 +1,206 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
+
 // jclass ImmediateCommandFormInputProcessor extends CommandFormInputProcessor
 // jfield ImmediateCommandFormInputProcessor timeHelper gameCommandCanvas
 var ImmediateCommandFormInputProcessor__sinit int64 = 0
 func ImmediateCommandFormInputProcessor__clinit() int64 {
-	if (ImmediateCommandFormInputProcessor__sinit != 0) {
-		return 0
-	}
-	ImmediateCommandFormInputProcessor__sinit = 1
-	CommandFormInputProcessor__clinit()
-	return 0
-	return 0
+    if (ImmediateCommandFormInputProcessor__sinit != 0) {
+        return 0
+    }
+    ImmediateCommandFormInputProcessor__sinit = 1
+    CommandFormInputProcessor__clinit()
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__initFields(this int64) int64 {
-	ImmediateCommandFormInputProcessor__uset_timeHelper(this, TimeDelayHelper__new_1(25))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    ImmediateCommandFormInputProcessor__uset_timeHelper(this, TimeDelayHelper__new_1(25))
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__init_4(this int64, p_gameKeyEventList int64, p_playerInputId int64, p_gameCommandCanvas int64, p_form int64) int64 {
-	var l_gameKeyEventList int64 = p_gameKeyEventList
-	_ = l_gameKeyEventList
-	var l_playerInputId int64 = p_playerInputId
-	_ = l_playerInputId
-	var l_gameCommandCanvas int64 = p_gameCommandCanvas
-	_ = l_gameCommandCanvas
-	var l_form int64 = p_form
-	_ = l_form
-	CommandFormInputProcessor__init_4(this, l_gameKeyEventList, l_playerInputId, l_gameCommandCanvas, l_form)
-	if (jexc != 0) {
-		return 0
-	}
-	ImmediateCommandFormInputProcessor__initFields(this)
-	ImmediateCommandFormInputProcessor__uset_gameCommandCanvas(this, l_gameCommandCanvas)
-	return 0
-	return 0
+    var l_gameKeyEventList int64 = p_gameKeyEventList
+    _ = l_gameKeyEventList
+    var l_playerInputId int64 = p_playerInputId
+    _ = l_playerInputId
+    var l_gameCommandCanvas int64 = p_gameCommandCanvas
+    _ = l_gameCommandCanvas
+    var l_form int64 = p_form
+    _ = l_form
+        CommandFormInputProcessor__init_4(this, l_gameKeyEventList, l_playerInputId, l_gameCommandCanvas, l_form)
+        if (jexc != 0) {
+    return 0
+    }
+        ImmediateCommandFormInputProcessor__initFields(this)
+        ImmediateCommandFormInputProcessor__uset_gameCommandCanvas(this, l_gameCommandCanvas)
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList int64, p_playerInputId int64, p_gameCommandCanvas int64, p_form int64) int64 {
-	ImmediateCommandFormInputProcessor__clinit()
-	var this int64 = jnew(jcid_ImmediateCommandFormInputProcessor, jsize_ImmediateCommandFormInputProcessor)
-	_ = this
-	ImmediateCommandFormInputProcessor__init_4(this, p_gameKeyEventList, p_playerInputId, p_gameCommandCanvas, p_form)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    ImmediateCommandFormInputProcessor__clinit()
+    var this int64 = jnew(jcid_ImmediateCommandFormInputProcessor, jsize_ImmediateCommandFormInputProcessor)
+    _ = this
+    ImmediateCommandFormInputProcessor__init_4(this, p_gameKeyEventList, p_playerInputId, p_gameCommandCanvas, p_form)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	for {
-		CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
-		if (jexc != 0) {
-			break
-		}
-		if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
-			jm_processInputList_0(this)
-			if (jexc != 0) {
-				break
-			}
-			jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
-			if (jexc != 0) {
-				break
-			}
-		}
-		break
-	}
-	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
-		var l_e int64 = jexc
-		_ = l_e
-		jexc = 0
-		jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        for {
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if (jexc != 0) {
+    break
+    }
+            if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+                jm_processInputList_0(this)
+                if (jexc != 0) {
+    break
+    }
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                if (jexc != 0) {
+    break
+    }
+            }
+            break
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e int64 = jexc
+_ = l_e
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	for {
-		CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
-		if (jexc != 0) {
-			break
-		}
-		if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
-			jm_processInputList_0(this)
-			if (jexc != 0) {
-				break
-			}
-			jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
-			if (jexc != 0) {
-				break
-			}
-		}
-		break
-	}
-	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
-		var l_e int64 = jexc
-		_ = l_e
-		jexc = 0
-		jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        for {
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if (jexc != 0) {
+    break
+    }
+            if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+                jm_processInputList_0(this)
+                if (jexc != 0) {
+    break
+    }
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                if (jexc != 0) {
+    break
+    }
+            }
+            break
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e int64 = jexc
+_ = l_e
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this int64, p_gameKeyEvent int64) int64 {
-	var l_gameKeyEvent int64 = p_gameKeyEvent
-	_ = l_gameKeyEvent
-	for {
-		CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
-		if (jexc != 0) {
-			break
-		}
-		if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
-			jm_processInputList_0(this)
-			if (jexc != 0) {
-				break
-			}
-			jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
-			if (jexc != 0) {
-				break
-			}
-		}
-		break
-	}
-	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
-		var l_e int64 = jexc
-		_ = l_e
-		jexc = 0
-		jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_gameKeyEvent int64 = p_gameKeyEvent
+    _ = l_gameKeyEvent
+        for {
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if (jexc != 0) {
+    break
+    }
+            if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+                jm_processInputList_0(this)
+                if (jexc != 0) {
+    break
+    }
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                if (jexc != 0) {
+    break
+    }
+            }
+            break
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e int64 = jexc
+_ = l_e
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this int64, p_motionGestureEvent int64) int64 {
-	var l_motionGestureEvent int64 = p_motionGestureEvent
-	_ = l_motionGestureEvent
-	for {
-		CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
-		if (jexc != 0) {
-			break
-		}
-		if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
-			jm_processInputList_0(this)
-			if (jexc != 0) {
-				break
-			}
-			jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
-			if (jexc != 0) {
-				break
-			}
-		}
-		break
-	}
-	if ((jexc != 0) && (jr_catch(jcid_Exception))) {
-		var l_e int64 = jexc
-		_ = l_e
-		jexc = 0
-		jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_literal(&jls_85adf8625f23, "onMotionGestureEvent"), l_e)
-		if (jexc != 0) {
-			return 0
-		}
-	}
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_motionGestureEvent int64 = p_motionGestureEvent
+    _ = l_motionGestureEvent
+        for {
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
+            if (jexc != 0) {
+    break
+    }
+            if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+                jm_processInputList_0(this)
+                if (jexc != 0) {
+    break
+    }
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                if (jexc != 0) {
+    break
+    }
+            }
+            break
+        }
+        if (jexc != 0 && (jr_catch(jcid_Exception))) {
+            var l_e int64 = jexc
+_ = l_e
+            jexc = 0
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_literal(&jls_85adf8625f23, "onMotionGestureEvent"), l_e)
+            if (jexc != 0) {
+    return 0
+    }
+        }
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 var jls_85adf8625f23 int64 = 0
 

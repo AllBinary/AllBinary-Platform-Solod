@@ -1,61 +1,60 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media
+
 // jclass AllBinaryVibrationME extends Object
 var AllBinaryVibrationME__sinit int64 = 0
 func AllBinaryVibrationME__clinit() int64 {
-	if (AllBinaryVibrationME__sinit != 0) {
-		return 0
-	}
-	AllBinaryVibrationME__sinit = 1
-	Object__clinit()
-	return 0
-	return 0
+    if (AllBinaryVibrationME__sinit != 0) {
+        return 0
+    }
+    AllBinaryVibrationME__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
 }
 func AllBinaryVibrationME__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func AllBinaryVibrationME__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return AllBinaryVibrationME__initFields(this)
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return AllBinaryVibrationME__initFields(this)
+    return 0
 }
 func AllBinaryVibrationME__new_0() int64 {
-	AllBinaryVibrationME__clinit()
-	var this int64 = jnew(jcid_AllBinaryVibrationME, jsize_AllBinaryVibrationME)
-	_ = this
-	AllBinaryVibrationME__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    AllBinaryVibrationME__clinit()
+    var this int64 = jnew(jcid_AllBinaryVibrationME, jsize_AllBinaryVibrationME)
+    _ = this
+    AllBinaryVibrationME__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func AllBinaryVibrationME__m_vibrate_3__pIII(this int64, p_duration int64, p_type int64, p_volume int64) int64 {
-	var l_duration int64 = p_duration
-	_ = l_duration
-	var l_type int64 = p_type
-	_ = l_type
-	var l_volume int64 = p_volume
-	_ = l_volume
-	return 0
-	return 0
+    var l_duration int64 = p_duration
+    _ = l_duration
+    var l_type int64 = p_type
+    _ = l_type
+    var l_volume int64 = p_volume
+    _ = l_volume
+    return 0
+    return 0
 }
 

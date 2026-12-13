@@ -1,19 +1,18 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
+
 // jinterface GeographicMapInterface
 // jabstract GeographicMapInterface getId_0
 // jabstract GeographicMapInterface getName_0
@@ -31,11 +30,11 @@
 // jabstract GeographicMapInterface getBackgroundBasicColor_0
 var GeographicMapInterface__sinit int64 = 0
 func GeographicMapInterface__clinit() int64 {
-	if (GeographicMapInterface__sinit != 0) {
-		return 0
-	}
-	GeographicMapInterface__sinit = 1
-	return 0
-	return 0
+    if (GeographicMapInterface__sinit != 0) {
+        return 0
+    }
+    GeographicMapInterface__sinit = 1
+    return 0
+    return 0
 }
 

@@ -1,103 +1,102 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.os
+
 // jclass SystemProperties extends Object
 var SystemProperties__sinit int64 = 0
 var SystemProperties__sv_instance int64 = 0
 func SystemProperties__sget_instance() int64 {
-	SystemProperties__clinit()
-	return SystemProperties__sv_instance
-	return 0
+    SystemProperties__clinit()
+    return SystemProperties__sv_instance
+    return 0
 }
 func SystemProperties__sset_instance(v int64) int64 {
-	SystemProperties__clinit()
-	SystemProperties__sv_instance = v
-	return v
-	return 0
+    SystemProperties__clinit()
+    SystemProperties__sv_instance = v
+    return v
+    return 0
 }
 func SystemProperties__clinit() int64 {
-	if (SystemProperties__sinit != 0) {
-		return 0
-	}
-	SystemProperties__sinit = 1
-	Object__clinit()
-	SystemProperties__sv_instance = SystemProperties__new_0()
-	return 0
-	return 0
+    if (SystemProperties__sinit != 0) {
+        return 0
+    }
+    SystemProperties__sinit = 1
+    Object__clinit()
+    SystemProperties__sv_instance = SystemProperties__new_0()
+    return 0
+    return 0
 }
 func SystemProperties__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func SystemProperties__s_getInstance_0() int64 {
-	SystemProperties__clinit()
-	return SystemProperties__sget_instance()
-	return 0
-	return 0
+    SystemProperties__clinit()
+        return SystemProperties__sget_instance()
+    return 0
+    return 0
 }
 func SystemProperties__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	SystemProperties__initFields(this)
-	return 0
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    SystemProperties__initFields(this)
+    return 0
+    return 0
 }
 func SystemProperties__new_0() int64 {
-	SystemProperties__clinit()
-	var this int64 = jnew(jcid_SystemProperties, jsize_SystemProperties)
-	_ = this
-	SystemProperties__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    SystemProperties__clinit()
+    var this int64 = jnew(jcid_SystemProperties, jsize_SystemProperties)
+    _ = this
+    SystemProperties__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func SystemProperties__m_getName_0(this int64) int64 {
-	jthrow(RuntimeException__new_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func SystemProperties__m_getArch_0(this int64) int64 {
-	jthrow(RuntimeException__new_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func SystemProperties__m_getVersion_0(this int64) int64 {
-	jthrow(RuntimeException__new_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func SystemProperties__m_getUserHomePath_0(this int64) int64 {
-	jthrow(RuntimeException__new_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 

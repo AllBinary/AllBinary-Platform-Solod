@@ -1,51 +1,50 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.resource
+
 // jclass ResourceInitialization extends Init
 var ResourceInitialization__sinit int64 = 0
 func ResourceInitialization__clinit() int64 {
-	if (ResourceInitialization__sinit != 0) {
-		return 0
-	}
-	ResourceInitialization__sinit = 1
-	Init__clinit()
-	return 0
-	return 0
+    if (ResourceInitialization__sinit != 0) {
+        return 0
+    }
+    ResourceInitialization__sinit = 1
+    Init__clinit()
+    return 0
+    return 0
 }
 func ResourceInitialization__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func ResourceInitialization__init_0(this int64) int64 {
-	Init__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return ResourceInitialization__initFields(this)
-	return 0
+    Init__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return ResourceInitialization__initFields(this)
+    return 0
 }
 func ResourceInitialization__new_0() int64 {
-	ResourceInitialization__clinit()
-	var this int64 = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization)
-	_ = this
-	ResourceInitialization__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    ResourceInitialization__clinit()
+    var this int64 = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization)
+    _ = this
+    ResourceInitialization__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 

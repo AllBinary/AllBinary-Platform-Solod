@@ -1,69 +1,68 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
+
 // jclass TouchButtonsBuilderFactory extends Object
 var TouchButtonsBuilderFactory__sinit int64 = 0
 var TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY int64 = 0
 func TouchButtonsBuilderFactory__sget_NO_TOUCH_BUTTON_BUILDER_FACTORY() int64 {
-	TouchButtonsBuilderFactory__clinit()
-	return TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY
-	return 0
+    TouchButtonsBuilderFactory__clinit()
+    return TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY
+    return 0
 }
 func TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY(v int64) int64 {
-	TouchButtonsBuilderFactory__clinit()
-	TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v
-	return v
-	return 0
+    TouchButtonsBuilderFactory__clinit()
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v
+    return v
+    return 0
 }
 func TouchButtonsBuilderFactory__clinit() int64 {
-	if (TouchButtonsBuilderFactory__sinit != 0) {
-		return 0
-	}
-	TouchButtonsBuilderFactory__sinit = 1
-	Object__clinit()
-	TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = TouchButtonsBuilderFactory__new_0()
-	return 0
-	return 0
+    if (TouchButtonsBuilderFactory__sinit != 0) {
+        return 0
+    }
+    TouchButtonsBuilderFactory__sinit = 1
+    Object__clinit()
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = TouchButtonsBuilderFactory__new_0()
+    return 0
+    return 0
 }
 func TouchButtonsBuilderFactory__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func TouchButtonsBuilderFactory__init_0(this int64) int64 {
-	Object__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return TouchButtonsBuilderFactory__initFields(this)
-	return 0
+    Object__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return TouchButtonsBuilderFactory__initFields(this)
+    return 0
 }
 func TouchButtonsBuilderFactory__new_0() int64 {
-	TouchButtonsBuilderFactory__clinit()
-	var this int64 = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory)
-	_ = this
-	TouchButtonsBuilderFactory__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    TouchButtonsBuilderFactory__clinit()
+    var this int64 = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory)
+    _ = this
+    TouchButtonsBuilderFactory__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func TouchButtonsBuilderFactory__m_getInstance_0(this int64) int64 {
-	return NoButtonsTouchInputFactory__s_getInstance_0()
-	return 0
-	return 0
+        return NoButtonsTouchInputFactory__s_getInstance_0()
+    return 0
+    return 0
 }
 

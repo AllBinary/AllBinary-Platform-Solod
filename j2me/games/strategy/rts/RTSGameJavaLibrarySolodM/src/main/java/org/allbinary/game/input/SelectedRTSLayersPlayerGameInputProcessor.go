@@ -1,56 +1,55 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2003 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
+
 // jclass SelectedRTSLayersPlayerGameInputProcessor extends GameInputProcessor
 // jfield SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
 var SelectedRTSLayersPlayerGameInputProcessor__sinit int64 = 0
 func SelectedRTSLayersPlayerGameInputProcessor__clinit() int64 {
-	if (SelectedRTSLayersPlayerGameInputProcessor__sinit != 0) {
-		return 0
-	}
-	SelectedRTSLayersPlayerGameInputProcessor__sinit = 1
-	GameInputProcessor__clinit()
-	return 0
-	return 0
+    if (SelectedRTSLayersPlayerGameInputProcessor__sinit != 0) {
+        return 0
+    }
+    SelectedRTSLayersPlayerGameInputProcessor__sinit = 1
+    GameInputProcessor__clinit()
+    return 0
+    return 0
 }
 func SelectedRTSLayersPlayerGameInputProcessor__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func SelectedRTSLayersPlayerGameInputProcessor__init_1(this int64, p_selectedRTSLayersPlayerGameInput int64) int64 {
-	var l_selectedRTSLayersPlayerGameInput int64 = p_selectedRTSLayersPlayerGameInput
-	_ = l_selectedRTSLayersPlayerGameInput
-	GameInputProcessor__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	SelectedRTSLayersPlayerGameInputProcessor__initFields(this)
-	SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
-	return 0
-	return 0
+    var l_selectedRTSLayersPlayerGameInput int64 = p_selectedRTSLayersPlayerGameInput
+    _ = l_selectedRTSLayersPlayerGameInput
+    GameInputProcessor__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    SelectedRTSLayersPlayerGameInputProcessor__initFields(this)
+        SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
+    return 0
+    return 0
 }
 func SelectedRTSLayersPlayerGameInputProcessor__new_1(p_selectedRTSLayersPlayerGameInput int64) int64 {
-	SelectedRTSLayersPlayerGameInputProcessor__clinit()
-	var this int64 = jnew(jcid_SelectedRTSLayersPlayerGameInputProcessor, jsize_SelectedRTSLayersPlayerGameInputProcessor)
-	_ = this
-	SelectedRTSLayersPlayerGameInputProcessor__init_1(this, p_selectedRTSLayersPlayerGameInput)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    SelectedRTSLayersPlayerGameInputProcessor__clinit()
+    var this int64 = jnew(jcid_SelectedRTSLayersPlayerGameInputProcessor, jsize_SelectedRTSLayersPlayerGameInputProcessor)
+    _ = this
+    SelectedRTSLayersPlayerGameInputProcessor__init_1(this, p_selectedRTSLayersPlayerGameInput)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 

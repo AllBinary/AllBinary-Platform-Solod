@@ -1,19 +1,18 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2025 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
+
 // jinterface KeyInterface
 // jabstract KeyInterface keyPressed_1
 // jabstract KeyInterface keyReleased_1
@@ -21,11 +20,11 @@
 // jabstract KeyInterface keyReleasedByDevice_2
 var KeyInterface__sinit int64 = 0
 func KeyInterface__clinit() int64 {
-	if (KeyInterface__sinit != 0) {
-		return 0
-	}
-	KeyInterface__sinit = 1
-	return 0
-	return 0
+    if (KeyInterface__sinit != 0) {
+        return 0
+    }
+    KeyInterface__sinit = 1
+    return 0
+    return 0
 }
 

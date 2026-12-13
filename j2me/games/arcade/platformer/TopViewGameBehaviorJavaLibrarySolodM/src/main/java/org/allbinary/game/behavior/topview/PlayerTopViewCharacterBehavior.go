@@ -1,118 +1,117 @@
-//
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
 // 
+// AllBinary Open License Version 1 
+// Copyright (c) 2022 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.behavior.topview
+
 // jclass PlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
 // jfield PlayerTopViewCharacterBehavior logUtil
 var PlayerTopViewCharacterBehavior__sinit int64 = 0
 func PlayerTopViewCharacterBehavior__clinit() int64 {
-	if (PlayerTopViewCharacterBehavior__sinit != 0) {
-		return 0
-	}
-	PlayerTopViewCharacterBehavior__sinit = 1
-	TopViewCharacterBehavior__clinit()
-	return 0
-	return 0
+    if (PlayerTopViewCharacterBehavior__sinit != 0) {
+        return 0
+    }
+    PlayerTopViewCharacterBehavior__sinit = 1
+    TopViewCharacterBehavior__clinit()
+    return 0
+    return 0
 }
 func PlayerTopViewCharacterBehavior__initFields(this int64) int64 {
-	PlayerTopViewCharacterBehavior__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    PlayerTopViewCharacterBehavior__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc != 0) {
+        return 0
+    }
+    return 0
+    return 0
 }
 func PlayerTopViewCharacterBehavior__init_0(this int64) int64 {
-	TopViewCharacterBehavior__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return PlayerTopViewCharacterBehavior__initFields(this)
-	return 0
+    TopViewCharacterBehavior__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return PlayerTopViewCharacterBehavior__initFields(this)
+    return 0
 }
 func PlayerTopViewCharacterBehavior__new_0() int64 {
-	PlayerTopViewCharacterBehavior__clinit()
-	var this int64 = jnew(jcid_PlayerTopViewCharacterBehavior, jsize_PlayerTopViewCharacterBehavior)
-	_ = this
-	PlayerTopViewCharacterBehavior__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    PlayerTopViewCharacterBehavior__clinit()
+    var this int64 = jnew(jcid_PlayerTopViewCharacterBehavior, jsize_PlayerTopViewCharacterBehavior)
+    _ = this
+    PlayerTopViewCharacterBehavior__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this int64, p_layer int64, p_direction int64, p_x int64, p_y int64, p_geographicMapInterfaceArray int64, p_geographicMapCellPosition int64) int64 {
-	var l_layer int64 = p_layer
-	_ = l_layer
-	var l_direction int64 = p_direction
-	_ = l_direction
-	var l_x int64 = p_x
-	_ = l_x
-	var l_y int64 = p_y
-	_ = l_y
-	var l_geographicMapInterfaceArray int64 = p_geographicMapInterfaceArray
-	_ = l_geographicMapInterfaceArray
-	var l_geographicMapCellPosition int64 = p_geographicMapCellPosition
-	_ = l_geographicMapCellPosition
-	jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_layer int64 = p_layer
+    _ = l_layer
+    var l_direction int64 = p_direction
+    _ = l_direction
+    var l_x int64 = p_x
+    _ = l_x
+    var l_y int64 = p_y
+    _ = l_y
+    var l_geographicMapInterfaceArray int64 = p_geographicMapInterfaceArray
+    _ = l_geographicMapInterfaceArray
+    var l_geographicMapCellPosition int64 = p_geographicMapCellPosition
+    _ = l_geographicMapCellPosition
+        jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this int64, p_layer int64, p_geographicMapInterfaceArray int64, p_x int64, p_y int64) int64 {
-	var l_layer int64 = p_layer
-	_ = l_layer
-	var l_geographicMapInterfaceArray int64 = p_geographicMapInterfaceArray
-	_ = l_geographicMapInterfaceArray
-	var l_x int64 = p_x
-	_ = l_x
-	var l_y int64 = p_y
-	_ = l_y
-	var l_basicGeographicMapUtil int64 = BasicGeographicMapUtil__s_getInstance_0()
-	_ = l_basicGeographicMapUtil
-	if (jexc != 0) {
-		return 0
-	}
-	jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y)
-	if (jexc != 0) {
-		return 0
-	}
-	return 0
-	return 0
+    var l_layer int64 = p_layer
+    _ = l_layer
+    var l_geographicMapInterfaceArray int64 = p_geographicMapInterfaceArray
+    _ = l_geographicMapInterfaceArray
+    var l_x int64 = p_x
+    _ = l_x
+    var l_y int64 = p_y
+    _ = l_y
+        var l_basicGeographicMapUtil int64 = BasicGeographicMapUtil__s_getInstance_0()
+        _ = l_basicGeographicMapUtil
+        if (jexc != 0) {
+    return 0
+    }
+        jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y)
+        if (jexc != 0) {
+    return 0
+    }
+    return 0
+    return 0
 }
 func PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII(this int64, p_layer int64, p_ax int64, p_ay int64) int64 {
-	var l_layer int64 = p_layer
-	_ = l_layer
-	var l_ax int64 = p_ax
-	_ = l_ax
-	var l_ay int64 = p_ay
-	_ = l_ay
-	return 0
-	return 0
+    var l_layer int64 = p_layer
+    _ = l_layer
+    var l_ax int64 = p_ax
+    _ = l_ax
+    var l_ay int64 = p_ay
+    _ = l_ay
+    return 0
+    return 0
 }
 func PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this int64, p_terrainTiledLayer int64, p_x int64, p_y int64) int64 {
-	var l_terrainTiledLayer int64 = p_terrainTiledLayer
-	_ = l_terrainTiledLayer
-	var l_x int64 = p_x
-	_ = l_x
-	var l_y int64 = p_y
-	_ = l_y
-	return jb((jt((jb((jt(jb((ji((jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))) < jm_getWidth_0(l_terrainTiledLayer)))) || jt(jb((l_x < 0))))))) && jt((jb((jt(jb((jm_getXP_0(l_terrainTiledLayer) > 0))) || jt(jb((l_x > 0)))))))))
-	return 0
-	return 0
+    var l_terrainTiledLayer int64 = p_terrainTiledLayer
+    _ = l_terrainTiledLayer
+    var l_x int64 = p_x
+    _ = l_x
+    var l_y int64 = p_y
+    _ = l_y
+        return jb(jt((jb(jt(jb(ji(jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())) < jm_getWidth_0(l_terrainTiledLayer))) || jt(jb(l_x < 0))))) && jt((jb(jt(jb(jm_getXP_0(l_terrainTiledLayer) > 0)) || jt(jb(l_x > 0))))))
+    return 0
+    return 0
 }
 

@@ -1,71 +1,70 @@
 //
-// *
-// * AllBinary Open License Version 1
-// * Copyright (c) 2011 AllBinary
-// * 
-// * By agreeing to this license you and any business entity you represent are
-// * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
-// * Created By: Travis Berthelot
-// *  
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
 // 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.paint
+
 // jclass NullPaintable extends Paintable
 var NullPaintable__sinit int64 = 0
 var NullPaintable__sv_SINGLETON int64 = 0
 func NullPaintable__sget_SINGLETON() int64 {
-	NullPaintable__clinit()
-	return NullPaintable__sv_SINGLETON
-	return 0
+    NullPaintable__clinit()
+    return NullPaintable__sv_SINGLETON
+    return 0
 }
 func NullPaintable__sset_SINGLETON(v int64) int64 {
-	NullPaintable__clinit()
-	NullPaintable__sv_SINGLETON = v
-	return v
-	return 0
+    NullPaintable__clinit()
+    NullPaintable__sv_SINGLETON = v
+    return v
+    return 0
 }
 func NullPaintable__clinit() int64 {
-	if (NullPaintable__sinit != 0) {
-		return 0
-	}
-	NullPaintable__sinit = 1
-	Paintable__clinit()
-	NullPaintable__sv_SINGLETON = NullPaintable__new_0()
-	return 0
-	return 0
+    if (NullPaintable__sinit != 0) {
+        return 0
+    }
+    NullPaintable__sinit = 1
+    Paintable__clinit()
+    NullPaintable__sv_SINGLETON = NullPaintable__new_0()
+    return 0
+    return 0
 }
 func NullPaintable__initFields(this int64) int64 {
-	return 0
-	return 0
+    return 0
+    return 0
 }
 func NullPaintable__init_0(this int64) int64 {
-	Paintable__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	NullPaintable__initFields(this)
-	return 0
-	return 0
+    Paintable__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    NullPaintable__initFields(this)
+    return 0
+    return 0
 }
 func NullPaintable__new_0() int64 {
-	NullPaintable__clinit()
-	var this int64 = jnew(jcid_NullPaintable, jsize_NullPaintable)
-	_ = this
-	NullPaintable__init_0(this)
-	if (jexc != 0) {
-		return 0
-	}
-	return this
-	return 0
+    NullPaintable__clinit()
+    var this int64 = jnew(jcid_NullPaintable, jsize_NullPaintable)
+    _ = this
+    NullPaintable__init_0(this)
+    if (jexc != 0) {
+        return 0
+    }
+    return this
+    return 0
 }
 func NullPaintable__s_getInstance_0() int64 {
-	NullPaintable__clinit()
-	return NullPaintable__sget_SINGLETON()
-	return 0
-	return 0
+    NullPaintable__clinit()
+        return NullPaintable__sget_SINGLETON()
+    return 0
+    return 0
 }
 
