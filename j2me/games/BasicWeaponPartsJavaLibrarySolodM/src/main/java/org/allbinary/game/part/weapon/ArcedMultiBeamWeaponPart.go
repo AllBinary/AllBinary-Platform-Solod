@@ -91,13 +91,13 @@ func ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this int64, p_allbinaryL
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N73862 bool = true
-_ = jfirst_N73862
+            var jfirst_N75261 bool = true
+_ = jfirst_N75261
             for {
-                if (!jfirst_N73862) {
+                if (!jfirst_N75261) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N73862 = false
+                jfirst_N75261 = false
                 if (!jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
                     break
                 }
@@ -105,7 +105,7 @@ _ = jfirst_N73862
             if (jexc != 0) {
     break
     }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0) {
     break
     }

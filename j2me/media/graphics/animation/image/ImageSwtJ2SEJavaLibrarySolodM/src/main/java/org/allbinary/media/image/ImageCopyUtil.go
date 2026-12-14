@@ -159,14 +159,14 @@ func ImageCopyUtil__m_createImage_1__pO(this int64, p_originalImage int64) int64
         if jt(jm_isMutable_0(l_originalImage2)) {
             var l_originalMutableImage int64 = l_originalImage2
             _ = l_originalMutableImage
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
             if (jexc != 0) {
     return 0
     }
         } else {
             var l_originalImmutableImage int64 = l_originalImage2
             _ = l_originalImmutableImage
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
             if (jexc != 0) {
     return 0
     }
@@ -229,7 +229,7 @@ func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int64, p_originalImage int64, 
                 if (jexc != 0) {
     return 0
     }
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (jexc != 0) {
     return 0
     }
@@ -254,7 +254,7 @@ func ImageCopyUtil__m_createImageWH_4__pOIIZ(this int64, p_originalImage int64, 
                     if (jexc != 0) {
     return 0
     }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) {
     return 0
     }
@@ -343,7 +343,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int64, p_originalImage int64, p
     }
             } else {
                 l_image = l_originalImage
-                var l_openGLESImage int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
+                var l_openGLESImage int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
                 _ = l_openGLESImage
                 if (jexc != 0) {
     return 0
@@ -418,7 +418,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int64, p_originalImage int64, p
                     if (jexc != 0) {
     return 0
     }
-                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) {
     return 0
     }
@@ -442,7 +442,7 @@ func ImageCopyUtil__m_createImage2_4__pOIIZ(this int64, p_originalImage int64, p
                     if (jexc != 0) {
     return 0
     }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) {
     return 0
     }
@@ -540,17 +540,17 @@ func ImageCopyUtil__m_createImageScale_3__pODZ(this int64, p_originalImage int64
             {
                 var l_i int64 = 0
             _ = l_i
-                var jfirst_N91669 bool = true
-_ = jfirst_N91669
+                var jfirst_N93255 bool = true
+_ = jfirst_N93255
                 for {
-                    if (!jfirst_N91669) {
+                    if (!jfirst_N93255) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N91669 = false
+                    jfirst_N93255 = false
                     if (!jt(jb(l_i < l_height))) {
                         break
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
                 if (jexc != 0) {
     break
     }
@@ -562,26 +562,26 @@ _ = jfirst_N91669
             {
                 var l_index int64 = l_halfWidthDelta
             _ = l_index
-                var jfirst_N91819 bool = true
-_ = jfirst_N91819
+                var jfirst_N93405 bool = true
+_ = jfirst_N93405
                 for {
-                    if (!jfirst_N91819) {
+                    if (!jfirst_N93405) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N91819 = false
+                    jfirst_N93405 = false
                     if (!jt(jb(l_index < l_width))) {
                         break
                     }
                 {
                     var l_index2 int64 = l_halfHeightDelta
                 _ = l_index2
-                    var jfirst_N91827 bool = true
-_ = jfirst_N91827
+                    var jfirst_N93413 bool = true
+_ = jfirst_N93413
                     for {
-                        if (!jfirst_N91827) {
+                        if (!jfirst_N93413) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N91827 = false
+                        jfirst_N93413 = false
                         if (!jt(jb(l_index2 < l_height))) {
                             break
                         }
@@ -599,7 +599,7 @@ _ = jfirst_N91827
             if (jexc != 0) {
     return 0
     }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
             if (jexc != 0) {
     return 0
     }
@@ -645,17 +645,17 @@ _ = jfirst_N91827
             {
                 var l_i int64 = 0
             _ = l_i
-                var jfirst_N90515 bool = true
-_ = jfirst_N90515
+                var jfirst_N92101 bool = true
+_ = jfirst_N92101
                 for {
-                    if (!jfirst_N90515) {
+                    if (!jfirst_N92101) {
                         l_i = ji(l_i + 1)
                     }
-                    jfirst_N90515 = false
+                    jfirst_N92101 = false
                     if (!jt(jb(l_i < l_height))) {
                         break
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
                 if (jexc != 0) {
     break
     }
@@ -667,26 +667,26 @@ _ = jfirst_N90515
             {
                 var l_index int64 = l_halfWidthDelta
             _ = l_index
-                var jfirst_N90665 bool = true
-_ = jfirst_N90665
+                var jfirst_N92251 bool = true
+_ = jfirst_N92251
                 for {
-                    if (!jfirst_N90665) {
+                    if (!jfirst_N92251) {
                         l_index = ji(l_index + 1)
                     }
-                    jfirst_N90665 = false
+                    jfirst_N92251 = false
                     if (!jt(jb(l_index < l_width))) {
                         break
                     }
                 {
                     var l_index2 int64 = l_halfHeightDelta
                 _ = l_index2
-                    var jfirst_N90673 bool = true
-_ = jfirst_N90673
+                    var jfirst_N92259 bool = true
+_ = jfirst_N92259
                     for {
-                        if (!jfirst_N90673) {
+                        if (!jfirst_N92259) {
                             l_index2 = ji(l_index2 + 1)
                         }
-                        jfirst_N90673 = false
+                        jfirst_N92259 = false
                         if (!jt(jb(l_index2 < l_height))) {
                             break
                         }
@@ -704,7 +704,7 @@ _ = jfirst_N90673
             if (jexc != 0) {
     return 0
     }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
             if (jexc != 0) {
     return 0
     }

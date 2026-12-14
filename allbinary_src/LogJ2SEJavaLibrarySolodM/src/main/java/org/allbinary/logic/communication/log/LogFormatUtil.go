@@ -134,7 +134,7 @@ func LogFormatUtil__m_get_4__pSSSO(this int64, p_className int64, p_functionName
         if (jexc != 0) {
     return 0
     }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+        jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
         if (jexc != 0) {
     return 0
     }

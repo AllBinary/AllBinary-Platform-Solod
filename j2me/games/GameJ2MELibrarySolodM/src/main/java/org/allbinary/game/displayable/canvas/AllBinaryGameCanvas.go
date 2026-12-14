@@ -750,17 +750,17 @@ func AllBinaryGameCanvas__m_updateMenu2_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N112531 bool = true
-_ = jfirst_N112531
+            var jfirst_N113055 bool = true
+_ = jfirst_N113055
             for {
-                if (!jfirst_N112531) {
+                if (!jfirst_N113055) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N112531 = false
+                jfirst_N113055 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
-            jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
+            jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index))
             if (jexc != 0) {
     break
     }
@@ -1643,13 +1643,13 @@ func AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this int64) int64 
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N121372 bool = true
-_ = jfirst_N121372
+            var jfirst_N121896 bool = true
+_ = jfirst_N121896
             for {
-                if (!jfirst_N121372) {
+                if (!jfirst_N121896) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N121372 = false
+                jfirst_N121896 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -1919,13 +1919,13 @@ func AllBinaryGameCanvas__m_buildGame2_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N123968 bool = true
-_ = jfirst_N123968
+            var jfirst_N124492 bool = true
+_ = jfirst_N124492
             for {
-                if (!jfirst_N123968) {
+                if (!jfirst_N124492) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N123968 = false
+                jfirst_N124492 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }
@@ -2813,13 +2813,13 @@ func AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this int64) int64 {
         {
             var l_index int64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
         _ = l_index
-            var jfirst_N133367 bool = true
-_ = jfirst_N133367
+            var jfirst_N133891 bool = true
+_ = jfirst_N133891
             for {
-                if (!jfirst_N133367) {
+                if (!jfirst_N133891) {
                     l_index = ji(l_index - 1)
                 }
-                jfirst_N133367 = false
+                jfirst_N133891 = false
                 if (!jt(jb(l_index >= 0))) {
                     break
                 }

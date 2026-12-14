@@ -176,7 +176,7 @@ func NullClip__m_getLevel_0(this int64) int64 {
     return 0
 }
 func NullClip__m_getLineInfo_0(this int64) int64 {
-        return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+        return Info__new_2(jr_classObject(jclass(this)), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     return 0
 }

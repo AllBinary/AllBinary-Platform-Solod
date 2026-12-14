@@ -64,7 +64,7 @@ func ArrayUtil__m_copyOf_2__pAI(this int64, p_original int64, p_newLength int64)
     _ = l_original
     var l_newLength int64 = p_newLength
     _ = l_newLength
-        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classObject(jclass(l_original)))
     return 0
     return 0
 }
@@ -244,13 +244,13 @@ func ArrayUtil__m_reverse_1__pA(this int64, p_intArray int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70021 bool = true
-_ = jfirst_N70021
+            var jfirst_N69027 bool = true
+_ = jfirst_N69027
             for {
-                if (!jfirst_N70021) {
+                if (!jfirst_N69027) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70021 = false
+                jfirst_N69027 = false
                 if (!jt(jb(l_index <= l_size))) {
                     break
                 }
@@ -292,26 +292,26 @@ func ArrayUtil__m_flip_3__pAII(this int64, p_intArray int64, p_width int64, p_he
         {
             var l_y int64 = 0
         _ = l_y
-            var jfirst_N70424 bool = true
-_ = jfirst_N70424
+            var jfirst_N69430 bool = true
+_ = jfirst_N69430
             for {
-                if (!jfirst_N70424) {
+                if (!jfirst_N69430) {
                     l_y = ji(l_y + 1)
                 }
-                jfirst_N70424 = false
+                jfirst_N69430 = false
                 if (!jt(jb(l_y <= jidiv(l_length, 2)))) {
                     break
                 }
             {
                 var l_x int64 = 0
             _ = l_x
-                var jfirst_N70432 bool = true
-_ = jfirst_N70432
+                var jfirst_N69438 bool = true
+_ = jfirst_N69438
                 for {
-                    if (!jfirst_N70432) {
+                    if (!jfirst_N69438) {
                         l_x = ji(l_x + 1)
                     }
-                    jfirst_N70432 = false
+                    jfirst_N69438 = false
                     if (!jt(jb(l_x < l_width))) {
                         break
                     }
@@ -365,13 +365,13 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this int64, p_twoDimensio
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71144 bool = true
-_ = jfirst_N71144
+            var jfirst_N70150 bool = true
+_ = jfirst_N70150
             for {
-                if (!jfirst_N71144) {
+                if (!jfirst_N70150) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71144 = false
+                jfirst_N70150 = false
                 if (!jt(jb(l_index < l_endIndex))) {
                     break
                 }
@@ -382,13 +382,13 @@ _ = jfirst_N71144
             {
                 var l_index2 int64 = 0
             _ = l_index2
-                var jfirst_N71191 bool = true
-_ = jfirst_N71191
+                var jfirst_N70197 bool = true
+_ = jfirst_N70197
                 for {
-                    if (!jfirst_N71191) {
+                    if (!jfirst_N70197) {
                         l_index2 = ji(l_index2 + 1)
                     }
-                    jfirst_N71191 = false
+                    jfirst_N70197 = false
                     if (!jt(jb(l_index2 < l_endIndex2))) {
                         break
                     }
@@ -438,13 +438,13 @@ func ArrayUtil__m_toStringFromObjectArray_1__pA(this int64, p_objectArray int64)
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N71693 bool = true
-_ = jfirst_N71693
+            var jfirst_N70699 bool = true
+_ = jfirst_N70699
             for {
-                if (!jfirst_N71693) {
+                if (!jfirst_N70699) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N71693 = false
+                jfirst_N70699 = false
                 if (!jt(jb(l_index < jr_alen(l_objectArray)))) {
                     break
                 }
@@ -481,13 +481,13 @@ func ArrayUtil__m_toStringFromByteArray_1__pA(this int64, p_byteArray int64) int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N72073 bool = true
-_ = jfirst_N72073
+            var jfirst_N71079 bool = true
+_ = jfirst_N71079
             for {
-                if (!jfirst_N72073) {
+                if (!jfirst_N71079) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N72073 = false
+                jfirst_N71079 = false
                 if (!jt(jb(l_index < jr_alen(l_byteArray)))) {
                     break
                 }

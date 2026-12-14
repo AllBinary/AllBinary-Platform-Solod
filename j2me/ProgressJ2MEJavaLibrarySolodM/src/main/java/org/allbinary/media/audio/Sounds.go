@@ -105,13 +105,13 @@ func Sounds__m_init_0(this int64) int64 {
         {
             var l_i int64 = 0
         _ = l_i
-            var jfirst_N82586 bool = true
-_ = jfirst_N82586
+            var jfirst_N84822 bool = true
+_ = jfirst_N84822
             for {
-                if (!jfirst_N82586) {
+                if (!jfirst_N84822) {
                     l_i = ji(l_i + 1)
                 }
-                jfirst_N82586 = false
+                jfirst_N84822 = false
                 if (!jt(jb(l_i < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -145,7 +145,7 @@ _ = jfirst_N82586
                 if (jexc != 0) {
     break
     }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jclass(l_soundInterface))))
                 if (jexc != 0) {
     break
     }
@@ -198,13 +198,13 @@ func Sounds__m_stopAll_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N83543 bool = true
-_ = jfirst_N83543
+            var jfirst_N85779 bool = true
+_ = jfirst_N85779
             for {
-                if (!jfirst_N83543) {
+                if (!jfirst_N85779) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N83543 = false
+                jfirst_N85779 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }
@@ -252,13 +252,13 @@ func Sounds__m_closeAll_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N84048 bool = true
-_ = jfirst_N84048
+            var jfirst_N86284 bool = true
+_ = jfirst_N86284
             for {
-                if (!jfirst_N84048) {
+                if (!jfirst_N86284) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N84048 = false
+                jfirst_N86284 = false
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) {
                     break
                 }

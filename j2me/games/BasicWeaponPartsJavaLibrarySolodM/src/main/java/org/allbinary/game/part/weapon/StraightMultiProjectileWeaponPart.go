@@ -129,13 +129,13 @@ func StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this int64, p_a
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N74369 bool = true
-_ = jfirst_N74369
+            var jfirst_N75768 bool = true
+_ = jfirst_N75768
             for {
-                if (!jfirst_N74369) {
+                if (!jfirst_N75768) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N74369 = false
+                jfirst_N75768 = false
                 if (!jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) {
                     break
                 }
@@ -153,7 +153,7 @@ _ = jfirst_N74369
             if (jexc != 0) {
     break
     }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0) {
     break
     }

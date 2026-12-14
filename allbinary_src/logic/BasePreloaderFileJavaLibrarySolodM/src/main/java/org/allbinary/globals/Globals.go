@@ -116,7 +116,7 @@ func Globals__m_init_2__pOS(this int64, p_classLoader int64, p_pathString int64)
         if (jexc != 0) {
     return 0
     }
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jclass(l_classLoader))))
         if (jexc != 0) {
     return 0
     }

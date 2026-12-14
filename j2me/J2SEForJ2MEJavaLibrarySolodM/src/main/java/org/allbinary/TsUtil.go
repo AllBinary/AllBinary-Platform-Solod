@@ -115,18 +115,18 @@ func TsUtil__m_getRecord_2__pOI(this int64, p_anyType int64, p_recordId int64) i
             if (jexc != 0) {
     return 0
     }
-            jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+            jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
             if (jexc != 0) {
     return 0
     }
         }
-        var jif_N75546 int64 = 0
+        var jif_N71984 int64 = 0
     if jt(jb(jr_alen(l_data) < 1)) {
-    jif_N75546 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+    jif_N71984 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     } else {
-    jif_N75546 = l_data
+    jif_N71984 = l_data
     }
-    return jif_N75546
+    return jif_N71984
     return 0
     return 0
 }
@@ -160,7 +160,7 @@ func TsUtil__m_equalsNotstring_2__pOO(this int64, p_anyType int64, p_object2 int
 func TsUtil__m_getClassClassLoader_1__pO(this int64, p_anyType int64) int64 {
     var l_anyType int64 = p_anyType
     _ = l_anyType
-        return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        return jm_getClassLoader_0(jr_classObject(jclass(l_anyType)))
     return 0
     return 0
 }

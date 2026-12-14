@@ -67,7 +67,7 @@ func DamageableBaseBehavior__s_getInstance_0() int64 {
     return 0
 }
 func DamageableBaseBehavior__m_getName_0(this int64) int64 {
-        return jr_classNameOf(this)
+        return jm_getName_0(jr_classObject(jclass(this)))
     return 0
     return 0
 }

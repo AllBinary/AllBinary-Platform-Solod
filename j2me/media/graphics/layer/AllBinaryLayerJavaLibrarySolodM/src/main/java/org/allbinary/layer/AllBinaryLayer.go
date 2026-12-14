@@ -77,7 +77,7 @@ func AllBinaryLayer__init_3(this int64, p_name int64, p_rectangle int64, p_viewP
         AllBinaryLayer__initFields(this)
         var l_localName int64 = 0
         _ = l_localName
-        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
         if (jexc != 0) {
     return 0
     }
@@ -335,7 +335,7 @@ func AllBinaryLayer__m_toStringAppend_1__pO(this int64, p_stringBuffer int64) in
         if (jexc != 0) {
     return 0
     }
-        jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+        jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
         if (jexc != 0) {
     return 0
     }

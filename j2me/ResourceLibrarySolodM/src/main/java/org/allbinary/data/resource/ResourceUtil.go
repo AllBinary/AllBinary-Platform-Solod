@@ -100,7 +100,7 @@ func ResourceUtil__m_setLoadingPaths_2__pSS(this int64, p_path int64, p_ext int6
 func ResourceUtil__m_setClassLoader_1__pO(this int64, p_classLoader int64) int64 {
     var l_classLoader int64 = p_classLoader
     _ = l_classLoader
-        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_69b6ba64ccab, "Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_literal(&jls_07d1271ced5f, "setClassLoader"))
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_69b6ba64ccab, "Resource Loader: ")), jm_getName_0(jr_classObject(jclass(l_classLoader))))), this, jr_literal(&jls_07d1271ced5f, "setClassLoader"))
         if (jexc != 0) {
     return 0
     }
@@ -152,7 +152,7 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this int64, p_resource in
         if (jexc != 0) {
     return 0
     }
-        var l_inputStream int64 = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+        var l_inputStream int64 = jm_getResourceAsStream_1__hS(jr_classObject(jclass(l_resource)), l_resourcePath)
         _ = l_inputStream
         if (jexc != 0) {
     return 0

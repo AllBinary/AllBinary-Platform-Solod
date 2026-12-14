@@ -87,13 +87,13 @@ func DropLayerProcessor__m_process_1__pO(this int64, p_allBinaryLayerManager int
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70146 bool = true
-_ = jfirst_N70146
+            var jfirst_N72019 bool = true
+_ = jfirst_N72019
             for {
-                if (!jfirst_N70146) {
+                if (!jfirst_N72019) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70146 = false
+                jfirst_N72019 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -106,7 +106,7 @@ _ = jfirst_N70146
             if (jexc != 0) {
     break
     }
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if (jexc != 0) {
     break
     }

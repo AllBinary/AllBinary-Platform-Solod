@@ -88,7 +88,7 @@ func BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this int64, p_allbinary
         if (jexc != 0) {
     return 0
     }
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+        jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
         if (jexc != 0) {
     return 0
     }

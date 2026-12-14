@@ -91,7 +91,7 @@ func Log__m_toString_0(this int64) int64 {
         if (jexc != 0) {
     return 0
     }
-        var l_clazz int64 = jr_classNameOf(Log__uget_anyType(this))
+        var l_clazz int64 = jr_classObject(jclass(Log__uget_anyType(this)))
         _ = l_clazz
         if (jexc != 0) {
     return 0

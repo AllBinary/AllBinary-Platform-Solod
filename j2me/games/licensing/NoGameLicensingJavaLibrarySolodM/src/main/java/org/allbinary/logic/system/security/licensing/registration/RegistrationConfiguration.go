@@ -85,7 +85,7 @@ func RegistrationConfiguration__m_write_0(this int64) int64 {
     return 0
 }
 func RegistrationConfiguration__m_toString_0(this int64) int64 {
-        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_2a9fe107c9a2, "Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))))
+        return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_2a9fe107c9a2, "Registration Code: ")), jm_getRegistrationCode_0(this)))
     return 0
     return 0
 }

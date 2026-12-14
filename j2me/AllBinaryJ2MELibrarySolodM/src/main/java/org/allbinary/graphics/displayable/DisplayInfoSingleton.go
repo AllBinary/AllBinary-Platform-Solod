@@ -187,13 +187,13 @@ func DisplayInfoSingleton__init_0(this int64) int64 {
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N78942 bool = true
-_ = jfirst_N78942
+            var jfirst_N73227 bool = true
+_ = jfirst_N73227
             for {
-                if (!jfirst_N78942) {
+                if (!jfirst_N73227) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N78942 = false
+                jfirst_N73227 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -823,14 +823,14 @@ func DisplayInfoSingleton__m_toStringAppend_1__pO(this int64, p_stringBuffer int
         if (jexc != 0) {
     return 0
     }
-        var jtmp_N88225 int64 = l_stringBuffer
-    var jif_N88235 int64 = 0
+        var jtmp_N82510 int64 = l_stringBuffer
+    var jif_N82520 int64 = 0
     if jt(jm_isPortrait_0(this)) {
-    jif_N88235 = DisplayInfoSingleton__uget_PORTRAIT(this)
+    jif_N82520 = DisplayInfoSingleton__uget_PORTRAIT(this)
     } else {
-    jif_N88235 = DisplayInfoSingleton__uget_LANDSCAPE(this)
+    jif_N82520 = DisplayInfoSingleton__uget_LANDSCAPE(this)
     }
-    jm_append_1(jtmp_N88225, jr_strOf(jif_N88235))
+    jm_append_1__hO(jtmp_N82510, jif_N82520)
         if (jexc != 0) {
     return 0
     }

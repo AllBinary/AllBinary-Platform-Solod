@@ -95,13 +95,13 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this int64, p_selectedGameK
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N69665 bool = true
-_ = jfirst_N69665
+            var jfirst_N69264 bool = true
+_ = jfirst_N69264
             for {
-                if (!jfirst_N69665) {
+                if (!jfirst_N69264) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N69665 = false
+                jfirst_N69264 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
@@ -121,7 +121,7 @@ _ = jfirst_N69665
             if (jexc != 0) {
     break
     }
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
             if (jexc != 0) {
     break
     }
@@ -130,7 +130,7 @@ _ = jfirst_N69665
         if (jexc != 0) {
     return 0
     }
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if (jexc != 0) {
     return 0
     }
@@ -162,13 +162,13 @@ func BasicInputMappingHelpPaintable__m_get_1__pO(this int64, p_keyList int64) in
         {
             var l_index int64 = 0
         _ = l_index
-            var jfirst_N70340 bool = true
-_ = jfirst_N70340
+            var jfirst_N69939 bool = true
+_ = jfirst_N69939
             for {
-                if (!jfirst_N70340) {
+                if (!jfirst_N69939) {
                     l_index = ji(l_index + 1)
                 }
-                jfirst_N70340 = false
+                jfirst_N69939 = false
                 if (!jt(jb(l_index < l_size))) {
                     break
                 }
